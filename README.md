@@ -387,7 +387,7 @@ PYTHONPATH=. .venv/bin/python -m pytest -q
 
 The current repository verification result is:
 
-- 58 passed
+- 59 passed
 
 This should be read as the repository's current verification status, not as a universal guarantee of correctness beyond the tested scope.
 
