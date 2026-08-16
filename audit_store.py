@@ -57,6 +57,23 @@ class PersistentAuditStore:
             f.write(json.dumps(record, ensure_ascii=False) + "\n")
         return record
 
+    def read_all(self, limit: int | None = None) -> list[dict[str, Any]]:
+        """Return persisted audit records in reverse chronological order."""
+        rows: list[dict[str, Any]] = []
+        with self.path.open("r", encoding="utf-8") as f:
+            for line in f:
+                line = line.strip()
+                if not line:
+                    continue
+                try:
+                    rows.append(json.loads(line))
+                except json.JSONDecodeError:
+                    continue
+        rows.reverse()  # newest first in UI
+        if limit is not None:
+            return rows[:limit]
+        return rows
+
     def verify_chain(self) -> tuple[bool, list[str]]:
         """Verify hash chain integrity across all records."""
         errors: list[str] = []
@@ -80,21 +97,6 @@ class PersistentAuditStore:
                     errors.append(f"Line {line_no}: record_hash mismatch")
                 prev_hash = record.get("record_hash", "GENESIS")
         return len(errors) == 0, errors
-
-        rows: list[dict[str, Any]] = []
-        with self.path.open("r", encoding="utf-8") as f:
-            for line in f:
-                line = line.strip()
-                if not line:
-                    continue
-                try:
-                    rows.append(json.loads(line))
-                except json.JSONDecodeError:
-                    continue
-        rows.reverse()  # newest first in UI
-        if limit is not None:
-            return rows[:limit]
-        return rows
 
 
 _STORE = PersistentAuditStore()

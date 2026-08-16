@@ -96,21 +96,129 @@ The benchmark is therefore useful for reproducibility and comparison, even while
 
 ```mermaid
 flowchart TD
-    A[User Request] --> B[Neural Agent]
-    B --> C[Structured Extraction]
-    C --> D[Governor Agent]
-    D --> E[Policy Engine / Policy Registry]
-    E --> F[Interaction / Governance Logic]
-    F --> G[Normalized Decision Context]
-    G --> H[Decision Controller]
-    H --> I[Final Governance Decision]
-    I --> J[Auditor / Audit Store]
+    subgraph Neural["Neural Layer"]
+        U["User / Procurement<br/>Request"]
+        N["Neural Agent"]
+        F["Structured Facts<br/>Normalized Request"]
+    end
 
-    E -. deterministic policy grounding .-> D
-    J -. append-only audit trail .-> I
+    subgraph Symbolic["Symbolic Governance Layer"]
+        G["Governor Agent"]
+        P["Policy Engine"]
+        R["Policy Registry"]
+        E["Evidence Evaluation"]
+        Ctx["Normalized Governance<br/>Context"]
+    end
+
+    subgraph Decision["Decision Layer"]
+        DC["Decision Controller"]
+        D1["procurement_route"]
+        D2["route_is_legal"]
+        D3["is_exception_route"]
+        D4["authority_required"]
+        D5["authority_verified"]
+        D6["conditional_approval_required"]
+        D7["policy_statuses"]
+        D8["evidence_sufficient"]
+        OUT["Final Governance<br/>Decision"]
+        P1["PROCEED"]
+        P2["CONDITIONALLY_ALLOWED"]
+        P3["ESCALATE"]
+        P4["REJECT"]
+    end
+
+    subgraph Audit["Audit Layer"]
+        AUD["Auditor"]
+        AS["Audit Store"]
+        TRACE["Auditable Decision<br/>Trace"]
+    end
+
+    subgraph Eval["Evaluation Layer"]
+        B["Benchmark Dataset"]
+        S["Scenario Inputs<br/>+ Gold Labels"]
+        V["Evaluation"]
+        A["Neuro-Symbolic / LLM-only<br/>RAG+LLM / Symbolic-only"]
+        M["Metrics + Error Analysis<br/>+ Ablation"]
+    end
+
+    U --> N
+    N --> F
+    F --> G
+
+    G --> P
+    G --> R
+    G --> E
+
+    P --> Ctx
+    R --> Ctx
+    E --> Ctx
+
+    Ctx --> DC
+    DC --> D1
+    DC --> D2
+    DC --> D3
+    DC --> D4
+    DC --> D5
+    DC --> D6
+    DC --> D7
+    DC --> D8
+    DC --> OUT
+
+    OUT --> P1
+    OUT --> P2
+    OUT --> P3
+    OUT --> P4
+
+    OUT --> AUD
+    AUD --> AS
+    AS --> TRACE
+
+    B --> S
+    S --> V
+    V --> A
+    A --> M
+    V -. benchmark comparison .-> DC
+
+    D2 -->|"Policy failure"| P4
+    D8 -->|"Insufficient/conflicting evidence"| P3
+    D4 -->|"Authority required + not verified"| P3
+    D3 -->|"Legal exception + verified authority"| P2
+    D2 -->|"Legal non-exception + PASS"| P1
 ```
 
-The architecture separates interpretation from enforcement. The neural layer extracts facts; the policy registry and symbolic engine evaluate governance and procedural rules; the decision controller synthesizes the final decision; and the auditor stores the decision trail in an auditable form.
+Requests are interpreted by the neural layer and converted into structured governance facts. The symbolic layer evaluates those facts against registered policies and evidence constraints. A normalized governance context then feeds the decision controller, which applies route legality, authority, evidence, and policy-status precedence before producing the final governance outcome. The audit layer preserves the resulting decision trace.
+
+### Key architectural idea
+
+- Neural layer: interpretation and extraction
+- Symbolic layer: policy and governance enforcement
+- Decision layer: deterministic decision synthesis
+- Audit layer: traceability and provenance
+- Evaluation layer: reproducible comparison against baselines
+
+---
+
+## Demo
+
+The interactive research prototype is exposed through the existing Streamlit application:
+
+```bash
+PYTHONPATH=. .venv/bin/python -m streamlit run app.py --server.headless true --server.port 8501
+```
+
+> Screenshot capture was not completed in this environment because browser automation is unavailable here. No PNG/JPG files were fabricated or added to the repository. The live dashboard remains the source of truth for the existing interface.
+
+## What the Demo Demonstrates
+
+The implemented demo is designed to show only the features that are actually present in the codebase:
+
+- neural extraction of governance-relevant information from natural-language requests
+- symbolic policy evaluation against the policy registry and rule engine
+- evidence-aware governance checks and route/legal evaluation
+- normalized decision context before final synthesis
+- route legality, authority verification, and policy-status handling
+- deterministic decision synthesis across governance outcomes
+- auditable decision trail with provenance and persistence
 
 ---
 

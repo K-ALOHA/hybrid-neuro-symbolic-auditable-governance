@@ -101,6 +101,24 @@ def test_hash_chain_verification_on_tmp_store(tmp_path: Path):
     assert errors == []
 
 
+def test_audit_store_read_all_respects_limit_and_order(tmp_path: Path):
+    path = tmp_path / "audit.jsonl"
+    store = PersistentAuditStore(str(path))
+    store.append({"audit_id": "A1", "input": "first"})
+    store.append({"audit_id": "A2", "input": "second"})
+    store.append({"audit_id": "A3", "input": "third"})
+
+    all_records = store.read_all()
+    assert [r["audit_id"] for r in all_records] == ["A3", "A2", "A1"]
+
+    limited = store.read_all(limit=2)
+    assert [r["audit_id"] for r in limited] == ["A3", "A2"]
+    assert len(limited) == 2
+
+    contents = path.read_text(encoding="utf-8").strip().splitlines()
+    assert len(contents) == 3
+
+
 def test_conflicting_evidence_is_flagged():
     bundle = EvidenceBundle()
     bundle.add(Evidence("E1", "gem_catalogue", "gem_availability", True, "catalogue", EvidenceStatus.VERIFIED))

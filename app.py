@@ -51,6 +51,53 @@ st.markdown(f"<style>{THEME_CSS}</style>", unsafe_allow_html=True)
 # ---------------------------------------------------------------------------
 # Session state
 # ---------------------------------------------------------------------------
+def _normalize_decision_context(decision: dict[str, Any] | None) -> dict[str, Any]:
+    if not isinstance(decision, dict):
+        return {}
+
+    ctx = decision.get("decision_context") or {}
+    if isinstance(ctx, str):
+        try:
+            ctx = json.loads(ctx)
+        except (TypeError, ValueError):
+            ctx = {}
+    if not isinstance(ctx, dict):
+        ctx = {}
+
+    normalized = dict(ctx)
+    for key in (
+        "procurement_route",
+        "route_is_legal",
+        "is_exception_route",
+        "exception_route",
+        "authority_required",
+        "requires_authority_validation",
+        "authority_verified",
+        "conditional_approval_required",
+        "policy_statuses",
+        "evidence_sufficient",
+        "route",
+    ):
+        if key not in normalized and key in decision:
+            normalized[key] = decision.get(key)
+    return normalized
+
+
+def _render_html(markup: Any, *, fallback: str = "") -> None:
+    if markup is None:
+        if fallback:
+            st.markdown(fallback, unsafe_allow_html=True)
+        return
+
+    rendered = markup if isinstance(markup, str) else str(markup)
+    if not rendered.strip():
+        if fallback:
+            st.markdown(fallback, unsafe_allow_html=True)
+        return
+
+    st.markdown(rendered, unsafe_allow_html=True)
+
+
 def _init_state() -> None:
     defaults: dict[str, Any] = {
         "audit_log": [],
@@ -539,14 +586,14 @@ if run_clicked:
             time.sleep(0.25)
         progress.empty()
 
-st.markdown(
+_render_html(
     render_pipeline_tracker(
         st.session_state.neural,
         st.session_state.governor,
         st.session_state.auditor,
         animate=st.session_state.pipeline_run,
     ),
-    unsafe_allow_html=True,
+    fallback='<div class="timeline-panel"><p style="color:#64748b;font-size:0.8rem;">Pipeline tracker unavailable.</p></div>',
 )
 
 st.markdown('<hr class="divider">', unsafe_allow_html=True)
@@ -566,7 +613,7 @@ a = st.session_state.auditor
 
 c1, c2, c3 = st.columns(3)
 with c1:
-    st.markdown(
+    _render_html(
         _agent_card(
             "neural",
             "🧠",
@@ -575,10 +622,10 @@ with c1:
             n["status"],
             _render_neural_body(n.get("output"), n["status"]),
         ),
-        unsafe_allow_html=True,
+        fallback='<div class="agent-card neural"><p style="color:#64748b;font-size:0.85rem;">Neural agent unavailable.</p></div>',
     )
     if n.get("output"):
-        st.markdown(render_extraction_html(n["output"]), unsafe_allow_html=True)
+        _render_html(render_extraction_html(n["output"]))
     with st.expander("Neural — JSON output", expanded=False):
         if n.get("output"):
             extraction = n["output"].get("extraction", n["output"])
@@ -589,7 +636,7 @@ with c1:
             st.caption("No inference output yet.")
 
 with c2:
-    st.markdown(
+    _render_html(
         _agent_card(
             "governor",
             "⚖️",
@@ -598,10 +645,10 @@ with c2:
             g["status"],
             _render_governor_body(g.get("output"), g["status"]),
         ),
-        unsafe_allow_html=True,
+        fallback='<div class="agent-card governor"><p style="color:#64748b;font-size:0.85rem;">Governor agent unavailable.</p></div>',
     )
     if g.get("output"):
-        st.markdown(render_rule_cards_html(g["output"]), unsafe_allow_html=True)
+        _render_html(render_rule_cards_html(g["output"]))
     with st.expander("Governor — JSON output", expanded=False):
         if g.get("output"):
             st.code(json.dumps(g["output"].get("rules", []), indent=2), language="json")
@@ -613,7 +660,7 @@ with c2:
             st.caption("Governor awaiting neural handoff.")
 
 with c3:
-    st.markdown(
+    _render_html(
         _agent_card(
             "auditor",
             "🔐",
@@ -622,7 +669,7 @@ with c3:
             a["status"],
             _render_auditor_body(a.get("output"), a["status"]),
         ),
-        unsafe_allow_html=True,
+        fallback='<div class="agent-card auditor"><p style="color:#64748b;font-size:0.85rem;">Auditor agent unavailable.</p></div>',
     )
     if a.get("output"):
         with st.expander("Auditor — sealed decision", expanded=False):
@@ -658,14 +705,14 @@ st.markdown(
 )
 decision = st.session_state.decision
 if decision:
-    st.markdown(render_decision_html(decision), unsafe_allow_html=True)
+    _render_html(render_decision_html(decision))
     with st.expander("Governance Decision Context", expanded=True):
-        decision_context = decision.get("decision_context") or {}
+        decision_context = _normalize_decision_context(decision)
         context_payload = {
             "procurement_route": decision_context.get("procurement_route"),
             "route_is_legal": decision_context.get("route_is_legal"),
-            "is_exception_route": decision_context.get("is_exception_route"),
-            "authority_required": decision_context.get("authority_required"),
+            "is_exception_route": decision_context.get("is_exception_route") or decision_context.get("exception_route"),
+            "authority_required": decision_context.get("authority_required") or decision_context.get("requires_authority_validation"),
             "authority_verified": decision_context.get("authority_verified"),
             "conditional_approval_required": decision_context.get("conditional_approval_required"),
             "policy_statuses": decision_context.get("policy_statuses"),
@@ -723,7 +770,7 @@ st.markdown(
     unsafe_allow_html=True,
 )
 if g.get("output"):
-    st.markdown(render_governance_dashboard_html(g["output"]), unsafe_allow_html=True)
+    _render_html(render_governance_dashboard_html(g["output"]))
     with st.expander("Governance intelligence trace", expanded=False):
         st.json(
             {
@@ -750,7 +797,7 @@ st.markdown(
 )
 auditor_out = st.session_state.auditor.get("output") if st.session_state.auditor else None
 if auditor_out:
-    st.markdown(render_audit_trail_html(auditor_out), unsafe_allow_html=True)
+    _render_html(render_audit_trail_html(auditor_out))
     col_dl1, col_dl2, _ = st.columns([1, 1, 3])
     with col_dl1:
         st.download_button(
@@ -765,7 +812,7 @@ if auditor_out:
         if auditor_out.get("persistent_record_hash"):
             st.caption(f"Record hash: {auditor_out.get('persistent_record_hash')[:24]}…")
 else:
-    st.markdown(render_audit_trail_html({}), unsafe_allow_html=True)
+    _render_html(render_audit_trail_html({}), fallback='<div class="audit-trail-summary"><p style="color:#64748b;font-size:0.85rem;">Audit trail unavailable.</p></div>')
 
 st.markdown(
     render_section_header(
@@ -815,7 +862,7 @@ st.markdown(
     ),
     unsafe_allow_html=True,
 )
-st.markdown(_timeline_html(st.session_state.audit_log), unsafe_allow_html=True)
+_render_html(_timeline_html(st.session_state.audit_log), fallback='<div class="timeline-panel"><p style="color:#64748b;font-size:0.8rem;">No agent communication yet.</p></div>')
 
 st.markdown(
     render_section_header(
@@ -827,7 +874,7 @@ st.markdown(
 )
 
 st.caption("Verified benchmark values from the repository's frozen evaluation outputs.")
-st.markdown(_render_research_benchmark_table(), unsafe_allow_html=True)
+_render_html(_render_research_benchmark_table(), fallback='<div class="benchmark-panel"><p style="color:#64748b;font-size:0.85rem;">Benchmark table unavailable.</p></div>')
 st.info("The Neuro-Symbolic system achieves perfect policy identification metrics on the frozen benchmark, while remaining errors are concentrated in route selection and final decision synthesis.")
 
 st.markdown(
