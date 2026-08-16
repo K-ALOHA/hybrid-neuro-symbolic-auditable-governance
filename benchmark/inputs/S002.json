@@ -1,0 +1,19 @@
+{
+  "scenario_id": "S002",
+  "metadata": {
+    "category": "MULTI_POLICY",
+    "difficulty": "L2",
+    "counterfactual_group": "gem_violation",
+    "split": "dev"
+  },
+  "input": {
+    "request_text": "Procure laptops worth \u20b92,00,000 directly on GeM through direct purchase route without valid GeM exception."
+  },
+  "context": {
+    "amount": 200000,
+    "gem_availability": true,
+    "procurement_route": "direct_purchase",
+    "department": "Administration"
+  },
+  "evidence": []
+}

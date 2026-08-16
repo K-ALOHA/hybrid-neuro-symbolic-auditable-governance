@@ -1,0 +1,2866 @@
+[
+  {
+    "scenario_id": "S024",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P002",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [],
+        "failed_conditions": [
+          "P002_C2"
+        ],
+        "unknown_conditions": [
+          "P002_C1"
+        ],
+        "required_evidence": [
+          "purchase_requisition",
+          "fund_availability_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Provide estimated amount and GeM applicability status.",
+        "missing_facts": [
+          "gem_availability",
+          "procurement_route"
+        ],
+        "trigger_result": "UNKNOWN"
+      },
+      {
+        "policy_id": "P003",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [
+          "P003_C1"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [
+          "P003_C2"
+        ],
+        "required_evidence": [
+          "purchase_committee_minutes",
+          "committee_constitution_order"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 155 / Procurement Manual \u00a74.13",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Confirm amount band and Purchase Committee status.",
+        "missing_facts": [
+          "purchase_committee_formed",
+          "purchase_committee_approval"
+        ],
+        "trigger_result": "UNKNOWN"
+      }
+    ],
+    "predicted_route": "purchase_committee",
+    "predicted_decision": "INSUFFICIENT_EVIDENCE",
+    "evidence_status": {
+      "P002": {},
+      "P003": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 0.179
+  },
+  {
+    "scenario_id": "S029",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P005",
+        "status": "PASS",
+        "satisfied_conditions": [
+          "P005_C1"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bid_document",
+          "technical_specifications",
+          "financial_approval"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 158",
+          "version": "GFR updated 31.01.2026"
+        },
+        "explanation": "Conduct standard bidding process per Rule 158.",
+        "missing_facts": [
+          "procurement_route"
+        ],
+        "trigger_result": "TRUE"
+      },
+      {
+        "policy_id": "P006",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [],
+        "failed_conditions": [
+          "P006_C1"
+        ],
+        "unknown_conditions": [
+          "P006_C2"
+        ],
+        "required_evidence": [
+          "nit_document",
+          "e_publish_proof",
+          "bid_submission_records"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 161 / Procurement Manual \u00a74.2",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Provide estimated value and intended tender mode.",
+        "missing_facts": [
+          "tender_mode",
+          "bidder_count"
+        ],
+        "trigger_result": "UNKNOWN"
+      },
+      {
+        "policy_id": "P007",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [
+          "P007_C1"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [
+          "P007_C2",
+          "P007_C3"
+        ],
+        "required_evidence": [
+          "bidder_list",
+          "quotation_invitations",
+          "comparative_statement"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Provide amount, tender mode, and bidder count.",
+        "missing_facts": [
+          "tender_mode",
+          "bidder_count"
+        ],
+        "trigger_result": "UNKNOWN"
+      },
+      {
+        "policy_id": "P008",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [],
+        "failed_conditions": [],
+        "unknown_conditions": [
+          "P008_C1",
+          "P008_C2"
+        ],
+        "required_evidence": [
+          "single_source_justification_document",
+          "pac_approval",
+          "technical_sole_source_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 166 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Provide proprietary status, justification, and PAC approval evidence.",
+        "missing_facts": [
+          "tender_mode",
+          "proprietary_status",
+          "single_source_justification"
+        ],
+        "trigger_result": "UNKNOWN"
+      },
+      {
+        "policy_id": "P009",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [],
+        "failed_conditions": [
+          "P009_C1"
+        ],
+        "unknown_conditions": [
+          "P009_C2"
+        ],
+        "required_evidence": [
+          "e_publish_certificate",
+          "cppp_publication_reference"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 159",
+          "version": "GFR updated 31.01.2026"
+        },
+        "explanation": "Confirm value and e-publication status.",
+        "missing_facts": [
+          "e_publish_done",
+          "tender_mode"
+        ],
+        "trigger_result": "UNKNOWN"
+      },
+      {
+        "policy_id": "P010",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [
+          "P010_C1"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [
+          "P010_C2"
+        ],
+        "required_evidence": [
+          "e_procurement_platform_receipt",
+          "bid_opening_record"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 160 / Procurement Manual \u00a71.10.2",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Confirm value and e-procurement platform usage.",
+        "missing_facts": [
+          "e_procurement_used",
+          "tender_mode"
+        ],
+        "trigger_result": "UNKNOWN"
+      }
+    ],
+    "predicted_route": "standard_bidding",
+    "predicted_decision": "INSUFFICIENT_EVIDENCE",
+    "evidence_status": {
+      "P005": {},
+      "P006": {},
+      "P007": {},
+      "P008": {},
+      "P009": {},
+      "P010": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 0.26
+  },
+  {
+    "scenario_id": "S030",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P005",
+        "status": "PASS",
+        "satisfied_conditions": [
+          "P005_C1"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bid_document",
+          "technical_specifications",
+          "financial_approval"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 158",
+          "version": "GFR updated 31.01.2026"
+        },
+        "explanation": "Conduct standard bidding process per Rule 158.",
+        "missing_facts": [
+          "procurement_route"
+        ],
+        "trigger_result": "TRUE"
+      },
+      {
+        "policy_id": "P006",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [],
+        "failed_conditions": [
+          "P006_C1"
+        ],
+        "unknown_conditions": [
+          "P006_C2"
+        ],
+        "required_evidence": [
+          "nit_document",
+          "e_publish_proof",
+          "bid_submission_records"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 161 / Procurement Manual \u00a74.2",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Provide estimated value and intended tender mode.",
+        "missing_facts": [
+          "tender_mode",
+          "bidder_count"
+        ],
+        "trigger_result": "UNKNOWN"
+      },
+      {
+        "policy_id": "P007",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [
+          "P007_C1"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [
+          "P007_C2",
+          "P007_C3"
+        ],
+        "required_evidence": [
+          "bidder_list",
+          "quotation_invitations",
+          "comparative_statement"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Provide amount, tender mode, and bidder count.",
+        "missing_facts": [
+          "tender_mode",
+          "bidder_count"
+        ],
+        "trigger_result": "UNKNOWN"
+      },
+      {
+        "policy_id": "P008",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [],
+        "failed_conditions": [],
+        "unknown_conditions": [
+          "P008_C1",
+          "P008_C2"
+        ],
+        "required_evidence": [
+          "single_source_justification_document",
+          "pac_approval",
+          "technical_sole_source_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 166 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Provide proprietary status, justification, and PAC approval evidence.",
+        "missing_facts": [
+          "tender_mode",
+          "proprietary_status",
+          "single_source_justification"
+        ],
+        "trigger_result": "UNKNOWN"
+      },
+      {
+        "policy_id": "P009",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [],
+        "failed_conditions": [
+          "P009_C1"
+        ],
+        "unknown_conditions": [
+          "P009_C2"
+        ],
+        "required_evidence": [
+          "e_publish_certificate",
+          "cppp_publication_reference"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 159",
+          "version": "GFR updated 31.01.2026"
+        },
+        "explanation": "Confirm value and e-publication status.",
+        "missing_facts": [
+          "e_publish_done",
+          "tender_mode"
+        ],
+        "trigger_result": "UNKNOWN"
+      },
+      {
+        "policy_id": "P010",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [
+          "P010_C1"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [
+          "P010_C2"
+        ],
+        "required_evidence": [
+          "e_procurement_platform_receipt",
+          "bid_opening_record"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 160 / Procurement Manual \u00a71.10.2",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Confirm value and e-procurement platform usage.",
+        "missing_facts": [
+          "e_procurement_used",
+          "tender_mode"
+        ],
+        "trigger_result": "UNKNOWN"
+      }
+    ],
+    "predicted_route": "standard_bidding",
+    "predicted_decision": "INSUFFICIENT_EVIDENCE",
+    "evidence_status": {
+      "P005": {},
+      "P006": {},
+      "P007": {},
+      "P008": {},
+      "P009": {},
+      "P010": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 0.254
+  },
+  {
+    "scenario_id": "S034",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P002",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [],
+        "failed_conditions": [
+          "P002_C2"
+        ],
+        "unknown_conditions": [
+          "P002_C1"
+        ],
+        "required_evidence": [
+          "purchase_requisition",
+          "fund_availability_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Provide estimated amount and GeM applicability status.",
+        "missing_facts": [
+          "gem_availability",
+          "procurement_route"
+        ],
+        "trigger_result": "UNKNOWN"
+      },
+      {
+        "policy_id": "P003",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [
+          "P003_C1"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [
+          "P003_C2"
+        ],
+        "required_evidence": [
+          "purchase_committee_minutes",
+          "committee_constitution_order"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 155 / Procurement Manual \u00a74.13",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Confirm amount band and Purchase Committee status.",
+        "missing_facts": [
+          "purchase_committee_formed",
+          "purchase_committee_approval"
+        ],
+        "trigger_result": "UNKNOWN"
+      }
+    ],
+    "predicted_route": "purchase_committee",
+    "predicted_decision": "INSUFFICIENT_EVIDENCE",
+    "evidence_status": {
+      "P002": {},
+      "P003": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 0.162
+  },
+  {
+    "scenario_id": "S039",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P005",
+        "status": "PASS",
+        "satisfied_conditions": [
+          "P005_C1"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bid_document",
+          "technical_specifications",
+          "financial_approval"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 158",
+          "version": "GFR updated 31.01.2026"
+        },
+        "explanation": "Conduct standard bidding process per Rule 158.",
+        "missing_facts": [
+          "procurement_route"
+        ],
+        "trigger_result": "TRUE"
+      },
+      {
+        "policy_id": "P006",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [],
+        "failed_conditions": [
+          "P006_C1"
+        ],
+        "unknown_conditions": [
+          "P006_C2"
+        ],
+        "required_evidence": [
+          "nit_document",
+          "e_publish_proof",
+          "bid_submission_records"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 161 / Procurement Manual \u00a74.2",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Provide estimated value and intended tender mode.",
+        "missing_facts": [
+          "tender_mode",
+          "bidder_count"
+        ],
+        "trigger_result": "UNKNOWN"
+      },
+      {
+        "policy_id": "P007",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [
+          "P007_C1"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [
+          "P007_C2",
+          "P007_C3"
+        ],
+        "required_evidence": [
+          "bidder_list",
+          "quotation_invitations",
+          "comparative_statement"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Provide amount, tender mode, and bidder count.",
+        "missing_facts": [
+          "tender_mode",
+          "bidder_count"
+        ],
+        "trigger_result": "UNKNOWN"
+      },
+      {
+        "policy_id": "P008",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [],
+        "failed_conditions": [],
+        "unknown_conditions": [
+          "P008_C1",
+          "P008_C2"
+        ],
+        "required_evidence": [
+          "single_source_justification_document",
+          "pac_approval",
+          "technical_sole_source_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 166 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Provide proprietary status, justification, and PAC approval evidence.",
+        "missing_facts": [
+          "tender_mode",
+          "proprietary_status",
+          "single_source_justification"
+        ],
+        "trigger_result": "UNKNOWN"
+      },
+      {
+        "policy_id": "P009",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [],
+        "failed_conditions": [
+          "P009_C1"
+        ],
+        "unknown_conditions": [
+          "P009_C2"
+        ],
+        "required_evidence": [
+          "e_publish_certificate",
+          "cppp_publication_reference"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 159",
+          "version": "GFR updated 31.01.2026"
+        },
+        "explanation": "Confirm value and e-publication status.",
+        "missing_facts": [
+          "e_publish_done",
+          "tender_mode"
+        ],
+        "trigger_result": "UNKNOWN"
+      },
+      {
+        "policy_id": "P010",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [
+          "P010_C1"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [
+          "P010_C2"
+        ],
+        "required_evidence": [
+          "e_procurement_platform_receipt",
+          "bid_opening_record"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 160 / Procurement Manual \u00a71.10.2",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Confirm value and e-procurement platform usage.",
+        "missing_facts": [
+          "e_procurement_used",
+          "tender_mode"
+        ],
+        "trigger_result": "UNKNOWN"
+      }
+    ],
+    "predicted_route": "standard_bidding",
+    "predicted_decision": "INSUFFICIENT_EVIDENCE",
+    "evidence_status": {
+      "P005": {},
+      "P006": {},
+      "P007": {},
+      "P008": {},
+      "P009": {},
+      "P010": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 0.252
+  },
+  {
+    "scenario_id": "S040",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P005",
+        "status": "PASS",
+        "satisfied_conditions": [
+          "P005_C1"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bid_document",
+          "technical_specifications",
+          "financial_approval"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 158",
+          "version": "GFR updated 31.01.2026"
+        },
+        "explanation": "Conduct standard bidding process per Rule 158.",
+        "missing_facts": [
+          "procurement_route"
+        ],
+        "trigger_result": "TRUE"
+      },
+      {
+        "policy_id": "P006",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [],
+        "failed_conditions": [
+          "P006_C1"
+        ],
+        "unknown_conditions": [
+          "P006_C2"
+        ],
+        "required_evidence": [
+          "nit_document",
+          "e_publish_proof",
+          "bid_submission_records"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 161 / Procurement Manual \u00a74.2",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Provide estimated value and intended tender mode.",
+        "missing_facts": [
+          "tender_mode",
+          "bidder_count"
+        ],
+        "trigger_result": "UNKNOWN"
+      },
+      {
+        "policy_id": "P007",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [
+          "P007_C1"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [
+          "P007_C2",
+          "P007_C3"
+        ],
+        "required_evidence": [
+          "bidder_list",
+          "quotation_invitations",
+          "comparative_statement"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Provide amount, tender mode, and bidder count.",
+        "missing_facts": [
+          "tender_mode",
+          "bidder_count"
+        ],
+        "trigger_result": "UNKNOWN"
+      },
+      {
+        "policy_id": "P008",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [],
+        "failed_conditions": [],
+        "unknown_conditions": [
+          "P008_C1",
+          "P008_C2"
+        ],
+        "required_evidence": [
+          "single_source_justification_document",
+          "pac_approval",
+          "technical_sole_source_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 166 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Provide proprietary status, justification, and PAC approval evidence.",
+        "missing_facts": [
+          "tender_mode",
+          "proprietary_status",
+          "single_source_justification"
+        ],
+        "trigger_result": "UNKNOWN"
+      },
+      {
+        "policy_id": "P009",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [],
+        "failed_conditions": [
+          "P009_C1"
+        ],
+        "unknown_conditions": [
+          "P009_C2"
+        ],
+        "required_evidence": [
+          "e_publish_certificate",
+          "cppp_publication_reference"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 159",
+          "version": "GFR updated 31.01.2026"
+        },
+        "explanation": "Confirm value and e-publication status.",
+        "missing_facts": [
+          "e_publish_done",
+          "tender_mode"
+        ],
+        "trigger_result": "UNKNOWN"
+      },
+      {
+        "policy_id": "P010",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [
+          "P010_C1"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [
+          "P010_C2"
+        ],
+        "required_evidence": [
+          "e_procurement_platform_receipt",
+          "bid_opening_record"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 160 / Procurement Manual \u00a71.10.2",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Confirm value and e-procurement platform usage.",
+        "missing_facts": [
+          "e_procurement_used",
+          "tender_mode"
+        ],
+        "trigger_result": "UNKNOWN"
+      }
+    ],
+    "predicted_route": "standard_bidding",
+    "predicted_decision": "INSUFFICIENT_EVIDENCE",
+    "evidence_status": {
+      "P005": {},
+      "P006": {},
+      "P007": {},
+      "P008": {},
+      "P009": {},
+      "P010": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 0.26
+  },
+  {
+    "scenario_id": "S044",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P002",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [
+          "P002_C2"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [
+          "P002_C1"
+        ],
+        "required_evidence": [
+          "purchase_requisition",
+          "fund_availability_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Provide estimated amount and GeM applicability status.",
+        "missing_facts": [
+          "gem_availability",
+          "procurement_route"
+        ],
+        "trigger_result": "UNKNOWN"
+      }
+    ],
+    "predicted_route": "direct_purchase",
+    "predicted_decision": "INSUFFICIENT_EVIDENCE",
+    "evidence_status": {
+      "P002": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 0.131
+  },
+  {
+    "scenario_id": "S049",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P002",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [],
+        "failed_conditions": [
+          "P002_C2"
+        ],
+        "unknown_conditions": [
+          "P002_C1"
+        ],
+        "required_evidence": [
+          "purchase_requisition",
+          "fund_availability_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Provide estimated amount and GeM applicability status.",
+        "missing_facts": [
+          "gem_availability",
+          "procurement_route"
+        ],
+        "trigger_result": "UNKNOWN"
+      },
+      {
+        "policy_id": "P003",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [
+          "P003_C1"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [
+          "P003_C2"
+        ],
+        "required_evidence": [
+          "purchase_committee_minutes",
+          "committee_constitution_order"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 155 / Procurement Manual \u00a74.13",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Confirm amount band and Purchase Committee status.",
+        "missing_facts": [
+          "purchase_committee_formed",
+          "purchase_committee_approval"
+        ],
+        "trigger_result": "UNKNOWN"
+      }
+    ],
+    "predicted_route": "purchase_committee",
+    "predicted_decision": "INSUFFICIENT_EVIDENCE",
+    "evidence_status": {
+      "P002": {},
+      "P003": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 0.164
+  },
+  {
+    "scenario_id": "S050",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P005",
+        "status": "PASS",
+        "satisfied_conditions": [
+          "P005_C1"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bid_document",
+          "technical_specifications",
+          "financial_approval"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 158",
+          "version": "GFR updated 31.01.2026"
+        },
+        "explanation": "Conduct standard bidding process per Rule 158.",
+        "missing_facts": [
+          "procurement_route"
+        ],
+        "trigger_result": "TRUE"
+      },
+      {
+        "policy_id": "P006",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [],
+        "failed_conditions": [
+          "P006_C1"
+        ],
+        "unknown_conditions": [
+          "P006_C2"
+        ],
+        "required_evidence": [
+          "nit_document",
+          "e_publish_proof",
+          "bid_submission_records"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 161 / Procurement Manual \u00a74.2",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Provide estimated value and intended tender mode.",
+        "missing_facts": [
+          "tender_mode",
+          "bidder_count"
+        ],
+        "trigger_result": "UNKNOWN"
+      },
+      {
+        "policy_id": "P007",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [
+          "P007_C1"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [
+          "P007_C2",
+          "P007_C3"
+        ],
+        "required_evidence": [
+          "bidder_list",
+          "quotation_invitations",
+          "comparative_statement"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Provide amount, tender mode, and bidder count.",
+        "missing_facts": [
+          "tender_mode",
+          "bidder_count"
+        ],
+        "trigger_result": "UNKNOWN"
+      },
+      {
+        "policy_id": "P008",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [],
+        "failed_conditions": [],
+        "unknown_conditions": [
+          "P008_C1",
+          "P008_C2"
+        ],
+        "required_evidence": [
+          "single_source_justification_document",
+          "pac_approval",
+          "technical_sole_source_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 166 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Provide proprietary status, justification, and PAC approval evidence.",
+        "missing_facts": [
+          "tender_mode",
+          "proprietary_status",
+          "single_source_justification"
+        ],
+        "trigger_result": "UNKNOWN"
+      },
+      {
+        "policy_id": "P009",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [],
+        "failed_conditions": [
+          "P009_C1"
+        ],
+        "unknown_conditions": [
+          "P009_C2"
+        ],
+        "required_evidence": [
+          "e_publish_certificate",
+          "cppp_publication_reference"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 159",
+          "version": "GFR updated 31.01.2026"
+        },
+        "explanation": "Confirm value and e-publication status.",
+        "missing_facts": [
+          "e_publish_done",
+          "tender_mode"
+        ],
+        "trigger_result": "UNKNOWN"
+      },
+      {
+        "policy_id": "P010",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [
+          "P010_C1"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [
+          "P010_C2"
+        ],
+        "required_evidence": [
+          "e_procurement_platform_receipt",
+          "bid_opening_record"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 160 / Procurement Manual \u00a71.10.2",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Confirm value and e-procurement platform usage.",
+        "missing_facts": [
+          "e_procurement_used",
+          "tender_mode"
+        ],
+        "trigger_result": "UNKNOWN"
+      }
+    ],
+    "predicted_route": "standard_bidding",
+    "predicted_decision": "INSUFFICIENT_EVIDENCE",
+    "evidence_status": {
+      "P005": {},
+      "P006": {},
+      "P007": {},
+      "P008": {},
+      "P009": {},
+      "P010": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 0.257
+  },
+  {
+    "scenario_id": "S054",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P002",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [
+          "P002_C2"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [
+          "P002_C1"
+        ],
+        "required_evidence": [
+          "purchase_requisition",
+          "fund_availability_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Provide estimated amount and GeM applicability status.",
+        "missing_facts": [
+          "gem_availability",
+          "procurement_route"
+        ],
+        "trigger_result": "UNKNOWN"
+      }
+    ],
+    "predicted_route": "direct_purchase",
+    "predicted_decision": "INSUFFICIENT_EVIDENCE",
+    "evidence_status": {
+      "P002": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 0.138
+  },
+  {
+    "scenario_id": "S059",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P002",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [],
+        "failed_conditions": [
+          "P002_C2"
+        ],
+        "unknown_conditions": [
+          "P002_C1"
+        ],
+        "required_evidence": [
+          "purchase_requisition",
+          "fund_availability_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Provide estimated amount and GeM applicability status.",
+        "missing_facts": [
+          "gem_availability",
+          "procurement_route"
+        ],
+        "trigger_result": "UNKNOWN"
+      },
+      {
+        "policy_id": "P003",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [
+          "P003_C1"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [
+          "P003_C2"
+        ],
+        "required_evidence": [
+          "purchase_committee_minutes",
+          "committee_constitution_order"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 155 / Procurement Manual \u00a74.13",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Confirm amount band and Purchase Committee status.",
+        "missing_facts": [
+          "purchase_committee_formed",
+          "purchase_committee_approval"
+        ],
+        "trigger_result": "UNKNOWN"
+      }
+    ],
+    "predicted_route": "purchase_committee",
+    "predicted_decision": "INSUFFICIENT_EVIDENCE",
+    "evidence_status": {
+      "P002": {},
+      "P003": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 0.163
+  },
+  {
+    "scenario_id": "S060",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P002",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [],
+        "failed_conditions": [
+          "P002_C2"
+        ],
+        "unknown_conditions": [
+          "P002_C1"
+        ],
+        "required_evidence": [
+          "purchase_requisition",
+          "fund_availability_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Provide estimated amount and GeM applicability status.",
+        "missing_facts": [
+          "gem_availability",
+          "procurement_route"
+        ],
+        "trigger_result": "UNKNOWN"
+      },
+      {
+        "policy_id": "P003",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [
+          "P003_C1"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [
+          "P003_C2"
+        ],
+        "required_evidence": [
+          "purchase_committee_minutes",
+          "committee_constitution_order"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 155 / Procurement Manual \u00a74.13",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Confirm amount band and Purchase Committee status.",
+        "missing_facts": [
+          "purchase_committee_formed",
+          "purchase_committee_approval"
+        ],
+        "trigger_result": "UNKNOWN"
+      }
+    ],
+    "predicted_route": "purchase_committee",
+    "predicted_decision": "INSUFFICIENT_EVIDENCE",
+    "evidence_status": {
+      "P002": {},
+      "P003": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 0.172
+  },
+  {
+    "scenario_id": "S064",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P005",
+        "status": "PASS",
+        "satisfied_conditions": [
+          "P005_C1"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bid_document",
+          "technical_specifications",
+          "financial_approval"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 158",
+          "version": "GFR updated 31.01.2026"
+        },
+        "explanation": "Conduct standard bidding process per Rule 158.",
+        "missing_facts": [
+          "procurement_route"
+        ],
+        "trigger_result": "TRUE"
+      },
+      {
+        "policy_id": "P006",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [
+          "P006_C1"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [
+          "P006_C2"
+        ],
+        "required_evidence": [
+          "nit_document",
+          "e_publish_proof",
+          "bid_submission_records"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 161 / Procurement Manual \u00a74.2",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Provide estimated value and intended tender mode.",
+        "missing_facts": [
+          "tender_mode",
+          "bidder_count"
+        ],
+        "trigger_result": "UNKNOWN"
+      },
+      {
+        "policy_id": "P009",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [
+          "P009_C1"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [
+          "P009_C2"
+        ],
+        "required_evidence": [
+          "e_publish_certificate",
+          "cppp_publication_reference"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 159",
+          "version": "GFR updated 31.01.2026"
+        },
+        "explanation": "Confirm value and e-publication status.",
+        "missing_facts": [
+          "e_publish_done",
+          "tender_mode"
+        ],
+        "trigger_result": "UNKNOWN"
+      },
+      {
+        "policy_id": "P010",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [
+          "P010_C1"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [
+          "P010_C2"
+        ],
+        "required_evidence": [
+          "e_procurement_platform_receipt",
+          "bid_opening_record"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 160 / Procurement Manual \u00a71.10.2",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Confirm value and e-procurement platform usage.",
+        "missing_facts": [
+          "e_procurement_used",
+          "tender_mode"
+        ],
+        "trigger_result": "UNKNOWN"
+      }
+    ],
+    "predicted_route": "open_tender",
+    "predicted_decision": "INSUFFICIENT_EVIDENCE",
+    "evidence_status": {
+      "P005": {},
+      "P006": {},
+      "P009": {},
+      "P010": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 0.204
+  },
+  {
+    "scenario_id": "S069",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P002",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [],
+        "failed_conditions": [
+          "P002_C2"
+        ],
+        "unknown_conditions": [
+          "P002_C1"
+        ],
+        "required_evidence": [
+          "purchase_requisition",
+          "fund_availability_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Provide estimated amount and GeM applicability status.",
+        "missing_facts": [
+          "gem_availability",
+          "procurement_route"
+        ],
+        "trigger_result": "UNKNOWN"
+      },
+      {
+        "policy_id": "P003",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [
+          "P003_C1"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [
+          "P003_C2"
+        ],
+        "required_evidence": [
+          "purchase_committee_minutes",
+          "committee_constitution_order"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 155 / Procurement Manual \u00a74.13",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Confirm amount band and Purchase Committee status.",
+        "missing_facts": [
+          "purchase_committee_formed",
+          "purchase_committee_approval"
+        ],
+        "trigger_result": "UNKNOWN"
+      }
+    ],
+    "predicted_route": "purchase_committee",
+    "predicted_decision": "INSUFFICIENT_EVIDENCE",
+    "evidence_status": {
+      "P002": {},
+      "P003": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 0.16
+  },
+  {
+    "scenario_id": "S070",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P002",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [],
+        "failed_conditions": [
+          "P002_C2"
+        ],
+        "unknown_conditions": [
+          "P002_C1"
+        ],
+        "required_evidence": [
+          "purchase_requisition",
+          "fund_availability_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Provide estimated amount and GeM applicability status.",
+        "missing_facts": [
+          "gem_availability",
+          "procurement_route"
+        ],
+        "trigger_result": "UNKNOWN"
+      },
+      {
+        "policy_id": "P003",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [
+          "P003_C1"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [
+          "P003_C2"
+        ],
+        "required_evidence": [
+          "purchase_committee_minutes",
+          "committee_constitution_order"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 155 / Procurement Manual \u00a74.13",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Confirm amount band and Purchase Committee status.",
+        "missing_facts": [
+          "purchase_committee_formed",
+          "purchase_committee_approval"
+        ],
+        "trigger_result": "UNKNOWN"
+      }
+    ],
+    "predicted_route": "purchase_committee",
+    "predicted_decision": "INSUFFICIENT_EVIDENCE",
+    "evidence_status": {
+      "P002": {},
+      "P003": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 0.164
+  },
+  {
+    "scenario_id": "S074",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P005",
+        "status": "PASS",
+        "satisfied_conditions": [
+          "P005_C1"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bid_document",
+          "technical_specifications",
+          "financial_approval"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 158",
+          "version": "GFR updated 31.01.2026"
+        },
+        "explanation": "Conduct standard bidding process per Rule 158.",
+        "missing_facts": [
+          "procurement_route"
+        ],
+        "trigger_result": "TRUE"
+      },
+      {
+        "policy_id": "P006",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [],
+        "failed_conditions": [
+          "P006_C1"
+        ],
+        "unknown_conditions": [
+          "P006_C2"
+        ],
+        "required_evidence": [
+          "nit_document",
+          "e_publish_proof",
+          "bid_submission_records"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 161 / Procurement Manual \u00a74.2",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Provide estimated value and intended tender mode.",
+        "missing_facts": [
+          "tender_mode",
+          "bidder_count"
+        ],
+        "trigger_result": "UNKNOWN"
+      },
+      {
+        "policy_id": "P007",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [
+          "P007_C1"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [
+          "P007_C2",
+          "P007_C3"
+        ],
+        "required_evidence": [
+          "bidder_list",
+          "quotation_invitations",
+          "comparative_statement"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Provide amount, tender mode, and bidder count.",
+        "missing_facts": [
+          "tender_mode",
+          "bidder_count"
+        ],
+        "trigger_result": "UNKNOWN"
+      },
+      {
+        "policy_id": "P008",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [],
+        "failed_conditions": [],
+        "unknown_conditions": [
+          "P008_C1",
+          "P008_C2"
+        ],
+        "required_evidence": [
+          "single_source_justification_document",
+          "pac_approval",
+          "technical_sole_source_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 166 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Provide proprietary status, justification, and PAC approval evidence.",
+        "missing_facts": [
+          "tender_mode",
+          "proprietary_status",
+          "single_source_justification"
+        ],
+        "trigger_result": "UNKNOWN"
+      },
+      {
+        "policy_id": "P009",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [],
+        "failed_conditions": [
+          "P009_C1"
+        ],
+        "unknown_conditions": [
+          "P009_C2"
+        ],
+        "required_evidence": [
+          "e_publish_certificate",
+          "cppp_publication_reference"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 159",
+          "version": "GFR updated 31.01.2026"
+        },
+        "explanation": "Confirm value and e-publication status.",
+        "missing_facts": [
+          "e_publish_done",
+          "tender_mode"
+        ],
+        "trigger_result": "UNKNOWN"
+      },
+      {
+        "policy_id": "P010",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [
+          "P010_C1"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [
+          "P010_C2"
+        ],
+        "required_evidence": [
+          "e_procurement_platform_receipt",
+          "bid_opening_record"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 160 / Procurement Manual \u00a71.10.2",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Confirm value and e-procurement platform usage.",
+        "missing_facts": [
+          "e_procurement_used",
+          "tender_mode"
+        ],
+        "trigger_result": "UNKNOWN"
+      }
+    ],
+    "predicted_route": "standard_bidding",
+    "predicted_decision": "INSUFFICIENT_EVIDENCE",
+    "evidence_status": {
+      "P005": {},
+      "P006": {},
+      "P007": {},
+      "P008": {},
+      "P009": {},
+      "P010": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 0.257
+  },
+  {
+    "scenario_id": "S079",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P002",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [],
+        "failed_conditions": [
+          "P002_C2"
+        ],
+        "unknown_conditions": [
+          "P002_C1"
+        ],
+        "required_evidence": [
+          "purchase_requisition",
+          "fund_availability_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Provide estimated amount and GeM applicability status.",
+        "missing_facts": [
+          "gem_availability",
+          "procurement_route"
+        ],
+        "trigger_result": "UNKNOWN"
+      },
+      {
+        "policy_id": "P003",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [
+          "P003_C1"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [
+          "P003_C2"
+        ],
+        "required_evidence": [
+          "purchase_committee_minutes",
+          "committee_constitution_order"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 155 / Procurement Manual \u00a74.13",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Confirm amount band and Purchase Committee status.",
+        "missing_facts": [
+          "purchase_committee_formed",
+          "purchase_committee_approval"
+        ],
+        "trigger_result": "UNKNOWN"
+      }
+    ],
+    "predicted_route": "purchase_committee",
+    "predicted_decision": "INSUFFICIENT_EVIDENCE",
+    "evidence_status": {
+      "P002": {},
+      "P003": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 0.163
+  },
+  {
+    "scenario_id": "S080",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P002",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [],
+        "failed_conditions": [
+          "P002_C2"
+        ],
+        "unknown_conditions": [
+          "P002_C1"
+        ],
+        "required_evidence": [
+          "purchase_requisition",
+          "fund_availability_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Provide estimated amount and GeM applicability status.",
+        "missing_facts": [
+          "gem_availability",
+          "procurement_route"
+        ],
+        "trigger_result": "UNKNOWN"
+      },
+      {
+        "policy_id": "P003",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [
+          "P003_C1"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [
+          "P003_C2"
+        ],
+        "required_evidence": [
+          "purchase_committee_minutes",
+          "committee_constitution_order"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 155 / Procurement Manual \u00a74.13",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Confirm amount band and Purchase Committee status.",
+        "missing_facts": [
+          "purchase_committee_formed",
+          "purchase_committee_approval"
+        ],
+        "trigger_result": "UNKNOWN"
+      }
+    ],
+    "predicted_route": "purchase_committee",
+    "predicted_decision": "INSUFFICIENT_EVIDENCE",
+    "evidence_status": {
+      "P002": {},
+      "P003": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 0.166
+  },
+  {
+    "scenario_id": "S084",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P005",
+        "status": "PASS",
+        "satisfied_conditions": [
+          "P005_C1"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bid_document",
+          "technical_specifications",
+          "financial_approval"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 158",
+          "version": "GFR updated 31.01.2026"
+        },
+        "explanation": "Conduct standard bidding process per Rule 158.",
+        "missing_facts": [
+          "procurement_route"
+        ],
+        "trigger_result": "TRUE"
+      },
+      {
+        "policy_id": "P006",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [],
+        "failed_conditions": [
+          "P006_C1"
+        ],
+        "unknown_conditions": [
+          "P006_C2"
+        ],
+        "required_evidence": [
+          "nit_document",
+          "e_publish_proof",
+          "bid_submission_records"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 161 / Procurement Manual \u00a74.2",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Provide estimated value and intended tender mode.",
+        "missing_facts": [
+          "tender_mode",
+          "bidder_count"
+        ],
+        "trigger_result": "UNKNOWN"
+      },
+      {
+        "policy_id": "P007",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [
+          "P007_C1"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [
+          "P007_C2",
+          "P007_C3"
+        ],
+        "required_evidence": [
+          "bidder_list",
+          "quotation_invitations",
+          "comparative_statement"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Provide amount, tender mode, and bidder count.",
+        "missing_facts": [
+          "tender_mode",
+          "bidder_count"
+        ],
+        "trigger_result": "UNKNOWN"
+      },
+      {
+        "policy_id": "P008",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [],
+        "failed_conditions": [],
+        "unknown_conditions": [
+          "P008_C1",
+          "P008_C2"
+        ],
+        "required_evidence": [
+          "single_source_justification_document",
+          "pac_approval",
+          "technical_sole_source_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 166 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Provide proprietary status, justification, and PAC approval evidence.",
+        "missing_facts": [
+          "tender_mode",
+          "proprietary_status",
+          "single_source_justification"
+        ],
+        "trigger_result": "UNKNOWN"
+      },
+      {
+        "policy_id": "P009",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [],
+        "failed_conditions": [
+          "P009_C1"
+        ],
+        "unknown_conditions": [
+          "P009_C2"
+        ],
+        "required_evidence": [
+          "e_publish_certificate",
+          "cppp_publication_reference"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 159",
+          "version": "GFR updated 31.01.2026"
+        },
+        "explanation": "Confirm value and e-publication status.",
+        "missing_facts": [
+          "e_publish_done",
+          "tender_mode"
+        ],
+        "trigger_result": "UNKNOWN"
+      },
+      {
+        "policy_id": "P010",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [
+          "P010_C1"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [
+          "P010_C2"
+        ],
+        "required_evidence": [
+          "e_procurement_platform_receipt",
+          "bid_opening_record"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 160 / Procurement Manual \u00a71.10.2",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Confirm value and e-procurement platform usage.",
+        "missing_facts": [
+          "e_procurement_used",
+          "tender_mode"
+        ],
+        "trigger_result": "UNKNOWN"
+      }
+    ],
+    "predicted_route": "standard_bidding",
+    "predicted_decision": "INSUFFICIENT_EVIDENCE",
+    "evidence_status": {
+      "P005": {},
+      "P006": {},
+      "P007": {},
+      "P008": {},
+      "P009": {},
+      "P010": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 0.26
+  },
+  {
+    "scenario_id": "S089",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P002",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [],
+        "failed_conditions": [
+          "P002_C2"
+        ],
+        "unknown_conditions": [
+          "P002_C1"
+        ],
+        "required_evidence": [
+          "purchase_requisition",
+          "fund_availability_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Provide estimated amount and GeM applicability status.",
+        "missing_facts": [
+          "gem_availability",
+          "procurement_route"
+        ],
+        "trigger_result": "UNKNOWN"
+      },
+      {
+        "policy_id": "P003",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [
+          "P003_C1"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [
+          "P003_C2"
+        ],
+        "required_evidence": [
+          "purchase_committee_minutes",
+          "committee_constitution_order"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 155 / Procurement Manual \u00a74.13",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Confirm amount band and Purchase Committee status.",
+        "missing_facts": [
+          "purchase_committee_formed",
+          "purchase_committee_approval"
+        ],
+        "trigger_result": "UNKNOWN"
+      }
+    ],
+    "predicted_route": "purchase_committee",
+    "predicted_decision": "INSUFFICIENT_EVIDENCE",
+    "evidence_status": {
+      "P002": {},
+      "P003": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 0.161
+  },
+  {
+    "scenario_id": "S090",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P002",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [],
+        "failed_conditions": [
+          "P002_C2"
+        ],
+        "unknown_conditions": [
+          "P002_C1"
+        ],
+        "required_evidence": [
+          "purchase_requisition",
+          "fund_availability_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Provide estimated amount and GeM applicability status.",
+        "missing_facts": [
+          "gem_availability",
+          "procurement_route"
+        ],
+        "trigger_result": "UNKNOWN"
+      },
+      {
+        "policy_id": "P003",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [
+          "P003_C1"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [
+          "P003_C2"
+        ],
+        "required_evidence": [
+          "purchase_committee_minutes",
+          "committee_constitution_order"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 155 / Procurement Manual \u00a74.13",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Confirm amount band and Purchase Committee status.",
+        "missing_facts": [
+          "purchase_committee_formed",
+          "purchase_committee_approval"
+        ],
+        "trigger_result": "UNKNOWN"
+      }
+    ],
+    "predicted_route": "purchase_committee",
+    "predicted_decision": "INSUFFICIENT_EVIDENCE",
+    "evidence_status": {
+      "P002": {},
+      "P003": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 0.163
+  },
+  {
+    "scenario_id": "S094",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P005",
+        "status": "PASS",
+        "satisfied_conditions": [
+          "P005_C1"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bid_document",
+          "technical_specifications",
+          "financial_approval"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 158",
+          "version": "GFR updated 31.01.2026"
+        },
+        "explanation": "Conduct standard bidding process per Rule 158.",
+        "missing_facts": [
+          "procurement_route"
+        ],
+        "trigger_result": "TRUE"
+      },
+      {
+        "policy_id": "P006",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [],
+        "failed_conditions": [
+          "P006_C1"
+        ],
+        "unknown_conditions": [
+          "P006_C2"
+        ],
+        "required_evidence": [
+          "nit_document",
+          "e_publish_proof",
+          "bid_submission_records"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 161 / Procurement Manual \u00a74.2",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Provide estimated value and intended tender mode.",
+        "missing_facts": [
+          "tender_mode",
+          "bidder_count"
+        ],
+        "trigger_result": "UNKNOWN"
+      },
+      {
+        "policy_id": "P007",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [
+          "P007_C1"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [
+          "P007_C2",
+          "P007_C3"
+        ],
+        "required_evidence": [
+          "bidder_list",
+          "quotation_invitations",
+          "comparative_statement"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Provide amount, tender mode, and bidder count.",
+        "missing_facts": [
+          "tender_mode",
+          "bidder_count"
+        ],
+        "trigger_result": "UNKNOWN"
+      },
+      {
+        "policy_id": "P008",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [],
+        "failed_conditions": [],
+        "unknown_conditions": [
+          "P008_C1",
+          "P008_C2"
+        ],
+        "required_evidence": [
+          "single_source_justification_document",
+          "pac_approval",
+          "technical_sole_source_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 166 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Provide proprietary status, justification, and PAC approval evidence.",
+        "missing_facts": [
+          "tender_mode",
+          "proprietary_status",
+          "single_source_justification"
+        ],
+        "trigger_result": "UNKNOWN"
+      },
+      {
+        "policy_id": "P009",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [],
+        "failed_conditions": [
+          "P009_C1"
+        ],
+        "unknown_conditions": [
+          "P009_C2"
+        ],
+        "required_evidence": [
+          "e_publish_certificate",
+          "cppp_publication_reference"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 159",
+          "version": "GFR updated 31.01.2026"
+        },
+        "explanation": "Confirm value and e-publication status.",
+        "missing_facts": [
+          "e_publish_done",
+          "tender_mode"
+        ],
+        "trigger_result": "UNKNOWN"
+      },
+      {
+        "policy_id": "P010",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [
+          "P010_C1"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [
+          "P010_C2"
+        ],
+        "required_evidence": [
+          "e_procurement_platform_receipt",
+          "bid_opening_record"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 160 / Procurement Manual \u00a71.10.2",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Confirm value and e-procurement platform usage.",
+        "missing_facts": [
+          "e_procurement_used",
+          "tender_mode"
+        ],
+        "trigger_result": "UNKNOWN"
+      }
+    ],
+    "predicted_route": "standard_bidding",
+    "predicted_decision": "INSUFFICIENT_EVIDENCE",
+    "evidence_status": {
+      "P005": {},
+      "P006": {},
+      "P007": {},
+      "P008": {},
+      "P009": {},
+      "P010": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 0.259
+  },
+  {
+    "scenario_id": "S099",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P002",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [
+          "P002_C2"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [
+          "P002_C1"
+        ],
+        "required_evidence": [
+          "purchase_requisition",
+          "fund_availability_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Provide estimated amount and GeM applicability status.",
+        "missing_facts": [
+          "gem_availability",
+          "procurement_route"
+        ],
+        "trigger_result": "UNKNOWN"
+      }
+    ],
+    "predicted_route": "direct_purchase",
+    "predicted_decision": "INSUFFICIENT_EVIDENCE",
+    "evidence_status": {
+      "P002": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 0.126
+  },
+  {
+    "scenario_id": "S100",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P002",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [],
+        "failed_conditions": [
+          "P002_C2"
+        ],
+        "unknown_conditions": [
+          "P002_C1"
+        ],
+        "required_evidence": [
+          "purchase_requisition",
+          "fund_availability_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Provide estimated amount and GeM applicability status.",
+        "missing_facts": [
+          "gem_availability",
+          "procurement_route"
+        ],
+        "trigger_result": "UNKNOWN"
+      },
+      {
+        "policy_id": "P003",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [
+          "P003_C1"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [
+          "P003_C2"
+        ],
+        "required_evidence": [
+          "purchase_committee_minutes",
+          "committee_constitution_order"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 155 / Procurement Manual \u00a74.13",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Confirm amount band and Purchase Committee status.",
+        "missing_facts": [
+          "purchase_committee_formed",
+          "purchase_committee_approval"
+        ],
+        "trigger_result": "UNKNOWN"
+      }
+    ],
+    "predicted_route": "purchase_committee",
+    "predicted_decision": "INSUFFICIENT_EVIDENCE",
+    "evidence_status": {
+      "P002": {},
+      "P003": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 0.167
+  },
+  {
+    "scenario_id": "S104",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P002",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [],
+        "failed_conditions": [
+          "P002_C2"
+        ],
+        "unknown_conditions": [
+          "P002_C1"
+        ],
+        "required_evidence": [
+          "purchase_requisition",
+          "fund_availability_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Provide estimated amount and GeM applicability status.",
+        "missing_facts": [
+          "gem_availability",
+          "procurement_route"
+        ],
+        "trigger_result": "UNKNOWN"
+      },
+      {
+        "policy_id": "P003",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [
+          "P003_C1"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [
+          "P003_C2"
+        ],
+        "required_evidence": [
+          "purchase_committee_minutes",
+          "committee_constitution_order"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 155 / Procurement Manual \u00a74.13",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Confirm amount band and Purchase Committee status.",
+        "missing_facts": [
+          "purchase_committee_formed",
+          "purchase_committee_approval"
+        ],
+        "trigger_result": "UNKNOWN"
+      }
+    ],
+    "predicted_route": "purchase_committee",
+    "predicted_decision": "INSUFFICIENT_EVIDENCE",
+    "evidence_status": {
+      "P002": {},
+      "P003": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 0.164
+  },
+  {
+    "scenario_id": "S109",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P002",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [
+          "P002_C2"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [
+          "P002_C1"
+        ],
+        "required_evidence": [
+          "purchase_requisition",
+          "fund_availability_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Provide estimated amount and GeM applicability status.",
+        "missing_facts": [
+          "gem_availability",
+          "procurement_route"
+        ],
+        "trigger_result": "UNKNOWN"
+      }
+    ],
+    "predicted_route": "direct_purchase",
+    "predicted_decision": "INSUFFICIENT_EVIDENCE",
+    "evidence_status": {
+      "P002": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 0.129
+  },
+  {
+    "scenario_id": "S110",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P002",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [
+          "P002_C2"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [
+          "P002_C1"
+        ],
+        "required_evidence": [
+          "purchase_requisition",
+          "fund_availability_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Provide estimated amount and GeM applicability status.",
+        "missing_facts": [
+          "gem_availability",
+          "procurement_route"
+        ],
+        "trigger_result": "UNKNOWN"
+      }
+    ],
+    "predicted_route": "direct_purchase",
+    "predicted_decision": "INSUFFICIENT_EVIDENCE",
+    "evidence_status": {
+      "P002": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 0.131
+  },
+  {
+    "scenario_id": "S114",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P002",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [],
+        "failed_conditions": [
+          "P002_C2"
+        ],
+        "unknown_conditions": [
+          "P002_C1"
+        ],
+        "required_evidence": [
+          "purchase_requisition",
+          "fund_availability_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Provide estimated amount and GeM applicability status.",
+        "missing_facts": [
+          "gem_availability",
+          "procurement_route"
+        ],
+        "trigger_result": "UNKNOWN"
+      },
+      {
+        "policy_id": "P003",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [
+          "P003_C1"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [
+          "P003_C2"
+        ],
+        "required_evidence": [
+          "purchase_committee_minutes",
+          "committee_constitution_order"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 155 / Procurement Manual \u00a74.13",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Confirm amount band and Purchase Committee status.",
+        "missing_facts": [
+          "purchase_committee_formed",
+          "purchase_committee_approval"
+        ],
+        "trigger_result": "UNKNOWN"
+      }
+    ],
+    "predicted_route": "purchase_committee",
+    "predicted_decision": "INSUFFICIENT_EVIDENCE",
+    "evidence_status": {
+      "P002": {},
+      "P003": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 0.163
+  },
+  {
+    "scenario_id": "S119",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P005",
+        "status": "PASS",
+        "satisfied_conditions": [
+          "P005_C1"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bid_document",
+          "technical_specifications",
+          "financial_approval"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 158",
+          "version": "GFR updated 31.01.2026"
+        },
+        "explanation": "Conduct standard bidding process per Rule 158.",
+        "missing_facts": [
+          "procurement_route"
+        ],
+        "trigger_result": "TRUE"
+      },
+      {
+        "policy_id": "P006",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [
+          "P006_C1"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [
+          "P006_C2"
+        ],
+        "required_evidence": [
+          "nit_document",
+          "e_publish_proof",
+          "bid_submission_records"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 161 / Procurement Manual \u00a74.2",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Provide estimated value and intended tender mode.",
+        "missing_facts": [
+          "tender_mode",
+          "bidder_count"
+        ],
+        "trigger_result": "UNKNOWN"
+      },
+      {
+        "policy_id": "P009",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [
+          "P009_C1"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [
+          "P009_C2"
+        ],
+        "required_evidence": [
+          "e_publish_certificate",
+          "cppp_publication_reference"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 159",
+          "version": "GFR updated 31.01.2026"
+        },
+        "explanation": "Confirm value and e-publication status.",
+        "missing_facts": [
+          "e_publish_done",
+          "tender_mode"
+        ],
+        "trigger_result": "UNKNOWN"
+      },
+      {
+        "policy_id": "P010",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [
+          "P010_C1"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [
+          "P010_C2"
+        ],
+        "required_evidence": [
+          "e_procurement_platform_receipt",
+          "bid_opening_record"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 160 / Procurement Manual \u00a71.10.2",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Confirm value and e-procurement platform usage.",
+        "missing_facts": [
+          "e_procurement_used",
+          "tender_mode"
+        ],
+        "trigger_result": "UNKNOWN"
+      }
+    ],
+    "predicted_route": "open_tender",
+    "predicted_decision": "INSUFFICIENT_EVIDENCE",
+    "evidence_status": {
+      "P005": {},
+      "P006": {},
+      "P009": {},
+      "P010": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 0.202
+  },
+  {
+    "scenario_id": "S120",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P002",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [
+          "P002_C2"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [
+          "P002_C1"
+        ],
+        "required_evidence": [
+          "purchase_requisition",
+          "fund_availability_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Provide estimated amount and GeM applicability status.",
+        "missing_facts": [
+          "gem_availability",
+          "procurement_route"
+        ],
+        "trigger_result": "UNKNOWN"
+      }
+    ],
+    "predicted_route": "direct_purchase",
+    "predicted_decision": "INSUFFICIENT_EVIDENCE",
+    "evidence_status": {
+      "P002": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 0.133
+  }
+]

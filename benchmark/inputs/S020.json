@@ -1,0 +1,20 @@
+{
+  "scenario_id": "S020",
+  "metadata": {
+    "category": "MULTI_POLICY",
+    "difficulty": "L5",
+    "counterfactual_group": "full_compliant",
+    "split": "validation"
+  },
+  "input": {
+    "request_text": "E-procurement limited tender for \u20b93,50,000 goods, 3 bidders, e-published, not on GeM."
+  },
+  "context": {
+    "amount": 350000,
+    "gem_availability": false,
+    "procurement_route": "limited_tender",
+    "tender_mode": "limited",
+    "bidder_count": 3
+  },
+  "evidence": []
+}

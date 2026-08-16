@@ -1,0 +1,41 @@
+{
+  "scenario_id": "S041",
+  "ground_truth": {
+    "applicable_policies": [
+      "P001",
+      "P011"
+    ],
+    "policy_evaluations": [
+      {
+        "policy_id": "P001",
+        "status": "FAIL",
+        "source_document": "GFR_2017",
+        "source_rule_or_section": "Rule 149 / Procurement Manual \u00a74.17.2",
+        "version": "GFR updated through 31.01.2026; Manual for Procurement of Goods, Second Edition, 2024"
+      },
+      {
+        "policy_id": "P011",
+        "status": "FAIL",
+        "source_document": "GFR_2017",
+        "source_rule_or_section": "GeMAR & PTS / Manual \u00a74.17",
+        "version": "GFR updated through 31.01.2026; Manual for Procurement of Goods, Second Edition, 2024"
+      }
+    ],
+    "policy_statuses": {
+      "P001": "FAIL",
+      "P011": "FAIL"
+    },
+    "procurement_route": "direct_purchase",
+    "final_decision": "REJECT",
+    "source_rules": [
+      "GFR_2017: Rule 149 / Procurement Manual \u00a74.17.2",
+      "GFR_2017: GeMAR & PTS / Manual \u00a74.17"
+    ]
+  },
+  "source": {
+    "document": "GFR_2017",
+    "source_rule_or_section": "Rule 149 / GeMAR & PTS / Manual \u00a74.17",
+    "version": "GFR updated through 31.01.2026; Manual for Procurement of Goods, Second Edition, 2024",
+    "source_verification_needed": []
+  }
+}

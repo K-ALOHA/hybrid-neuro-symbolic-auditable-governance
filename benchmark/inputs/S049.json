@@ -1,0 +1,18 @@
+{
+  "scenario_id": "S049",
+  "metadata": {
+    "category": "SINGLE_POLICY",
+    "difficulty": "L2",
+    "counterfactual_group": "limited_tender_family",
+    "split": "test"
+  },
+  "input": {
+    "request_text": "Limited tender for projectors worth \u20b9180,000 with 3 participating bidders."
+  },
+  "context": {
+    "amount": 180000,
+    "department": "Administration",
+    "procurement_route": "limited_tender"
+  },
+  "evidence": []
+}

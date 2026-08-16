@@ -1,0 +1,18 @@
+{
+  "sources": [
+    {
+      "source_id": "GFR_2017",
+      "title": "General Financial Rules (GFR) 2017",
+      "version": "Updated up to 31.01.2026",
+      "authority": "Ministry of Finance, Government of India",
+      "document_type": "primary_rulebook"
+    },
+    {
+      "source_id": "PROC_MANUAL_2024",
+      "title": "Manual for Procurement of Goods",
+      "version": "Second Edition, 2024",
+      "authority": "Department of Expenditure, Government of India",
+      "document_type": "procurement_manual"
+    }
+  ]
+}

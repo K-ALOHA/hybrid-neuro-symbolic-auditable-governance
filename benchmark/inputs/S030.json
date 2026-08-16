@@ -1,0 +1,18 @@
+{
+  "scenario_id": "S030",
+  "metadata": {
+    "category": "EXCEPTION",
+    "difficulty": "L3",
+    "counterfactual_group": "single_source_family",
+    "split": "test"
+  },
+  "input": {
+    "request_text": "Single tender proprietary scanners worth \u20b9800,000 with sole source justification."
+  },
+  "context": {
+    "amount": 800000,
+    "department": "Administration",
+    "procurement_route": "single_tender"
+  },
+  "evidence": []
+}

@@ -1,0 +1,63 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ProcurementPolicy",
+  "type": "object",
+  "required": [
+    "policy_id",
+    "title",
+    "source_document",
+    "source_rule_or_section",
+    "version",
+    "applicability",
+    "required_facts",
+    "trigger_conditions",
+    "required_evidence",
+    "exceptions",
+    "required_authority",
+    "compliant_action",
+    "violation_action",
+    "missing_information_action",
+    "related_policies",
+    "precedence_or_interaction_notes"
+  ],
+  "properties": {
+    "policy_id": { "type": "string", "pattern": "^P\\d{3}$" },
+    "title": { "type": "string" },
+    "source_document": { "type": "string" },
+    "source_rule_or_section": { "type": "string" },
+    "version": { "type": "string" },
+    "applicability": {
+      "type": "object",
+      "properties": {
+        "entity_types": { "type": "array", "items": { "type": "string" } },
+        "procurement_types": { "type": "array", "items": { "type": "string" } },
+        "notes": { "type": "string" }
+      }
+    },
+    "required_facts": { "type": "array", "items": { "type": "string" } },
+    "trigger_conditions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["condition_id", "expression", "description"],
+        "properties": {
+          "condition_id": { "type": "string" },
+          "expression": { "type": "string" },
+          "description": { "type": "string" },
+          "verification_status": {
+            "type": "string",
+            "enum": ["VERIFIED", "TODO_SOURCE_VERIFICATION"]
+          }
+        }
+      }
+    },
+    "required_evidence": { "type": "array", "items": { "type": "string" } },
+    "exceptions": { "type": "array", "items": { "type": "object" } },
+    "required_authority": { "type": "string" },
+    "compliant_action": { "type": "string" },
+    "violation_action": { "type": "string" },
+    "missing_information_action": { "type": "string" },
+    "related_policies": { "type": "array", "items": { "type": "string" } },
+    "precedence_or_interaction_notes": { "type": "string" }
+  }
+}

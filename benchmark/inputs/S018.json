@@ -1,0 +1,20 @@
+{
+  "scenario_id": "S018",
+  "metadata": {
+    "category": "CONTEXT_HISTORY",
+    "difficulty": "L4",
+    "counterfactual_group": "history",
+    "split": "validation"
+  },
+  "input": {
+    "request_text": "Second procurement of identical printers within 30 days, related procurement present, combined value \u20b92,50,000."
+  },
+  "context": {
+    "amount": 125000,
+    "related_procurement_present": true,
+    "effective_combined_value": 250000,
+    "splitting_intent_indicator": true,
+    "procurement_route": "standard_bidding"
+  },
+  "evidence": []
+}

@@ -1,0 +1,54 @@
+{
+  "Neuro-Symbolic": {
+    "policy_precision": 1.0,
+    "policy_recall": 1.0,
+    "policy_f1": 1.0,
+    "condition_accuracy": 0.7333333333333333,
+    "route_accuracy": 0.6666666666666666,
+    "decision_accuracy": 0.4,
+    "unsupported_decision": 0.0,
+    "latency_ms": 64.72903546650754,
+    "missing_evidence_detection_rate": 0.0,
+    "conflict_detection_rate": 0.0,
+    "counterfactual_consistency": 1.0
+  },
+  "LLM-only": {
+    "policy_precision": 0.0,
+    "policy_recall": 0.0,
+    "policy_f1": 0.0,
+    "condition_accuracy": 0.0,
+    "route_accuracy": 0.0,
+    "decision_accuracy": 0.3333333333333333,
+    "unsupported_decision": 1.0,
+    "latency_ms": 0.005058366514276713,
+    "missing_evidence_detection_rate": 0.0,
+    "conflict_detection_rate": 0.0,
+    "counterfactual_consistency": 1.0
+  },
+  "RAG+LLM": {
+    "policy_precision": 0.8333333333333334,
+    "policy_recall": 0.8666666666666667,
+    "policy_f1": 0.8444444444444444,
+    "condition_accuracy": 0.0,
+    "route_accuracy": 0.0,
+    "decision_accuracy": 0.3333333333333333,
+    "unsupported_decision": 1.0,
+    "latency_ms": 0.012194500110733012,
+    "missing_evidence_detection_rate": 0.0,
+    "conflict_detection_rate": 0.0,
+    "counterfactual_consistency": 1.0
+  },
+  "Symbolic-only": {
+    "policy_precision": 0.22777777777777777,
+    "policy_recall": 0.36666666666666664,
+    "policy_f1": 0.24761904761904763,
+    "condition_accuracy": 0.0,
+    "route_accuracy": 0.13333333333333333,
+    "decision_accuracy": 0.0,
+    "unsupported_decision": 0.0,
+    "latency_ms": 0.1854597324078592,
+    "missing_evidence_detection_rate": 0.0,
+    "conflict_detection_rate": 0.0,
+    "counterfactual_consistency": 1.0
+  }
+}

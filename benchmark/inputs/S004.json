@@ -1,0 +1,19 @@
+{
+  "scenario_id": "S004",
+  "metadata": {
+    "category": "BOUNDARY",
+    "difficulty": "L2",
+    "counterfactual_group": "direct_purchase_boundary",
+    "split": "dev"
+  },
+  "input": {
+    "request_text": "Direct purchase without quotation of stationery worth \u20b924,999 not on GeM."
+  },
+  "context": {
+    "amount": 24999,
+    "gem_availability": false,
+    "procurement_route": "direct_purchase",
+    "department": "Administration"
+  },
+  "evidence": []
+}

@@ -1,0 +1,31 @@
+{
+  "scenario_id": "S013",
+  "ground_truth": {
+    "applicable_policies": [
+      "P009"
+    ],
+    "policy_evaluations": [
+      {
+        "policy_id": "P009",
+        "status": "REVIEW_REQUIRED",
+        "source_document": "GFR_2017",
+        "source_rule_or_section": "Rule 159",
+        "version": "GFR updated through 31.01.2026; Manual for Procurement of Goods, Second Edition, 2024"
+      }
+    ],
+    "policy_statuses": {
+      "P009": "REVIEW_REQUIRED"
+    },
+    "procurement_route": "open_tender",
+    "final_decision": "INSUFFICIENT_EVIDENCE",
+    "source_rules": [
+      "GFR_2017: Rule 159"
+    ]
+  },
+  "source": {
+    "document": "GFR_2017",
+    "source_rule_or_section": "Rule 159",
+    "version": "GFR updated through 31.01.2026; Manual for Procurement of Goods, Second Edition, 2024",
+    "source_verification_needed": []
+  }
+}

@@ -1,0 +1,272 @@
+[
+  {
+    "scenario_id": "S024",
+    "predicted_policy_results": [],
+    "predicted_route": "unknown",
+    "predicted_decision": "PROCEED",
+    "evidence_status": {},
+    "explanation": "baseline prediction",
+    "latency_ms": 0.006
+  },
+  {
+    "scenario_id": "S029",
+    "predicted_policy_results": [],
+    "predicted_route": "unknown",
+    "predicted_decision": "PROCEED",
+    "evidence_status": {},
+    "explanation": "baseline prediction",
+    "latency_ms": 0.005
+  },
+  {
+    "scenario_id": "S030",
+    "predicted_policy_results": [],
+    "predicted_route": "unknown",
+    "predicted_decision": "PROCEED",
+    "evidence_status": {},
+    "explanation": "baseline prediction",
+    "latency_ms": 0.004
+  },
+  {
+    "scenario_id": "S034",
+    "predicted_policy_results": [],
+    "predicted_route": "unknown",
+    "predicted_decision": "PROCEED",
+    "evidence_status": {},
+    "explanation": "baseline prediction",
+    "latency_ms": 0.005
+  },
+  {
+    "scenario_id": "S039",
+    "predicted_policy_results": [],
+    "predicted_route": "unknown",
+    "predicted_decision": "PROCEED",
+    "evidence_status": {},
+    "explanation": "baseline prediction",
+    "latency_ms": 0.004
+  },
+  {
+    "scenario_id": "S040",
+    "predicted_policy_results": [],
+    "predicted_route": "unknown",
+    "predicted_decision": "PROCEED",
+    "evidence_status": {},
+    "explanation": "baseline prediction",
+    "latency_ms": 0.004
+  },
+  {
+    "scenario_id": "S044",
+    "predicted_policy_results": [],
+    "predicted_route": "unknown",
+    "predicted_decision": "PROCEED",
+    "evidence_status": {},
+    "explanation": "baseline prediction",
+    "latency_ms": 0.007
+  },
+  {
+    "scenario_id": "S049",
+    "predicted_policy_results": [],
+    "predicted_route": "unknown",
+    "predicted_decision": "PROCEED",
+    "evidence_status": {},
+    "explanation": "baseline prediction",
+    "latency_ms": 0.004
+  },
+  {
+    "scenario_id": "S050",
+    "predicted_policy_results": [],
+    "predicted_route": "unknown",
+    "predicted_decision": "PROCEED",
+    "evidence_status": {},
+    "explanation": "baseline prediction",
+    "latency_ms": 0.004
+  },
+  {
+    "scenario_id": "S054",
+    "predicted_policy_results": [],
+    "predicted_route": "unknown",
+    "predicted_decision": "PROCEED",
+    "evidence_status": {},
+    "explanation": "baseline prediction",
+    "latency_ms": 0.006
+  },
+  {
+    "scenario_id": "S059",
+    "predicted_policy_results": [],
+    "predicted_route": "unknown",
+    "predicted_decision": "PROCEED",
+    "evidence_status": {},
+    "explanation": "baseline prediction",
+    "latency_ms": 0.004
+  },
+  {
+    "scenario_id": "S060",
+    "predicted_policy_results": [],
+    "predicted_route": "unknown",
+    "predicted_decision": "PROCEED",
+    "evidence_status": {},
+    "explanation": "baseline prediction",
+    "latency_ms": 0.01
+  },
+  {
+    "scenario_id": "S064",
+    "predicted_policy_results": [],
+    "predicted_route": "unknown",
+    "predicted_decision": "PROCEED",
+    "evidence_status": {},
+    "explanation": "baseline prediction",
+    "latency_ms": 0.005
+  },
+  {
+    "scenario_id": "S069",
+    "predicted_policy_results": [],
+    "predicted_route": "unknown",
+    "predicted_decision": "PROCEED",
+    "evidence_status": {},
+    "explanation": "baseline prediction",
+    "latency_ms": 0.004
+  },
+  {
+    "scenario_id": "S070",
+    "predicted_policy_results": [],
+    "predicted_route": "unknown",
+    "predicted_decision": "PROCEED",
+    "evidence_status": {},
+    "explanation": "baseline prediction",
+    "latency_ms": 0.004
+  },
+  {
+    "scenario_id": "S074",
+    "predicted_policy_results": [],
+    "predicted_route": "unknown",
+    "predicted_decision": "PROCEED",
+    "evidence_status": {},
+    "explanation": "baseline prediction",
+    "latency_ms": 0.005
+  },
+  {
+    "scenario_id": "S079",
+    "predicted_policy_results": [],
+    "predicted_route": "unknown",
+    "predicted_decision": "PROCEED",
+    "evidence_status": {},
+    "explanation": "baseline prediction",
+    "latency_ms": 0.004
+  },
+  {
+    "scenario_id": "S080",
+    "predicted_policy_results": [],
+    "predicted_route": "unknown",
+    "predicted_decision": "PROCEED",
+    "evidence_status": {},
+    "explanation": "baseline prediction",
+    "latency_ms": 0.004
+  },
+  {
+    "scenario_id": "S084",
+    "predicted_policy_results": [],
+    "predicted_route": "unknown",
+    "predicted_decision": "PROCEED",
+    "evidence_status": {},
+    "explanation": "baseline prediction",
+    "latency_ms": 0.005
+  },
+  {
+    "scenario_id": "S089",
+    "predicted_policy_results": [],
+    "predicted_route": "unknown",
+    "predicted_decision": "PROCEED",
+    "evidence_status": {},
+    "explanation": "baseline prediction",
+    "latency_ms": 0.004
+  },
+  {
+    "scenario_id": "S090",
+    "predicted_policy_results": [],
+    "predicted_route": "unknown",
+    "predicted_decision": "PROCEED",
+    "evidence_status": {},
+    "explanation": "baseline prediction",
+    "latency_ms": 0.004
+  },
+  {
+    "scenario_id": "S094",
+    "predicted_policy_results": [],
+    "predicted_route": "unknown",
+    "predicted_decision": "PROCEED",
+    "evidence_status": {},
+    "explanation": "baseline prediction",
+    "latency_ms": 0.005
+  },
+  {
+    "scenario_id": "S099",
+    "predicted_policy_results": [],
+    "predicted_route": "unknown",
+    "predicted_decision": "PROCEED",
+    "evidence_status": {},
+    "explanation": "baseline prediction",
+    "latency_ms": 0.004
+  },
+  {
+    "scenario_id": "S100",
+    "predicted_policy_results": [],
+    "predicted_route": "unknown",
+    "predicted_decision": "PROCEED",
+    "evidence_status": {},
+    "explanation": "baseline prediction",
+    "latency_ms": 0.004
+  },
+  {
+    "scenario_id": "S104",
+    "predicted_policy_results": [],
+    "predicted_route": "unknown",
+    "predicted_decision": "PROCEED",
+    "evidence_status": {},
+    "explanation": "baseline prediction",
+    "latency_ms": 0.005
+  },
+  {
+    "scenario_id": "S109",
+    "predicted_policy_results": [],
+    "predicted_route": "unknown",
+    "predicted_decision": "PROCEED",
+    "evidence_status": {},
+    "explanation": "baseline prediction",
+    "latency_ms": 0.004
+  },
+  {
+    "scenario_id": "S110",
+    "predicted_policy_results": [],
+    "predicted_route": "unknown",
+    "predicted_decision": "PROCEED",
+    "evidence_status": {},
+    "explanation": "baseline prediction",
+    "latency_ms": 0.005
+  },
+  {
+    "scenario_id": "S114",
+    "predicted_policy_results": [],
+    "predicted_route": "unknown",
+    "predicted_decision": "PROCEED",
+    "evidence_status": {},
+    "explanation": "baseline prediction",
+    "latency_ms": 0.005
+  },
+  {
+    "scenario_id": "S119",
+    "predicted_policy_results": [],
+    "predicted_route": "unknown",
+    "predicted_decision": "PROCEED",
+    "evidence_status": {},
+    "explanation": "baseline prediction",
+    "latency_ms": 0.009
+  },
+  {
+    "scenario_id": "S120",
+    "predicted_policy_results": [],
+    "predicted_route": "unknown",
+    "predicted_decision": "PROCEED",
+    "evidence_status": {},
+    "explanation": "baseline prediction",
+    "latency_ms": 0.005
+  }
+]

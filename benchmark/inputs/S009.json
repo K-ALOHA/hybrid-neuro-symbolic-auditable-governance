@@ -1,0 +1,21 @@
+{
+  "scenario_id": "S009",
+  "metadata": {
+    "category": "MULTI_POLICY",
+    "difficulty": "L4",
+    "counterfactual_group": "splitting",
+    "split": "dev"
+  },
+  "input": {
+    "request_text": "Procure 50 computers worth \u20b940,000 each. Related procurement present, combined value \u20b98,00,000, splitting intent to avoid tender."
+  },
+  "context": {
+    "amount": 40000,
+    "quantity": 50,
+    "related_procurement_present": true,
+    "effective_combined_value": 800000,
+    "splitting_intent_indicator": true,
+    "procurement_route": "standard_bidding"
+  },
+  "evidence": []
+}

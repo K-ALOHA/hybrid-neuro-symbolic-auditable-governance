@@ -1,0 +1,29 @@
+{
+  "scenario_id": "S003",
+  "metadata": {
+    "category": "EXCEPTION",
+    "difficulty": "L3",
+    "counterfactual_group": "gem_exception",
+    "split": "dev"
+  },
+  "input": {
+    "request_text": "Procure printers available on GeM via direct purchase with GeMAR&PTS certificate reference GEMAR-2024-001."
+  },
+  "context": {
+    "amount": 180000,
+    "gem_availability": true,
+    "gem_exception_valid": true,
+    "procurement_route": "direct_purchase",
+    "department": "Administration"
+  },
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "type": "gemar_pts_certificate",
+      "claim": "gem_exception_valid",
+      "value": true,
+      "source": "competent_authority",
+      "status": "VERIFIED"
+    }
+  ]
+}

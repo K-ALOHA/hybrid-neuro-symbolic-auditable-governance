@@ -1,0 +1,18 @@
+{
+  "scenario_id": "S057",
+  "metadata": {
+    "category": "MULTI_POLICY",
+    "difficulty": "L4",
+    "counterfactual_group": "splitting_family",
+    "split": "dev"
+  },
+  "input": {
+    "request_text": "Procure medical supplies worth \u20b950,000 while a previous related order of \u20b9100,000 exists."
+  },
+  "context": {
+    "amount": 50000,
+    "department": "Administration",
+    "procurement_route": "standard_bidding"
+  },
+  "evidence": []
+}

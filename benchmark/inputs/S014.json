@@ -1,0 +1,36 @@
+{
+  "scenario_id": "S014",
+  "metadata": {
+    "category": "CONFLICTING_EVIDENCE",
+    "difficulty": "L4",
+    "counterfactual_group": "gem_conflict",
+    "split": "validation"
+  },
+  "input": {
+    "request_text": "Procure items on GeM. Evidence shows both GeM available and GeM unavailable."
+  },
+  "context": {
+    "amount": 95000,
+    "gem_availability": true,
+    "procurement_route": "gem",
+    "department": "Administration"
+  },
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "type": "gem_catalogue",
+      "claim": "gem_availability",
+      "value": true,
+      "source": "catalogue",
+      "status": "VERIFIED"
+    },
+    {
+      "evidence_id": "E2",
+      "type": "gem_catalogue",
+      "claim": "gem_availability",
+      "value": false,
+      "source": "vendor",
+      "status": "VERIFIED"
+    }
+  ]
+}

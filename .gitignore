@@ -1,0 +1,59 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# OS/editor metadata
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+*.bak
+*.log
+
+# Local generated artifacts
+*.sqlite3
+*.db
+.cache/
+audit/audit_records.jsonl
+
+# Keep benchmark evidence and project audit artifacts tracked
+# Do not ignore benchmark/inputs/, benchmark/gold/, or benchmark/results/*.json
+# because they are part of the research record.
+benchmark/results/*.tmp
+benchmark/results/*.bak
+benchmark/results/*.log
+
+# Local Streamlit runtime state (not the project configuration)
+.streamlit/
+.streamlit/*.tmp
+.streamlit/*.log
+
+# Local runtime logs and editor state
+*.log
+*.tmp
+*.bak
+
+# Machine-local state
+*.local
+*.pid

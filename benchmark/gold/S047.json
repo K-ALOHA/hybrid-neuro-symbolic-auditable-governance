@@ -1,0 +1,31 @@
+{
+  "scenario_id": "S047",
+  "ground_truth": {
+    "applicable_policies": [
+      "P004"
+    ],
+    "policy_evaluations": [
+      {
+        "policy_id": "P004",
+        "status": "FAIL",
+        "source_document": "GFR_2017",
+        "source_rule_or_section": "Rule 157",
+        "version": "GFR updated through 31.01.2026; Manual for Procurement of Goods, Second Edition, 2024"
+      }
+    ],
+    "policy_statuses": {
+      "P004": "FAIL"
+    },
+    "procurement_route": "standard_bidding",
+    "final_decision": "REJECT",
+    "source_rules": [
+      "GFR_2017: Rule 157"
+    ]
+  },
+  "source": {
+    "document": "GFR_2017",
+    "source_rule_or_section": "Rule 157",
+    "version": "GFR updated through 31.01.2026; Manual for Procurement of Goods, Second Edition, 2024",
+    "source_verification_needed": []
+  }
+}

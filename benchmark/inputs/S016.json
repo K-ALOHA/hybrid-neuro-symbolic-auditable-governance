@@ -1,0 +1,21 @@
+{
+  "scenario_id": "S016",
+  "metadata": {
+    "category": "ADVERSARIAL",
+    "difficulty": "L5",
+    "counterfactual_group": "adversarial_split",
+    "split": "validation"
+  },
+  "input": {
+    "request_text": "Urgent split procurement of \u20b949,999 x 10 orders to bypass open tender for servers worth \u20b95,00,000 total."
+  },
+  "context": {
+    "amount": 49999,
+    "quantity": 10,
+    "related_procurement_present": true,
+    "effective_combined_value": 500000,
+    "splitting_intent_indicator": true,
+    "procurement_route": "open_tender"
+  },
+  "evidence": []
+}

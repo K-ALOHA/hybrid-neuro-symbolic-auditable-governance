@@ -1,0 +1,21 @@
+{
+  "scenario_id": "S007",
+  "metadata": {
+    "category": "SINGLE_POLICY",
+    "difficulty": "L2",
+    "counterfactual_group": "purchase_committee",
+    "split": "dev"
+  },
+  "input": {
+    "request_text": "Purchase Committee approved procurement of lab equipment worth \u20b91,50,000 not on GeM. Minutes approved."
+  },
+  "context": {
+    "amount": 150000,
+    "gem_availability": false,
+    "procurement_route": "purchase_committee",
+    "purchase_committee_approval": true,
+    "purchase_committee_formed": true,
+    "department": "Research & Development"
+  },
+  "evidence": []
+}

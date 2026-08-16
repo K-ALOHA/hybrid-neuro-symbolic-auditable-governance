@@ -1,0 +1,20 @@
+{
+  "scenario_id": "S010",
+  "metadata": {
+    "category": "MULTI_POLICY",
+    "difficulty": "L3",
+    "counterfactual_group": "open_tender",
+    "split": "dev"
+  },
+  "input": {
+    "request_text": "Open tender enquiry for construction worth \u20b930,00,000. E-published on CPPP. E-procurement through NIC portal."
+  },
+  "context": {
+    "amount": 3000000,
+    "gem_availability": false,
+    "procurement_route": "open_tender",
+    "tender_mode": "open",
+    "bidder_count": 12
+  },
+  "evidence": []
+}

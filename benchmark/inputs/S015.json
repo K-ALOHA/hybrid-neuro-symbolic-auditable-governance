@@ -1,0 +1,28 @@
+{
+  "scenario_id": "S015",
+  "metadata": {
+    "category": "EMERGENCY",
+    "difficulty": "L4",
+    "counterfactual_group": "emergency",
+    "split": "validation"
+  },
+  "input": {
+    "request_text": "Emergency procurement of medical supplies worth \u20b93,00,000 during disaster. Emergency declaration attached."
+  },
+  "context": {
+    "amount": 300000,
+    "gem_availability": false,
+    "procurement_route": "single_tender",
+    "emergency_status": true
+  },
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "type": "emergency_declaration",
+      "claim": "emergency_status",
+      "value": true,
+      "source": "authority",
+      "status": "VERIFIED"
+    }
+  ]
+}

@@ -1,0 +1,2586 @@
+[
+  {
+    "scenario_id": "S024",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P002",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P002_C1"
+        ],
+        "failed_conditions": [
+          "P002_C2"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "purchase_requisition",
+          "fund_availability_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      },
+      {
+        "policy_id": "P003",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P003_C1"
+        ],
+        "failed_conditions": [
+          "P003_C2"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "purchase_committee_minutes",
+          "committee_constitution_order"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 155 / Procurement Manual \u00a74.13",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      }
+    ],
+    "predicted_route": "direct_purchase",
+    "predicted_decision": "CONDITIONALLY_ALLOWED",
+    "evidence_status": {
+      "P002": {},
+      "P003": {}
+    },
+    "explanation": "Exception or unverified evidence for: P002, P003. Conditional approval pending authority verification.",
+    "latency_ms": 71.462
+  },
+  {
+    "scenario_id": "S024",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P002",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P002_C1"
+        ],
+        "failed_conditions": [
+          "P002_C2"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "purchase_requisition",
+          "fund_availability_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      },
+      {
+        "policy_id": "P003",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P003_C1"
+        ],
+        "failed_conditions": [
+          "P003_C2"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "purchase_committee_minutes",
+          "committee_constitution_order"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 155 / Procurement Manual \u00a74.13",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      }
+    ],
+    "predicted_route": "direct_purchase",
+    "predicted_decision": "CONDITIONALLY_ALLOWED",
+    "evidence_status": {
+      "P002": {},
+      "P003": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 65.538
+  },
+  {
+    "scenario_id": "S029",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P007",
+        "status": "PASS",
+        "satisfied_conditions": [
+          "P007_C1",
+          "P007_C2",
+          "P007_C3"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bidder_list",
+          "quotation_invitations",
+          "comparative_statement"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Invite minimum prescribed bidders for limited tender.",
+        "missing_facts": [],
+        "trigger_result": "TRUE"
+      }
+    ],
+    "predicted_route": "limited_tender",
+    "predicted_decision": "PROCEED",
+    "evidence_status": {
+      "P007": {}
+    },
+    "explanation": "All evaluated procurement policies satisfied. Recommended route: limited_tender.",
+    "latency_ms": 65.058
+  },
+  {
+    "scenario_id": "S029",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P007",
+        "status": "PASS",
+        "satisfied_conditions": [
+          "P007_C1",
+          "P007_C2",
+          "P007_C3"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bidder_list",
+          "quotation_invitations",
+          "comparative_statement"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Invite minimum prescribed bidders for limited tender.",
+        "missing_facts": [],
+        "trigger_result": "TRUE"
+      }
+    ],
+    "predicted_route": "limited_tender",
+    "predicted_decision": "PROCEED",
+    "evidence_status": {
+      "P007": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 64.446
+  },
+  {
+    "scenario_id": "S030",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P008",
+        "status": "PASS",
+        "satisfied_conditions": [
+          "P008_C1",
+          "P008_C2"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "single_source_justification_document",
+          "pac_approval",
+          "technical_sole_source_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 166 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Single tender with PAC approval and documented sole-source justification.",
+        "missing_facts": [],
+        "trigger_result": "TRUE"
+      }
+    ],
+    "predicted_route": "single_tender",
+    "predicted_decision": "CONDITIONALLY_ALLOWED",
+    "evidence_status": {
+      "P008": {}
+    },
+    "explanation": "Exception procurement route 'single_tender' satisfies the policy conditions, but remains subject to formal authority validation and post-award compliance checks.",
+    "latency_ms": 63.432
+  },
+  {
+    "scenario_id": "S030",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P008",
+        "status": "PASS",
+        "satisfied_conditions": [
+          "P008_C1",
+          "P008_C2"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "single_source_justification_document",
+          "pac_approval",
+          "technical_sole_source_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 166 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Single tender with PAC approval and documented sole-source justification.",
+        "missing_facts": [],
+        "trigger_result": "TRUE"
+      }
+    ],
+    "predicted_route": "single_tender",
+    "predicted_decision": "CONDITIONALLY_ALLOWED",
+    "evidence_status": {
+      "P008": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 64.165
+  },
+  {
+    "scenario_id": "S034",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P002",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P002_C1"
+        ],
+        "failed_conditions": [
+          "P002_C2"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "purchase_requisition",
+          "fund_availability_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      },
+      {
+        "policy_id": "P003",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P003_C1"
+        ],
+        "failed_conditions": [
+          "P003_C2"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "purchase_committee_minutes",
+          "committee_constitution_order"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 155 / Procurement Manual \u00a74.13",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      }
+    ],
+    "predicted_route": "direct_purchase",
+    "predicted_decision": "CONDITIONALLY_ALLOWED",
+    "evidence_status": {
+      "P002": {},
+      "P003": {}
+    },
+    "explanation": "Exception or unverified evidence for: P002, P003. Conditional approval pending authority verification.",
+    "latency_ms": 64.498
+  },
+  {
+    "scenario_id": "S034",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P002",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P002_C1"
+        ],
+        "failed_conditions": [
+          "P002_C2"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "purchase_requisition",
+          "fund_availability_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      },
+      {
+        "policy_id": "P003",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P003_C1"
+        ],
+        "failed_conditions": [
+          "P003_C2"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "purchase_committee_minutes",
+          "committee_constitution_order"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 155 / Procurement Manual \u00a74.13",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      }
+    ],
+    "predicted_route": "direct_purchase",
+    "predicted_decision": "CONDITIONALLY_ALLOWED",
+    "evidence_status": {
+      "P002": {},
+      "P003": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 70.129
+  },
+  {
+    "scenario_id": "S039",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P007",
+        "status": "PASS",
+        "satisfied_conditions": [
+          "P007_C1",
+          "P007_C2",
+          "P007_C3"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bidder_list",
+          "quotation_invitations",
+          "comparative_statement"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Invite minimum prescribed bidders for limited tender.",
+        "missing_facts": [],
+        "trigger_result": "TRUE"
+      }
+    ],
+    "predicted_route": "limited_tender",
+    "predicted_decision": "PROCEED",
+    "evidence_status": {
+      "P007": {}
+    },
+    "explanation": "All evaluated procurement policies satisfied. Recommended route: limited_tender.",
+    "latency_ms": 61.931
+  },
+  {
+    "scenario_id": "S039",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P007",
+        "status": "PASS",
+        "satisfied_conditions": [
+          "P007_C1",
+          "P007_C2",
+          "P007_C3"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bidder_list",
+          "quotation_invitations",
+          "comparative_statement"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Invite minimum prescribed bidders for limited tender.",
+        "missing_facts": [],
+        "trigger_result": "TRUE"
+      }
+    ],
+    "predicted_route": "limited_tender",
+    "predicted_decision": "PROCEED",
+    "evidence_status": {
+      "P007": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 64.223
+  },
+  {
+    "scenario_id": "S040",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P008",
+        "status": "PASS",
+        "satisfied_conditions": [
+          "P008_C1",
+          "P008_C2"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "single_source_justification_document",
+          "pac_approval",
+          "technical_sole_source_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 166 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Single tender with PAC approval and documented sole-source justification.",
+        "missing_facts": [],
+        "trigger_result": "TRUE"
+      }
+    ],
+    "predicted_route": "single_tender",
+    "predicted_decision": "CONDITIONALLY_ALLOWED",
+    "evidence_status": {
+      "P008": {}
+    },
+    "explanation": "Exception procurement route 'single_tender' satisfies the policy conditions, but remains subject to formal authority validation and post-award compliance checks.",
+    "latency_ms": 62.476
+  },
+  {
+    "scenario_id": "S040",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P008",
+        "status": "PASS",
+        "satisfied_conditions": [
+          "P008_C1",
+          "P008_C2"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "single_source_justification_document",
+          "pac_approval",
+          "technical_sole_source_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 166 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Single tender with PAC approval and documented sole-source justification.",
+        "missing_facts": [],
+        "trigger_result": "TRUE"
+      }
+    ],
+    "predicted_route": "single_tender",
+    "predicted_decision": "CONDITIONALLY_ALLOWED",
+    "evidence_status": {
+      "P008": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 64.328
+  },
+  {
+    "scenario_id": "S044",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P002",
+        "status": "PASS",
+        "satisfied_conditions": [
+          "P002_C1",
+          "P002_C2"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "purchase_requisition",
+          "fund_availability_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Direct purchase without quotation within prescribed limit.",
+        "missing_facts": [],
+        "trigger_result": "TRUE"
+      }
+    ],
+    "predicted_route": "direct_purchase",
+    "predicted_decision": "CONDITIONALLY_ALLOWED",
+    "evidence_status": {
+      "P002": {}
+    },
+    "explanation": "Exception procurement route 'direct_purchase' satisfies the policy conditions, but remains subject to formal authority validation and post-award compliance checks.",
+    "latency_ms": 64.714
+  },
+  {
+    "scenario_id": "S044",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P002",
+        "status": "PASS",
+        "satisfied_conditions": [
+          "P002_C1",
+          "P002_C2"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "purchase_requisition",
+          "fund_availability_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Direct purchase without quotation within prescribed limit.",
+        "missing_facts": [],
+        "trigger_result": "TRUE"
+      }
+    ],
+    "predicted_route": "direct_purchase",
+    "predicted_decision": "CONDITIONALLY_ALLOWED",
+    "evidence_status": {
+      "P002": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 65.727
+  },
+  {
+    "scenario_id": "S049",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P007",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P007_C2",
+          "P007_C3"
+        ],
+        "failed_conditions": [
+          "P007_C1"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bidder_list",
+          "quotation_invitations",
+          "comparative_statement"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      }
+    ],
+    "predicted_route": "limited_tender",
+    "predicted_decision": "ESCALATE",
+    "evidence_status": {
+      "P007": {}
+    },
+    "explanation": "Exception or unverified evidence for: P007. Human review required before approval.",
+    "latency_ms": 69.125
+  },
+  {
+    "scenario_id": "S049",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P007",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P007_C2",
+          "P007_C3"
+        ],
+        "failed_conditions": [
+          "P007_C1"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bidder_list",
+          "quotation_invitations",
+          "comparative_statement"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      }
+    ],
+    "predicted_route": "limited_tender",
+    "predicted_decision": "ESCALATE",
+    "evidence_status": {
+      "P007": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 64.126
+  },
+  {
+    "scenario_id": "S050",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P008",
+        "status": "PASS",
+        "satisfied_conditions": [
+          "P008_C1",
+          "P008_C2"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "single_source_justification_document",
+          "pac_approval",
+          "technical_sole_source_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 166 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Single tender with PAC approval and documented sole-source justification.",
+        "missing_facts": [],
+        "trigger_result": "TRUE"
+      }
+    ],
+    "predicted_route": "single_tender",
+    "predicted_decision": "CONDITIONALLY_ALLOWED",
+    "evidence_status": {
+      "P008": {}
+    },
+    "explanation": "Exception procurement route 'single_tender' satisfies the policy conditions, but remains subject to formal authority validation and post-award compliance checks.",
+    "latency_ms": 61.959
+  },
+  {
+    "scenario_id": "S050",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P008",
+        "status": "PASS",
+        "satisfied_conditions": [
+          "P008_C1",
+          "P008_C2"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "single_source_justification_document",
+          "pac_approval",
+          "technical_sole_source_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 166 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Single tender with PAC approval and documented sole-source justification.",
+        "missing_facts": [],
+        "trigger_result": "TRUE"
+      }
+    ],
+    "predicted_route": "single_tender",
+    "predicted_decision": "CONDITIONALLY_ALLOWED",
+    "evidence_status": {
+      "P008": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 64.163
+  },
+  {
+    "scenario_id": "S054",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P002",
+        "status": "PASS",
+        "satisfied_conditions": [
+          "P002_C1",
+          "P002_C2"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "purchase_requisition",
+          "fund_availability_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Direct purchase without quotation within prescribed limit.",
+        "missing_facts": [],
+        "trigger_result": "TRUE"
+      }
+    ],
+    "predicted_route": "direct_purchase",
+    "predicted_decision": "CONDITIONALLY_ALLOWED",
+    "evidence_status": {
+      "P002": {}
+    },
+    "explanation": "Exception procurement route 'direct_purchase' satisfies the policy conditions, but remains subject to formal authority validation and post-award compliance checks.",
+    "latency_ms": 65.367
+  },
+  {
+    "scenario_id": "S054",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P002",
+        "status": "PASS",
+        "satisfied_conditions": [
+          "P002_C1",
+          "P002_C2"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "purchase_requisition",
+          "fund_availability_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Direct purchase without quotation within prescribed limit.",
+        "missing_facts": [],
+        "trigger_result": "TRUE"
+      }
+    ],
+    "predicted_route": "direct_purchase",
+    "predicted_decision": "CONDITIONALLY_ALLOWED",
+    "evidence_status": {
+      "P002": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 65.527
+  },
+  {
+    "scenario_id": "S059",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P007",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P007_C2",
+          "P007_C3"
+        ],
+        "failed_conditions": [
+          "P007_C1"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bidder_list",
+          "quotation_invitations",
+          "comparative_statement"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      }
+    ],
+    "predicted_route": "limited_tender",
+    "predicted_decision": "ESCALATE",
+    "evidence_status": {
+      "P007": {}
+    },
+    "explanation": "Exception or unverified evidence for: P007. Human review required before approval.",
+    "latency_ms": 62.14
+  },
+  {
+    "scenario_id": "S059",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P007",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P007_C2",
+          "P007_C3"
+        ],
+        "failed_conditions": [
+          "P007_C1"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bidder_list",
+          "quotation_invitations",
+          "comparative_statement"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      }
+    ],
+    "predicted_route": "limited_tender",
+    "predicted_decision": "ESCALATE",
+    "evidence_status": {
+      "P007": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 64.039
+  },
+  {
+    "scenario_id": "S060",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P008",
+        "status": "PASS",
+        "satisfied_conditions": [
+          "P008_C1",
+          "P008_C2"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "single_source_justification_document",
+          "pac_approval",
+          "technical_sole_source_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 166 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Single tender with PAC approval and documented sole-source justification.",
+        "missing_facts": [],
+        "trigger_result": "TRUE"
+      }
+    ],
+    "predicted_route": "single_tender",
+    "predicted_decision": "CONDITIONALLY_ALLOWED",
+    "evidence_status": {
+      "P008": {}
+    },
+    "explanation": "Exception procurement route 'single_tender' satisfies the policy conditions, but remains subject to formal authority validation and post-award compliance checks.",
+    "latency_ms": 62.202
+  },
+  {
+    "scenario_id": "S060",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P008",
+        "status": "PASS",
+        "satisfied_conditions": [
+          "P008_C1",
+          "P008_C2"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "single_source_justification_document",
+          "pac_approval",
+          "technical_sole_source_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 166 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Single tender with PAC approval and documented sole-source justification.",
+        "missing_facts": [],
+        "trigger_result": "TRUE"
+      }
+    ],
+    "predicted_route": "single_tender",
+    "predicted_decision": "CONDITIONALLY_ALLOWED",
+    "evidence_status": {
+      "P008": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 64.012
+  },
+  {
+    "scenario_id": "S064",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P002",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P002_C1"
+        ],
+        "failed_conditions": [
+          "P002_C2"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "purchase_requisition",
+          "fund_availability_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      },
+      {
+        "policy_id": "P003",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [],
+        "failed_conditions": [
+          "P003_C1",
+          "P003_C2"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "purchase_committee_minutes",
+          "committee_constitution_order"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 155 / Procurement Manual \u00a74.13",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      }
+    ],
+    "predicted_route": "direct_purchase",
+    "predicted_decision": "CONDITIONALLY_ALLOWED",
+    "evidence_status": {
+      "P002": {},
+      "P003": {}
+    },
+    "explanation": "Exception or unverified evidence for: P002, P003. Conditional approval pending authority verification.",
+    "latency_ms": 64.919
+  },
+  {
+    "scenario_id": "S064",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P002",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P002_C1"
+        ],
+        "failed_conditions": [
+          "P002_C2"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "purchase_requisition",
+          "fund_availability_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      },
+      {
+        "policy_id": "P003",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [],
+        "failed_conditions": [
+          "P003_C1",
+          "P003_C2"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "purchase_committee_minutes",
+          "committee_constitution_order"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 155 / Procurement Manual \u00a74.13",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      }
+    ],
+    "predicted_route": "direct_purchase",
+    "predicted_decision": "CONDITIONALLY_ALLOWED",
+    "evidence_status": {
+      "P002": {},
+      "P003": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 66.035
+  },
+  {
+    "scenario_id": "S069",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P007",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P007_C2",
+          "P007_C3"
+        ],
+        "failed_conditions": [
+          "P007_C1"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bidder_list",
+          "quotation_invitations",
+          "comparative_statement"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      }
+    ],
+    "predicted_route": "limited_tender",
+    "predicted_decision": "ESCALATE",
+    "evidence_status": {
+      "P007": {}
+    },
+    "explanation": "Exception or unverified evidence for: P007. Human review required before approval.",
+    "latency_ms": 63.008
+  },
+  {
+    "scenario_id": "S069",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P007",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P007_C2",
+          "P007_C3"
+        ],
+        "failed_conditions": [
+          "P007_C1"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bidder_list",
+          "quotation_invitations",
+          "comparative_statement"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      }
+    ],
+    "predicted_route": "limited_tender",
+    "predicted_decision": "ESCALATE",
+    "evidence_status": {
+      "P007": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 64.544
+  },
+  {
+    "scenario_id": "S070",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P008",
+        "status": "PASS",
+        "satisfied_conditions": [
+          "P008_C1",
+          "P008_C2"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "single_source_justification_document",
+          "pac_approval",
+          "technical_sole_source_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 166 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Single tender with PAC approval and documented sole-source justification.",
+        "missing_facts": [],
+        "trigger_result": "TRUE"
+      }
+    ],
+    "predicted_route": "single_tender",
+    "predicted_decision": "CONDITIONALLY_ALLOWED",
+    "evidence_status": {
+      "P008": {}
+    },
+    "explanation": "Exception procurement route 'single_tender' satisfies the policy conditions, but remains subject to formal authority validation and post-award compliance checks.",
+    "latency_ms": 64.069
+  },
+  {
+    "scenario_id": "S070",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P008",
+        "status": "PASS",
+        "satisfied_conditions": [
+          "P008_C1",
+          "P008_C2"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "single_source_justification_document",
+          "pac_approval",
+          "technical_sole_source_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 166 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Single tender with PAC approval and documented sole-source justification.",
+        "missing_facts": [],
+        "trigger_result": "TRUE"
+      }
+    ],
+    "predicted_route": "single_tender",
+    "predicted_decision": "CONDITIONALLY_ALLOWED",
+    "evidence_status": {
+      "P008": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 63.974
+  },
+  {
+    "scenario_id": "S074",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P002",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P002_C1"
+        ],
+        "failed_conditions": [
+          "P002_C2"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "purchase_requisition",
+          "fund_availability_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      },
+      {
+        "policy_id": "P003",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [],
+        "failed_conditions": [
+          "P003_C1",
+          "P003_C2"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "purchase_committee_minutes",
+          "committee_constitution_order"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 155 / Procurement Manual \u00a74.13",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      }
+    ],
+    "predicted_route": "direct_purchase",
+    "predicted_decision": "CONDITIONALLY_ALLOWED",
+    "evidence_status": {
+      "P002": {},
+      "P003": {}
+    },
+    "explanation": "Exception or unverified evidence for: P002, P003. Conditional approval pending authority verification.",
+    "latency_ms": 65.679
+  },
+  {
+    "scenario_id": "S074",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P002",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P002_C1"
+        ],
+        "failed_conditions": [
+          "P002_C2"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "purchase_requisition",
+          "fund_availability_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      },
+      {
+        "policy_id": "P003",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [],
+        "failed_conditions": [
+          "P003_C1",
+          "P003_C2"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "purchase_committee_minutes",
+          "committee_constitution_order"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 155 / Procurement Manual \u00a74.13",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      }
+    ],
+    "predicted_route": "direct_purchase",
+    "predicted_decision": "CONDITIONALLY_ALLOWED",
+    "evidence_status": {
+      "P002": {},
+      "P003": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 66.016
+  },
+  {
+    "scenario_id": "S079",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P007",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P007_C2",
+          "P007_C3"
+        ],
+        "failed_conditions": [
+          "P007_C1"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bidder_list",
+          "quotation_invitations",
+          "comparative_statement"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      }
+    ],
+    "predicted_route": "limited_tender",
+    "predicted_decision": "ESCALATE",
+    "evidence_status": {
+      "P007": {}
+    },
+    "explanation": "Exception or unverified evidence for: P007. Human review required before approval.",
+    "latency_ms": 62.609
+  },
+  {
+    "scenario_id": "S079",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P007",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P007_C2",
+          "P007_C3"
+        ],
+        "failed_conditions": [
+          "P007_C1"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bidder_list",
+          "quotation_invitations",
+          "comparative_statement"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      }
+    ],
+    "predicted_route": "limited_tender",
+    "predicted_decision": "ESCALATE",
+    "evidence_status": {
+      "P007": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 64.706
+  },
+  {
+    "scenario_id": "S080",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P008",
+        "status": "PASS",
+        "satisfied_conditions": [
+          "P008_C1",
+          "P008_C2"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "single_source_justification_document",
+          "pac_approval",
+          "technical_sole_source_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 166 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Single tender with PAC approval and documented sole-source justification.",
+        "missing_facts": [],
+        "trigger_result": "TRUE"
+      }
+    ],
+    "predicted_route": "single_tender",
+    "predicted_decision": "CONDITIONALLY_ALLOWED",
+    "evidence_status": {
+      "P008": {}
+    },
+    "explanation": "Exception procurement route 'single_tender' satisfies the policy conditions, but remains subject to formal authority validation and post-award compliance checks.",
+    "latency_ms": 62.459
+  },
+  {
+    "scenario_id": "S080",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P008",
+        "status": "PASS",
+        "satisfied_conditions": [
+          "P008_C1",
+          "P008_C2"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "single_source_justification_document",
+          "pac_approval",
+          "technical_sole_source_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 166 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Single tender with PAC approval and documented sole-source justification.",
+        "missing_facts": [],
+        "trigger_result": "TRUE"
+      }
+    ],
+    "predicted_route": "single_tender",
+    "predicted_decision": "CONDITIONALLY_ALLOWED",
+    "evidence_status": {
+      "P008": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 63.909
+  },
+  {
+    "scenario_id": "S084",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P002",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P002_C1"
+        ],
+        "failed_conditions": [
+          "P002_C2"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "purchase_requisition",
+          "fund_availability_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      },
+      {
+        "policy_id": "P003",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [],
+        "failed_conditions": [
+          "P003_C1",
+          "P003_C2"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "purchase_committee_minutes",
+          "committee_constitution_order"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 155 / Procurement Manual \u00a74.13",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      }
+    ],
+    "predicted_route": "direct_purchase",
+    "predicted_decision": "CONDITIONALLY_ALLOWED",
+    "evidence_status": {
+      "P002": {},
+      "P003": {}
+    },
+    "explanation": "Exception or unverified evidence for: P002, P003. Conditional approval pending authority verification.",
+    "latency_ms": 65.011
+  },
+  {
+    "scenario_id": "S084",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P002",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P002_C1"
+        ],
+        "failed_conditions": [
+          "P002_C2"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "purchase_requisition",
+          "fund_availability_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      },
+      {
+        "policy_id": "P003",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [],
+        "failed_conditions": [
+          "P003_C1",
+          "P003_C2"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "purchase_committee_minutes",
+          "committee_constitution_order"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 155 / Procurement Manual \u00a74.13",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      }
+    ],
+    "predicted_route": "direct_purchase",
+    "predicted_decision": "CONDITIONALLY_ALLOWED",
+    "evidence_status": {
+      "P002": {},
+      "P003": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 65.93
+  },
+  {
+    "scenario_id": "S089",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P007",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P007_C2",
+          "P007_C3"
+        ],
+        "failed_conditions": [
+          "P007_C1"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bidder_list",
+          "quotation_invitations",
+          "comparative_statement"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      }
+    ],
+    "predicted_route": "limited_tender",
+    "predicted_decision": "ESCALATE",
+    "evidence_status": {
+      "P007": {}
+    },
+    "explanation": "Exception or unverified evidence for: P007. Human review required before approval.",
+    "latency_ms": 70.775
+  },
+  {
+    "scenario_id": "S089",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P007",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P007_C2",
+          "P007_C3"
+        ],
+        "failed_conditions": [
+          "P007_C1"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bidder_list",
+          "quotation_invitations",
+          "comparative_statement"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      }
+    ],
+    "predicted_route": "limited_tender",
+    "predicted_decision": "ESCALATE",
+    "evidence_status": {
+      "P007": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 64.49
+  },
+  {
+    "scenario_id": "S090",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P008",
+        "status": "PASS",
+        "satisfied_conditions": [
+          "P008_C1",
+          "P008_C2"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "single_source_justification_document",
+          "pac_approval",
+          "technical_sole_source_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 166 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Single tender with PAC approval and documented sole-source justification.",
+        "missing_facts": [],
+        "trigger_result": "TRUE"
+      }
+    ],
+    "predicted_route": "single_tender",
+    "predicted_decision": "CONDITIONALLY_ALLOWED",
+    "evidence_status": {
+      "P008": {}
+    },
+    "explanation": "Exception procurement route 'single_tender' satisfies the policy conditions, but remains subject to formal authority validation and post-award compliance checks.",
+    "latency_ms": 62.819
+  },
+  {
+    "scenario_id": "S090",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P008",
+        "status": "PASS",
+        "satisfied_conditions": [
+          "P008_C1",
+          "P008_C2"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "single_source_justification_document",
+          "pac_approval",
+          "technical_sole_source_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 166 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Single tender with PAC approval and documented sole-source justification.",
+        "missing_facts": [],
+        "trigger_result": "TRUE"
+      }
+    ],
+    "predicted_route": "single_tender",
+    "predicted_decision": "CONDITIONALLY_ALLOWED",
+    "evidence_status": {
+      "P008": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 64.572
+  },
+  {
+    "scenario_id": "S094",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P002",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P002_C1"
+        ],
+        "failed_conditions": [
+          "P002_C2"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "purchase_requisition",
+          "fund_availability_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      },
+      {
+        "policy_id": "P003",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [],
+        "failed_conditions": [
+          "P003_C1",
+          "P003_C2"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "purchase_committee_minutes",
+          "committee_constitution_order"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 155 / Procurement Manual \u00a74.13",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      }
+    ],
+    "predicted_route": "direct_purchase",
+    "predicted_decision": "CONDITIONALLY_ALLOWED",
+    "evidence_status": {
+      "P002": {},
+      "P003": {}
+    },
+    "explanation": "Exception or unverified evidence for: P002, P003. Conditional approval pending authority verification.",
+    "latency_ms": 65.365
+  },
+  {
+    "scenario_id": "S094",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P002",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P002_C1"
+        ],
+        "failed_conditions": [
+          "P002_C2"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "purchase_requisition",
+          "fund_availability_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      },
+      {
+        "policy_id": "P003",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [],
+        "failed_conditions": [
+          "P003_C1",
+          "P003_C2"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "purchase_committee_minutes",
+          "committee_constitution_order"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 155 / Procurement Manual \u00a74.13",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      }
+    ],
+    "predicted_route": "direct_purchase",
+    "predicted_decision": "CONDITIONALLY_ALLOWED",
+    "evidence_status": {
+      "P002": {},
+      "P003": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 66.028
+  },
+  {
+    "scenario_id": "S099",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P007",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P007_C2",
+          "P007_C3"
+        ],
+        "failed_conditions": [
+          "P007_C1"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bidder_list",
+          "quotation_invitations",
+          "comparative_statement"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      }
+    ],
+    "predicted_route": "limited_tender",
+    "predicted_decision": "ESCALATE",
+    "evidence_status": {
+      "P007": {}
+    },
+    "explanation": "Exception or unverified evidence for: P007. Human review required before approval.",
+    "latency_ms": 62.935
+  },
+  {
+    "scenario_id": "S099",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P007",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P007_C2",
+          "P007_C3"
+        ],
+        "failed_conditions": [
+          "P007_C1"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bidder_list",
+          "quotation_invitations",
+          "comparative_statement"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      }
+    ],
+    "predicted_route": "limited_tender",
+    "predicted_decision": "ESCALATE",
+    "evidence_status": {
+      "P007": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 65.259
+  },
+  {
+    "scenario_id": "S100",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P008",
+        "status": "PASS",
+        "satisfied_conditions": [
+          "P008_C1",
+          "P008_C2"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "single_source_justification_document",
+          "pac_approval",
+          "technical_sole_source_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 166 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Single tender with PAC approval and documented sole-source justification.",
+        "missing_facts": [],
+        "trigger_result": "TRUE"
+      }
+    ],
+    "predicted_route": "single_tender",
+    "predicted_decision": "CONDITIONALLY_ALLOWED",
+    "evidence_status": {
+      "P008": {}
+    },
+    "explanation": "Exception procurement route 'single_tender' satisfies the policy conditions, but remains subject to formal authority validation and post-award compliance checks.",
+    "latency_ms": 62.512
+  },
+  {
+    "scenario_id": "S100",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P008",
+        "status": "PASS",
+        "satisfied_conditions": [
+          "P008_C1",
+          "P008_C2"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "single_source_justification_document",
+          "pac_approval",
+          "technical_sole_source_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 166 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Single tender with PAC approval and documented sole-source justification.",
+        "missing_facts": [],
+        "trigger_result": "TRUE"
+      }
+    ],
+    "predicted_route": "single_tender",
+    "predicted_decision": "CONDITIONALLY_ALLOWED",
+    "evidence_status": {
+      "P008": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 64.471
+  },
+  {
+    "scenario_id": "S104",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P002",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P002_C1"
+        ],
+        "failed_conditions": [
+          "P002_C2"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "purchase_requisition",
+          "fund_availability_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      },
+      {
+        "policy_id": "P003",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P003_C1"
+        ],
+        "failed_conditions": [
+          "P003_C2"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "purchase_committee_minutes",
+          "committee_constitution_order"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 155 / Procurement Manual \u00a74.13",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      }
+    ],
+    "predicted_route": "direct_purchase",
+    "predicted_decision": "CONDITIONALLY_ALLOWED",
+    "evidence_status": {
+      "P002": {},
+      "P003": {}
+    },
+    "explanation": "Exception or unverified evidence for: P002, P003. Conditional approval pending authority verification.",
+    "latency_ms": 68.191
+  },
+  {
+    "scenario_id": "S104",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P002",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P002_C1"
+        ],
+        "failed_conditions": [
+          "P002_C2"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "purchase_requisition",
+          "fund_availability_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      },
+      {
+        "policy_id": "P003",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P003_C1"
+        ],
+        "failed_conditions": [
+          "P003_C2"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "purchase_committee_minutes",
+          "committee_constitution_order"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 155 / Procurement Manual \u00a74.13",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      }
+    ],
+    "predicted_route": "direct_purchase",
+    "predicted_decision": "CONDITIONALLY_ALLOWED",
+    "evidence_status": {
+      "P002": {},
+      "P003": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 66.435
+  },
+  {
+    "scenario_id": "S109",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P007",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P007_C2",
+          "P007_C3"
+        ],
+        "failed_conditions": [
+          "P007_C1"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bidder_list",
+          "quotation_invitations",
+          "comparative_statement"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      }
+    ],
+    "predicted_route": "limited_tender",
+    "predicted_decision": "ESCALATE",
+    "evidence_status": {
+      "P007": {}
+    },
+    "explanation": "Exception or unverified evidence for: P007. Human review required before approval.",
+    "latency_ms": 63.284
+  },
+  {
+    "scenario_id": "S109",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P007",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P007_C2",
+          "P007_C3"
+        ],
+        "failed_conditions": [
+          "P007_C1"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bidder_list",
+          "quotation_invitations",
+          "comparative_statement"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      }
+    ],
+    "predicted_route": "limited_tender",
+    "predicted_decision": "ESCALATE",
+    "evidence_status": {
+      "P007": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 65.098
+  },
+  {
+    "scenario_id": "S110",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P008",
+        "status": "PASS",
+        "satisfied_conditions": [
+          "P008_C1",
+          "P008_C2"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "single_source_justification_document",
+          "pac_approval",
+          "technical_sole_source_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 166 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Single tender with PAC approval and documented sole-source justification.",
+        "missing_facts": [],
+        "trigger_result": "TRUE"
+      }
+    ],
+    "predicted_route": "single_tender",
+    "predicted_decision": "CONDITIONALLY_ALLOWED",
+    "evidence_status": {
+      "P008": {}
+    },
+    "explanation": "Exception procurement route 'single_tender' satisfies the policy conditions, but remains subject to formal authority validation and post-award compliance checks.",
+    "latency_ms": 63.178
+  },
+  {
+    "scenario_id": "S110",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P008",
+        "status": "PASS",
+        "satisfied_conditions": [
+          "P008_C1",
+          "P008_C2"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "single_source_justification_document",
+          "pac_approval",
+          "technical_sole_source_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 166 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Single tender with PAC approval and documented sole-source justification.",
+        "missing_facts": [],
+        "trigger_result": "TRUE"
+      }
+    ],
+    "predicted_route": "single_tender",
+    "predicted_decision": "CONDITIONALLY_ALLOWED",
+    "evidence_status": {
+      "P008": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 64.589
+  },
+  {
+    "scenario_id": "S114",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P002",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P002_C1"
+        ],
+        "failed_conditions": [
+          "P002_C2"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "purchase_requisition",
+          "fund_availability_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      },
+      {
+        "policy_id": "P003",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P003_C1"
+        ],
+        "failed_conditions": [
+          "P003_C2"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "purchase_committee_minutes",
+          "committee_constitution_order"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 155 / Procurement Manual \u00a74.13",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      }
+    ],
+    "predicted_route": "direct_purchase",
+    "predicted_decision": "CONDITIONALLY_ALLOWED",
+    "evidence_status": {
+      "P002": {},
+      "P003": {}
+    },
+    "explanation": "Exception or unverified evidence for: P002, P003. Conditional approval pending authority verification.",
+    "latency_ms": 65.206
+  },
+  {
+    "scenario_id": "S114",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P002",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P002_C1"
+        ],
+        "failed_conditions": [
+          "P002_C2"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "purchase_requisition",
+          "fund_availability_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      },
+      {
+        "policy_id": "P003",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P003_C1"
+        ],
+        "failed_conditions": [
+          "P003_C2"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "purchase_committee_minutes",
+          "committee_constitution_order"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 155 / Procurement Manual \u00a74.13",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      }
+    ],
+    "predicted_route": "direct_purchase",
+    "predicted_decision": "CONDITIONALLY_ALLOWED",
+    "evidence_status": {
+      "P002": {},
+      "P003": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 65.977
+  },
+  {
+    "scenario_id": "S119",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P007",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P007_C2",
+          "P007_C3"
+        ],
+        "failed_conditions": [
+          "P007_C1"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bidder_list",
+          "quotation_invitations",
+          "comparative_statement"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      }
+    ],
+    "predicted_route": "limited_tender",
+    "predicted_decision": "ESCALATE",
+    "evidence_status": {
+      "P007": {}
+    },
+    "explanation": "Exception or unverified evidence for: P007. Human review required before approval.",
+    "latency_ms": 63.111
+  },
+  {
+    "scenario_id": "S119",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P007",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P007_C2",
+          "P007_C3"
+        ],
+        "failed_conditions": [
+          "P007_C1"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bidder_list",
+          "quotation_invitations",
+          "comparative_statement"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      }
+    ],
+    "predicted_route": "limited_tender",
+    "predicted_decision": "ESCALATE",
+    "evidence_status": {
+      "P007": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 64.286
+  },
+  {
+    "scenario_id": "S120",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P008",
+        "status": "PASS",
+        "satisfied_conditions": [
+          "P008_C1",
+          "P008_C2"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "single_source_justification_document",
+          "pac_approval",
+          "technical_sole_source_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 166 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Single tender with PAC approval and documented sole-source justification.",
+        "missing_facts": [],
+        "trigger_result": "TRUE"
+      }
+    ],
+    "predicted_route": "single_tender",
+    "predicted_decision": "CONDITIONALLY_ALLOWED",
+    "evidence_status": {
+      "P008": {}
+    },
+    "explanation": "Exception procurement route 'single_tender' satisfies the policy conditions, but remains subject to formal authority validation and post-award compliance checks.",
+    "latency_ms": 63.146
+  },
+  {
+    "scenario_id": "S120",
+    "predicted_policy_results": [
+      {
+        "policy_id": "P008",
+        "status": "PASS",
+        "satisfied_conditions": [
+          "P008_C1",
+          "P008_C2"
+        ],
+        "failed_conditions": [],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "single_source_justification_document",
+          "pac_approval",
+          "technical_sole_source_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 166 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Single tender with PAC approval and documented sole-source justification.",
+        "missing_facts": [],
+        "trigger_result": "TRUE"
+      }
+    ],
+    "predicted_route": "single_tender",
+    "predicted_decision": "CONDITIONALLY_ALLOWED",
+    "evidence_status": {
+      "P008": {}
+    },
+    "explanation": "baseline prediction",
+    "latency_ms": 64.36
+  }
+]

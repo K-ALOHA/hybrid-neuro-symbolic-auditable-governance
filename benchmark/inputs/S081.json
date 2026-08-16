@@ -1,0 +1,18 @@
+{
+  "scenario_id": "S081",
+  "metadata": {
+    "category": "MULTI_POLICY",
+    "difficulty": "L2",
+    "counterfactual_group": "gem_gate_alt",
+    "split": "dev"
+  },
+  "input": {
+    "request_text": "Procure office chairs worth \u20b9120,000 available on GeM but routed by direct purchase without exception."
+  },
+  "context": {
+    "amount": 120000,
+    "department": "Administration",
+    "procurement_route": "direct_purchase"
+  },
+  "evidence": []
+}

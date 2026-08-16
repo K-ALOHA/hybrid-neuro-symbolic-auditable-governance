@@ -1,0 +1,41 @@
+{
+  "scenario_id": "S016",
+  "ground_truth": {
+    "applicable_policies": [
+      "P004",
+      "P006"
+    ],
+    "policy_evaluations": [
+      {
+        "policy_id": "P004",
+        "status": "FAIL",
+        "source_document": "GFR_2017",
+        "source_rule_or_section": "Rule 157",
+        "version": "GFR updated through 31.01.2026; Manual for Procurement of Goods, Second Edition, 2024"
+      },
+      {
+        "policy_id": "P006",
+        "status": "FAIL",
+        "source_document": "GFR_2017",
+        "source_rule_or_section": "Rule 161 / Procurement Manual \u00a74.2",
+        "version": "GFR updated through 31.01.2026; Manual for Procurement of Goods, Second Edition, 2024"
+      }
+    ],
+    "policy_statuses": {
+      "P004": "FAIL",
+      "P006": "FAIL"
+    },
+    "procurement_route": "open_tender",
+    "final_decision": "REJECT",
+    "source_rules": [
+      "GFR_2017: Rule 157",
+      "GFR_2017: Rule 161 / Procurement Manual \u00a74.2"
+    ]
+  },
+  "source": {
+    "document": "GFR_2017",
+    "source_rule_or_section": "Rule 157 / Rule 161",
+    "version": "GFR updated through 31.01.2026; Manual for Procurement of Goods, Second Edition, 2024",
+    "source_verification_needed": []
+  }
+}

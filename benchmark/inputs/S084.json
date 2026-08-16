@@ -1,0 +1,18 @@
+{
+  "scenario_id": "S084",
+  "metadata": {
+    "category": "BOUNDARY",
+    "difficulty": "L3",
+    "counterfactual_group": "direct_purchase_boundary",
+    "split": "test"
+  },
+  "input": {
+    "request_text": "Direct purchase without quotation of lab equipment worth \u20b9500,000 not on GeM and above the direct-purchase ceiling."
+  },
+  "context": {
+    "amount": 500000,
+    "department": "Administration",
+    "procurement_route": "purchase_committee"
+  },
+  "evidence": []
+}

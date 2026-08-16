@@ -1,0 +1,19 @@
+{
+  "scenario_id": "S019",
+  "metadata": {
+    "category": "MISSING_EVIDENCE",
+    "difficulty": "L2",
+    "counterfactual_group": "unknown_amount",
+    "split": "validation"
+  },
+  "input": {
+    "request_text": "Procure laboratory equipment through GeM. Amount not specified."
+  },
+  "context": {
+    "amount": null,
+    "gem_availability": true,
+    "procurement_route": "gem",
+    "department": "Research & Development"
+  },
+  "evidence": []
+}

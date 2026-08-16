@@ -1,0 +1,18 @@
+{
+  "scenario_id": "S025",
+  "metadata": {
+    "category": "SINGLE_POLICY",
+    "difficulty": "L2",
+    "counterfactual_group": "purchase_committee",
+    "split": "dev"
+  },
+  "input": {
+    "request_text": "Purchase Committee approved printers worth \u20b950,001, with constitution order and minutes."
+  },
+  "context": {
+    "amount": 50001,
+    "department": "Administration",
+    "procurement_route": "purchase_committee"
+  },
+  "evidence": []
+}

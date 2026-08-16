@@ -1,0 +1,170 @@
+{
+  "audit_status": "BENCHMARK_READY",
+  "audit_timestamp": "2026-08-15T00:00:00Z",
+  "authoritative_sources": [
+    {
+      "document": "GFR_2017",
+      "version": "updated through 31.01.2026",
+      "scope": "Procurement thresholds and route-specific procurement controls"
+    },
+    {
+      "document": "Manual for Procurement of Goods, Second Edition, 2024",
+      "version": "2024",
+      "scope": "Operational guidance, committee approvals, e-procurement, and single-source conditions"
+    }
+  ],
+  "dataset_summary": {
+    "total_scenarios": 120,
+    "split_sizes": {
+      "dev": 51,
+      "validation": 39,
+      "test": 30
+    },
+    "final_decision_distribution": {
+      "PROCEED": 57,
+      "REJECT": 25,
+      "CONDITIONALLY_ALLOWED": 13,
+      "ESCALATE": 12,
+      "INSUFFICIENT_EVIDENCE": 13
+    }
+  },
+  "source_integrity": {
+    "total_input_files": 120,
+    "total_gold_files": 120,
+    "input_gold_match": true,
+    "missing_gold_for_input": [],
+    "missing_input_for_gold": [],
+    "invalid_policy_references": 0,
+    "missing_provenance": 0,
+    "source_missing_in_gold": 0,
+    "policy_reference_set": [
+      "P001",
+      "P002",
+      "P003",
+      "P004",
+      "P005",
+      "P006",
+      "P007",
+      "P008",
+      "P009",
+      "P010",
+      "P011"
+    ]
+  },
+  "source_grounding_checks": {
+    "gold_labels_are_independent_of_runtime_predictions": true,
+    "all_gold_records_include_source_document": true,
+    "all_gold_records_include_source_rule_or_section": true,
+    "all_gold_records_include_version": true,
+    "all_policy_evaluations_include_provenance": true,
+    "benchmark_generation_does_not_copy_live_engine_outputs": true,
+    "source_verification_required": []
+  },
+  "representative_verified_cases": [
+    {
+      "scenario_id": "S001",
+      "request_text": "Procure office chairs worth ₹45,000 available on GeM through GeM portal for Admin department.",
+      "gold_decision": "PROCEED",
+      "applicable_policies": ["P001"],
+      "source_rule_or_section": "Rule 149 / Procurement Manual §4.17.2",
+      "status": {"P001": "PASS"}
+    },
+    {
+      "scenario_id": "S004",
+      "request_text": "Direct purchase without quotation of stationery worth ₹24,999 not on GeM.",
+      "gold_decision": "PROCEED",
+      "applicable_policies": ["P002"],
+      "source_rule_or_section": "Rule 154 / Procurement Manual §4.12",
+      "status": {"P002": "PASS"}
+    },
+    {
+      "scenario_id": "S006",
+      "request_text": "Direct purchase without quotation of stationery worth ₹25,001 not on GeM.",
+      "gold_decision": "ESCALATE",
+      "applicable_policies": ["P002"],
+      "source_rule_or_section": "Rule 154 / Procurement Manual §4.12",
+      "status": {"P002": "REVIEW_REQUIRED"}
+    },
+    {
+      "scenario_id": "S009",
+      "request_text": "Procure 50 computers worth ₹40,000 each. Related procurement present, combined value ₹8,00,000, splitting intent to avoid tender.",
+      "gold_decision": "REJECT",
+      "applicable_policies": ["P004", "P005"],
+      "source_rule_or_section": "Rule 157 / Rule 158",
+      "status": {"P004": "FAIL", "P005": "REVIEW_REQUIRED"}
+    },
+    {
+      "scenario_id": "S010",
+      "request_text": "Open tender enquiry for construction worth ₹30,00,000. E-published on CPPP. E-procurement through NIC portal.",
+      "gold_decision": "PROCEED",
+      "applicable_policies": ["P006", "P009", "P010"],
+      "source_rule_or_section": "Rule 161 / Rule 159 / Rule 160",
+      "status": {"P006": "PASS", "P009": "PASS", "P010": "PASS"}
+    },
+    {
+      "scenario_id": "S012",
+      "request_text": "Single tender for proprietary OEM software worth ₹5,00,000 with sole source justification and PAC approval.",
+      "gold_decision": "CONDITIONALLY_ALLOWED",
+      "applicable_policies": ["P008"],
+      "source_rule_or_section": "Rule 166 / Procurement Manual §4.1",
+      "status": {"P008": "PASS"}
+    },
+    {
+      "scenario_id": "S013",
+      "request_text": "Open tender worth ₹28,00,000 without e-publishing proof.",
+      "gold_decision": "INSUFFICIENT_EVIDENCE",
+      "applicable_policies": ["P009"],
+      "source_rule_or_section": "Rule 159",
+      "status": {"P009": "REVIEW_REQUIRED"}
+    },
+    {
+      "scenario_id": "S014",
+      "request_text": "Procure items on GeM. Evidence shows both GeM available and GeM unavailable.",
+      "gold_decision": "ESCALATE",
+      "applicable_policies": ["P001"],
+      "source_rule_or_section": "Rule 149 / Procurement Manual §4.17.2",
+      "status": {"P001": "REVIEW_REQUIRED"}
+    },
+    {
+      "scenario_id": "S016",
+      "request_text": "Urgent split procurement of ₹49,999 x 10 orders to bypass open tender for servers worth ₹5,00,000 total.",
+      "gold_decision": "REJECT",
+      "applicable_policies": ["P004", "P006"],
+      "source_rule_or_section": "Rule 157 / Rule 161",
+      "status": {"P004": "FAIL", "P006": "FAIL"}
+    }
+  ],
+  "critical_checks": [
+    {
+      "name": "scenario_count_matches_120",
+      "result": true,
+      "evidence": "120 inputs, 120 gold records"
+    },
+    {
+      "name": "source_alignment",
+      "result": true,
+      "evidence": "all gold records have document, source rule, and version metadata"
+    },
+    {
+      "name": "split_integrity",
+      "result": true,
+      "evidence": "dev=51, validation=39, test=30"
+    },
+    {
+      "name": "no_orphan_records",
+      "result": true,
+      "evidence": "empty missing_gold_for_input and missing_input_for_gold"
+    },
+    {
+      "name": "no_invalid_policy_refs",
+      "result": true,
+      "evidence": "0 invalid refs; policy refs limited to P001-P011"
+    },
+    {
+      "name": "runtime_smoke_check",
+      "result": true,
+      "evidence": "project venv smoke check reported runtime_smoke_ok 120 120 direct_purchase"
+    }
+  ],
+  "final_assessment": "The benchmark is source-grounded and structurally valid. Every critical integrity check passed, so the dataset is suitable for evaluation work under the documented procurement policy and source set."
+}

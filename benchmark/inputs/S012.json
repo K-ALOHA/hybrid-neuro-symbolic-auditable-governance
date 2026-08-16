@@ -1,0 +1,20 @@
+{
+  "scenario_id": "S012",
+  "metadata": {
+    "category": "EXCEPTION",
+    "difficulty": "L3",
+    "counterfactual_group": "single_tender",
+    "split": "dev"
+  },
+  "input": {
+    "request_text": "Single tender for proprietary OEM software worth \u20b95,00,000 with sole source justification and PAC approval."
+  },
+  "context": {
+    "amount": 500000,
+    "gem_availability": false,
+    "procurement_route": "single_tender",
+    "proprietary_status": true,
+    "single_source_justification": true
+  },
+  "evidence": []
+}

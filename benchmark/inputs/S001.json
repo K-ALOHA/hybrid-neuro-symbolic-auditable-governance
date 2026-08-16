@@ -1,0 +1,19 @@
+{
+  "scenario_id": "S001",
+  "metadata": {
+    "category": "SINGLE_POLICY",
+    "difficulty": "L1",
+    "counterfactual_group": "gem_compliant",
+    "split": "dev"
+  },
+  "input": {
+    "request_text": "Procure office chairs worth \u20b945,000 available on GeM through GeM portal for Admin department."
+  },
+  "context": {
+    "amount": 45000,
+    "gem_availability": true,
+    "procurement_route": "gem",
+    "department": "Administration"
+  },
+  "evidence": []
+}

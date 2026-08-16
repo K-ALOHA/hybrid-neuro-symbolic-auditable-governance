@@ -1,0 +1,18 @@
+{
+  "scenario_id": "S088",
+  "metadata": {
+    "category": "MULTI_POLICY",
+    "difficulty": "L3",
+    "counterfactual_group": "open_tender_family",
+    "split": "validation"
+  },
+  "input": {
+    "request_text": "Open tender for UPS units worth \u20b925,000 with e-published notice and e-procurement evidence."
+  },
+  "context": {
+    "amount": 25000,
+    "department": "Administration",
+    "procurement_route": "open_tender"
+  },
+  "evidence": []
+}

@@ -1,0 +1,473 @@
+{
+  "policies": [
+    {
+      "policy_id": "P001",
+      "title": "GeM Mandatory Procurement",
+      "source_document": "GFR_2017",
+      "source_rule_or_section": "Rule 149 / Procurement Manual §4.17.2",
+      "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024",
+      "applicability": {
+        "entity_types": ["central_government", "autonomous_bodies", "PSU"],
+        "procurement_types": ["goods", "services"],
+        "notes": "Applies where item/service is available on GeM portal as common use item."
+      },
+      "required_facts": ["procurement_item", "amount", "gem_availability", "entity"],
+      "trigger_conditions": [
+        {
+          "condition_id": "P001_C1",
+          "expression": "gem_availability == true",
+          "description": "Procured item or service is available on GeM.",
+          "verification_status": "VERIFIED"
+        },
+        {
+          "condition_id": "P001_C2",
+          "expression": "procurement_route != 'gem'",
+          "description": "Procurement is not being routed through GeM.",
+          "verification_status": "VERIFIED"
+        }
+      ],
+      "required_evidence": ["gem_catalogue_availability_confirmation"],
+      "exceptions": [
+        {
+          "exception_id": "P001_E1",
+          "description": "Item not available on GeM despite being common use category — requires documented justification per Manual.",
+          "required_evidence": ["gem_unavailability_certificate", "competent_authority_approval"],
+          "verification_status": "VERIFIED"
+        }
+      ],
+      "required_authority": "Competent Financial Authority",
+      "compliant_action": "Route procurement through GeM portal.",
+      "violation_action": "Outside-GeM procurement without valid exception is non-compliant.",
+      "missing_information_action": "Obtain GeM availability status before routing decision.",
+      "related_policies": ["P011"],
+      "precedence_or_interaction_notes": "P001 determines whether outside-GeM rules (P002–P011) may apply. If GeM available and no valid exception, outside-GeM routes are blocked."
+    },
+    {
+      "policy_id": "P002",
+      "title": "Direct Procurement Without Quotation",
+      "source_document": "GFR_2017",
+      "source_rule_or_section": "Rule 154 / Procurement Manual §4.12",
+      "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024",
+      "applicability": {
+        "entity_types": ["central_government"],
+        "procurement_types": ["goods"],
+        "notes": "Applies to direct purchase without quotation when GeM not applicable or exempted."
+      },
+      "required_facts": ["amount", "gem_availability", "procurement_route"],
+      "trigger_conditions": [
+        {
+          "condition_id": "P002_C1",
+          "expression": "gem_availability == false OR gem_exception_valid == true",
+          "description": "GeM not applicable or valid outside-GeM exception exists.",
+          "verification_status": "VERIFIED"
+        },
+        {
+          "condition_id": "P002_C2",
+          "expression": "amount <= direct_purchase_limit",
+          "description": "Estimated value within direct purchase without quotation limit per Rule 154.",
+          "verification_status": "TODO_SOURCE_VERIFICATION"
+        }
+      ],
+      "required_evidence": ["purchase_requisition", "fund_availability_certificate"],
+      "exceptions": [],
+      "required_authority": "Purchase Officer / Competent Authority per Rule 154",
+      "compliant_action": "Direct purchase without quotation within prescribed limit.",
+      "violation_action": "Direct purchase exceeding limit or without authority — non-compliant.",
+      "missing_information_action": "Provide estimated amount and GeM applicability status.",
+      "related_policies": ["P001", "P003", "P005"],
+      "precedence_or_interaction_notes": "Depends on P001 GeM status. If amount exceeds direct limit, P003 or P005/P006–P008 apply."
+    },
+    {
+      "policy_id": "P003",
+      "title": "Purchase Committee",
+      "source_document": "GFR_2017",
+      "source_rule_or_section": "Rule 155 / Procurement Manual §4.13",
+      "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024",
+      "applicability": {
+        "entity_types": ["central_government"],
+        "procurement_types": ["goods"],
+        "notes": "Purchase Committee constitution and approval for purchases above direct purchase limit."
+      },
+      "required_facts": ["amount", "purchase_committee_formed", "purchase_committee_approval"],
+      "trigger_conditions": [
+        {
+          "condition_id": "P003_C1",
+          "expression": "amount > direct_purchase_limit AND amount <= purchase_committee_ceiling",
+          "description": "Value exceeds direct purchase limit and falls within Purchase Committee range.",
+          "verification_status": "TODO_SOURCE_VERIFICATION"
+        },
+        {
+          "condition_id": "P003_C2",
+          "expression": "purchase_committee_formed == true AND purchase_committee_approval == true",
+          "description": "Purchase Committee duly constituted and has approved procurement.",
+          "verification_status": "VERIFIED"
+        }
+      ],
+      "required_evidence": ["purchase_committee_minutes", "committee_constitution_order"],
+      "exceptions": [],
+      "required_authority": "Purchase Committee as per Rule 155",
+      "compliant_action": "Procure through Purchase Committee with documented minutes.",
+      "violation_action": "Procurement without Purchase Committee where required.",
+      "missing_information_action": "Confirm amount band and Purchase Committee status.",
+      "related_policies": ["P001", "P002", "P005"],
+      "precedence_or_interaction_notes": "Depends on GeM status (P001) and value thresholds relative to P002."
+    },
+    {
+      "policy_id": "P004",
+      "title": "Prohibition of Demand Splitting",
+      "source_document": "GFR_2017",
+      "source_rule_or_section": "Rule 157",
+      "version": "GFR updated 31.01.2026",
+      "applicability": {
+        "entity_types": ["central_government"],
+        "procurement_types": ["goods", "services", "works"],
+        "notes": "Prohibits splitting procurement to avoid higher-level approval or tender requirements."
+      },
+      "required_facts": ["amount", "related_procurement", "procurement_history", "procurement_item"],
+      "trigger_conditions": [
+        {
+          "condition_id": "P004_C1",
+          "expression": "related_procurement_present == true",
+          "description": "Related or contemporaneous procurement exists for same/similar requirement.",
+          "verification_status": "VERIFIED"
+        },
+        {
+          "condition_id": "P004_C2",
+          "expression": "effective_combined_value > amount",
+          "description": "Combined value of split procurements exceeds individual request amount.",
+          "verification_status": "VERIFIED"
+        },
+        {
+          "condition_id": "P004_C3",
+          "expression": "splitting_intent_indicator == true",
+          "description": "Evidence suggests deliberate splitting to circumvent thresholds.",
+          "verification_status": "VERIFIED"
+        }
+      ],
+      "required_evidence": ["procurement_history_records", "related_requisition_references"],
+      "exceptions": [
+        {
+          "exception_id": "P004_E1",
+          "description": "Genuine separate requirements with documented independent need.",
+          "required_evidence": ["independent_requirement_justification"],
+          "verification_status": "VERIFIED"
+        }
+      ],
+      "required_authority": "Competent Financial Authority",
+      "compliant_action": "Aggregate related procurements and apply correct route/threshold.",
+      "violation_action": "Treat as single procurement at combined value; reject split routing.",
+      "missing_information_action": "Provide related procurement history and requisition cross-references.",
+      "related_policies": ["P002", "P003", "P005", "P006", "P007", "P008"],
+      "precedence_or_interaction_notes": "Can alter effective procurement context/value affecting P002–P008 applicability."
+    },
+    {
+      "policy_id": "P005",
+      "title": "Standard Bidding",
+      "source_document": "GFR_2017",
+      "source_rule_or_section": "Rule 158",
+      "version": "GFR updated 31.01.2026",
+      "applicability": {
+        "entity_types": ["central_government"],
+        "procurement_types": ["goods", "services", "works"],
+        "notes": "Default competitive bidding when P002/P003 routes do not apply."
+      },
+      "required_facts": ["amount", "procurement_route"],
+      "trigger_conditions": [
+        {
+          "condition_id": "P005_C1",
+          "expression": "amount > purchase_committee_ceiling OR NOT covered_by(P002,P003)",
+          "description": "Value exceeds Purchase Committee ceiling or not covered by direct/PC routes.",
+          "verification_status": "TODO_SOURCE_VERIFICATION"
+        }
+      ],
+      "required_evidence": ["bid_document", "technical_specifications", "financial_approval"],
+      "exceptions": [],
+      "required_authority": "Competent Financial Authority per Rule 158",
+      "compliant_action": "Conduct standard bidding process per Rule 158.",
+      "violation_action": "Non-competitive procurement without valid exception.",
+      "missing_information_action": "Confirm value band and whether lower routes (P002/P003) apply.",
+      "related_policies": ["P002", "P003", "P006", "P007", "P008", "P009", "P010"],
+      "precedence_or_interaction_notes": "Applies when P002/P003 do not cover procurement; triggers tender mode selection P006–P008."
+    },
+    {
+      "policy_id": "P006",
+      "title": "Open Tender Enquiry",
+      "source_document": "GFR_2017",
+      "source_rule_or_section": "Rule 161 / Procurement Manual §4.2",
+      "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024",
+      "applicability": {
+        "entity_types": ["central_government"],
+        "procurement_types": ["goods", "services", "works"],
+        "notes": "Open tender for high-value procurements per Rule 161."
+      },
+      "required_facts": ["amount", "tender_mode", "bidder_count"],
+      "trigger_conditions": [
+        {
+          "condition_id": "P006_C1",
+          "expression": "amount >= open_tender_threshold",
+          "description": "Estimated value meets or exceeds open tender threshold.",
+          "verification_status": "TODO_SOURCE_VERIFICATION"
+        },
+        {
+          "condition_id": "P006_C2",
+          "expression": "tender_mode == 'open'",
+          "description": "Open tender enquiry selected as bidding mode.",
+          "verification_status": "VERIFIED"
+        }
+      ],
+      "required_evidence": ["nit_document", "e_publish_proof", "bid_submission_records"],
+      "exceptions": [],
+      "required_authority": "Tender Inviting Authority",
+      "compliant_action": "Conduct open tender enquiry with wide publication.",
+      "violation_action": "Using restricted mode without authority where open tender required.",
+      "missing_information_action": "Provide estimated value and intended tender mode.",
+      "related_policies": ["P005", "P007", "P008", "P009", "P010"],
+      "precedence_or_interaction_notes": "Selected when value exceeds open tender threshold; P009/P010 procedural requirements apply."
+    },
+    {
+      "policy_id": "P007",
+      "title": "Limited Tender Enquiry",
+      "source_document": "GFR_2017",
+      "source_rule_or_section": "Rule 162 / Procurement Manual §4.1",
+      "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024",
+      "applicability": {
+        "entity_types": ["central_government"],
+        "procurement_types": ["goods", "services"],
+        "notes": "Limited tender enquiry for mid-value procurements."
+      },
+      "required_facts": ["amount", "tender_mode", "bidder_count"],
+      "trigger_conditions": [
+        {
+          "condition_id": "P007_C1",
+          "expression": "amount >= limited_tender_min AND amount < open_tender_threshold",
+          "description": "Value within limited tender enquiry band.",
+          "verification_status": "TODO_SOURCE_VERIFICATION"
+        },
+        {
+          "condition_id": "P007_C2",
+          "expression": "tender_mode == 'limited'",
+          "description": "Limited tender enquiry selected.",
+          "verification_status": "VERIFIED"
+        },
+        {
+          "condition_id": "P007_C3",
+          "expression": "bidder_count >= minimum_lte_bidders",
+          "description": "Minimum number of bidders invited per Rule 162.",
+          "verification_status": "TODO_SOURCE_VERIFICATION"
+        }
+      ],
+      "required_evidence": ["bidder_list", "quotation_invitations", "comparative_statement"],
+      "exceptions": [],
+      "required_authority": "Purchase Officer / Competent Authority",
+      "compliant_action": "Invite minimum prescribed bidders for limited tender.",
+      "violation_action": "Insufficient bidders or wrong tender mode for value band.",
+      "missing_information_action": "Provide amount, tender mode, and bidder count.",
+      "related_policies": ["P005", "P006", "P008"],
+      "precedence_or_interaction_notes": "Mutually exclusive with P006/P008 for same value band unless exception applies."
+    },
+    {
+      "policy_id": "P008",
+      "title": "Single Tender / PAC",
+      "source_document": "GFR_2017",
+      "source_rule_or_section": "Rule 166 / Procurement Manual §4.1",
+      "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024",
+      "applicability": {
+        "entity_types": ["central_government"],
+        "procurement_types": ["goods", "services"],
+        "notes": "Single tender enquiry or Purchase Approval Committee for proprietary/exceptional cases."
+      },
+      "required_facts": ["amount", "tender_mode", "proprietary_status", "single_source_justification"],
+      "trigger_conditions": [
+        {
+          "condition_id": "P008_C1",
+          "expression": "tender_mode == 'single' OR proprietary_status == true",
+          "description": "Single tender or proprietary procurement indicated.",
+          "verification_status": "VERIFIED"
+        },
+        {
+          "condition_id": "P008_C2",
+          "expression": "single_source_justification == true",
+          "description": "Valid single-source justification documented.",
+          "verification_status": "VERIFIED"
+        }
+      ],
+      "required_evidence": ["single_source_justification_document", "pac_approval", "technical_sole_source_certificate"],
+      "exceptions": [
+        {
+          "exception_id": "P008_E1",
+          "description": "Emergency procurement per GFR emergency provisions.",
+          "required_evidence": ["emergency_declaration", "competent_authority_approval"],
+          "verification_status": "VERIFIED"
+        }
+      ],
+      "required_authority": "Purchase Approval Committee / Competent Authority per Rule 166",
+      "compliant_action": "Single tender with PAC approval and documented sole-source justification.",
+      "violation_action": "Single tender without valid justification or PAC approval.",
+      "missing_information_action": "Provide proprietary status, justification, and PAC approval evidence.",
+      "related_policies": ["P005", "P006", "P007"],
+      "precedence_or_interaction_notes": "Exception route; requires documented justification overriding competitive bidding."
+    },
+    {
+      "policy_id": "P009",
+      "title": "E-Publishing",
+      "source_document": "GFR_2017",
+      "source_rule_or_section": "Rule 159",
+      "version": "GFR updated 31.01.2026",
+      "applicability": {
+        "entity_types": ["central_government"],
+        "procurement_types": ["goods", "services", "works"],
+        "notes": "Mandatory e-publishing of tender notices above prescribed threshold."
+      },
+      "required_facts": ["amount", "e_publish_done", "tender_mode"],
+      "trigger_conditions": [
+        {
+          "condition_id": "P009_C1",
+          "expression": "amount >= e_publish_threshold",
+          "description": "Value meets e-publishing threshold per Rule 159.",
+          "verification_status": "TODO_SOURCE_VERIFICATION"
+        },
+        {
+          "condition_id": "P009_C2",
+          "expression": "e_publish_done == true",
+          "description": "Tender notice e-published on CPPP/e-procurement portal.",
+          "verification_status": "VERIFIED"
+        }
+      ],
+      "required_evidence": ["e_publish_certificate", "cppp_publication_reference"],
+      "exceptions": [
+        {
+          "exception_id": "P009_E1",
+          "description": "Emergency procurement exempt from e-publishing timeline.",
+          "required_evidence": ["emergency_declaration"],
+          "verification_status": "VERIFIED"
+        }
+      ],
+      "required_authority": "Tender Inviting Authority",
+      "compliant_action": "E-publish tender notice before bid opening.",
+      "violation_action": "Tender not e-published where mandatory.",
+      "missing_information_action": "Confirm value and e-publication status.",
+      "related_policies": ["P005", "P006", "P010"],
+      "precedence_or_interaction_notes": "Procedural requirement overlay on P005–P008 tender processes."
+    },
+    {
+      "policy_id": "P010",
+      "title": "E-Procurement",
+      "source_document": "GFR_2017",
+      "source_rule_or_section": "Rule 160 / Procurement Manual §1.10.2",
+      "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024",
+      "applicability": {
+        "entity_types": ["central_government"],
+        "procurement_types": ["goods", "services", "works"],
+        "notes": "Mandatory e-procurement for tenders above prescribed threshold."
+      },
+      "required_facts": ["amount", "e_procurement_used", "tender_mode"],
+      "trigger_conditions": [
+        {
+          "condition_id": "P010_C1",
+          "expression": "amount >= e_procurement_threshold",
+          "description": "Value meets mandatory e-procurement threshold.",
+          "verification_status": "TODO_SOURCE_VERIFICATION"
+        },
+        {
+          "condition_id": "P010_C2",
+          "expression": "e_procurement_used == true",
+          "description": "Procurement conducted through approved e-procurement platform.",
+          "verification_status": "VERIFIED"
+        }
+      ],
+      "required_evidence": ["e_procurement_platform_receipt", "bid_opening_record"],
+      "exceptions": [
+        {
+          "exception_id": "P010_E1",
+          "description": "Exemption per Rule 160 proviso or Manual §1.10.2.",
+          "required_evidence": ["e_procurement_exemption_order"],
+          "verification_status": "TODO_SOURCE_VERIFICATION"
+        }
+      ],
+      "required_authority": "Tender Inviting Authority",
+      "compliant_action": "Conduct tender through NIC/e-procurement portal.",
+      "violation_action": "Manual tender process where e-procurement mandatory.",
+      "missing_information_action": "Confirm value and e-procurement platform usage.",
+      "related_policies": ["P005", "P006", "P009"],
+      "precedence_or_interaction_notes": "Procedural overlay; applies alongside tender mode policies."
+    },
+    {
+      "policy_id": "P011",
+      "title": "Outside-GeM Evidence Requirement",
+      "source_document": "PROC_MANUAL_2024",
+      "source_rule_or_section": "GeMAR&PTS provisions / Manual §4.17",
+      "version": "Manual 2nd Ed 2024",
+      "applicability": {
+        "entity_types": ["central_government"],
+        "procurement_types": ["goods", "services"],
+        "notes": "Evidence requirements for procurement outside GeM when item available on GeM."
+      },
+      "required_facts": ["gem_availability", "gem_exception_valid", "outside_gem_evidence"],
+      "trigger_conditions": [
+        {
+          "condition_id": "P011_C1",
+          "expression": "gem_availability == true",
+          "description": "Item available on GeM but outside-GeM route proposed.",
+          "verification_status": "VERIFIED"
+        },
+        {
+          "condition_id": "P011_C2",
+          "expression": "outside_gem_evidence == true",
+          "description": "GeMAR&PTS or equivalent outside-GeM evidence provided.",
+          "verification_status": "VERIFIED"
+        }
+      ],
+      "required_evidence": ["gemar_pts_certificate", "competent_authority_approval", "gem_unavailability_or_exception_proof"],
+      "exceptions": [],
+      "required_authority": "Competent Financial Authority",
+      "compliant_action": "Obtain GeMAR&PTS approval before outside-GeM procurement.",
+      "violation_action": "Outside-GeM procurement without GeMAR&PTS evidence.",
+      "missing_information_action": "Provide GeMAR&PTS certificate or valid GeM unavailability proof.",
+      "related_policies": ["P001"],
+      "precedence_or_interaction_notes": "Subordinate to P001; provides evidence gate for outside-GeM procurement."
+    }
+  ],
+  "thresholds": {
+    "direct_purchase_limit": {
+      "value": 25000,
+      "currency": "INR",
+      "verification_status": "TODO_SOURCE_VERIFICATION",
+      "source": "GFR Rule 154"
+    },
+    "purchase_committee_ceiling": {
+      "value": 250000,
+      "currency": "INR",
+      "verification_status": "TODO_SOURCE_VERIFICATION",
+      "source": "GFR Rule 155"
+    },
+    "open_tender_threshold": {
+      "value": 2500000,
+      "currency": "INR",
+      "verification_status": "TODO_SOURCE_VERIFICATION",
+      "source": "GFR Rule 161"
+    },
+    "limited_tender_min": {
+      "value": 250000,
+      "currency": "INR",
+      "verification_status": "TODO_SOURCE_VERIFICATION",
+      "source": "GFR Rule 162"
+    },
+    "minimum_lte_bidders": {
+      "value": 3,
+      "verification_status": "TODO_SOURCE_VERIFICATION",
+      "source": "GFR Rule 162"
+    },
+    "e_publish_threshold": {
+      "value": 2500000,
+      "currency": "INR",
+      "verification_status": "TODO_SOURCE_VERIFICATION",
+      "source": "GFR Rule 159"
+    },
+    "e_procurement_threshold": {
+      "value": 250000,
+      "currency": "INR",
+      "verification_status": "TODO_SOURCE_VERIFICATION",
+      "source": "GFR Rule 160"
+    }
+  }
+}

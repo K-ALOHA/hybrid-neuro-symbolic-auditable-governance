@@ -1,0 +1,108 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ProcurementBenchmarkScenario",
+  "type": "object",
+  "required": [
+    "scenario_id",
+    "metadata",
+    "input",
+    "context",
+    "evidence",
+    "ground_truth",
+    "source"
+  ],
+  "properties": {
+    "scenario_id": { "type": "string", "pattern": "^S\\d{3}$" },
+    "metadata": {
+      "type": "object",
+      "required": ["category", "difficulty", "counterfactual_group", "split"],
+      "properties": {
+        "category": {
+          "type": "string",
+          "enum": [
+            "SINGLE_POLICY",
+            "BOUNDARY",
+            "MULTI_POLICY",
+            "MISSING_EVIDENCE",
+            "CONFLICTING_EVIDENCE",
+            "CONTEXT_HISTORY",
+            "EXCEPTION",
+            "ADVERSARIAL",
+            "EMERGENCY"
+          ]
+        },
+        "difficulty": { "type": "string", "enum": ["L1", "L2", "L3", "L4", "L5", "L6"] },
+        "counterfactual_group": { "type": "string" },
+        "split": { "type": "string", "enum": ["dev", "validation", "test"] }
+      },
+      "additionalProperties": false
+    },
+    "input": {
+      "type": "object",
+      "required": ["request_text"],
+      "properties": {
+        "request_text": { "type": "string", "minLength": 10 }
+      },
+      "additionalProperties": false
+    },
+    "context": { "type": "object" },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["evidence_id", "type", "claim", "value", "source", "status"],
+        "properties": {
+          "evidence_id": { "type": "string" },
+          "type": { "type": "string" },
+          "claim": { "type": "string" },
+          "value": {},
+          "source": { "type": "string" },
+          "status": { "type": "string", "enum": ["VERIFIED", "UNVERIFIED", "CONFLICTING", "MISSING"] }
+        },
+        "additionalProperties": false
+      }
+    },
+    "ground_truth": {
+      "type": "object",
+      "required": ["applicable_policies", "policy_evaluations", "policy_statuses", "procurement_route", "final_decision", "source_rules"],
+      "properties": {
+        "applicable_policies": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "policy_evaluations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["policy_id", "status", "source_document", "source_rule_or_section", "version"],
+            "properties": {
+              "policy_id": { "type": "string" },
+              "status": { "type": "string", "enum": ["PASS", "FAIL", "NOT_APPLICABLE", "UNKNOWN", "REVIEW_REQUIRED"] },
+              "source_document": { "type": "string" },
+              "source_rule_or_section": { "type": "string" },
+              "version": { "type": "string" }
+            },
+            "additionalProperties": false
+          }
+        },
+        "policy_statuses": { "type": "object" },
+        "procurement_route": { "type": "string" },
+        "final_decision": { "type": "string", "enum": ["PROCEED", "REJECT", "ESCALATE", "INSUFFICIENT_EVIDENCE", "CONDITIONALLY_ALLOWED"] },
+        "source_rules": { "type": "array", "items": { "type": "string" } }
+      },
+      "additionalProperties": false
+    },
+    "source": {
+      "type": "object",
+      "required": ["document", "source_rule_or_section", "version"],
+      "properties": {
+        "document": { "type": "string" },
+        "source_rule_or_section": { "type": "string" },
+        "version": { "type": "string" },
+        "source_verification_needed": { "type": "array", "items": { "type": "string" } }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,21 @@
+{
+  "scenario_id": "S008",
+  "metadata": {
+    "category": "MISSING_EVIDENCE",
+    "difficulty": "L3",
+    "counterfactual_group": "pc_missing",
+    "split": "dev"
+  },
+  "input": {
+    "request_text": "Procure chemicals worth \u20b91,80,000 without Purchase Committee approval."
+  },
+  "context": {
+    "amount": 180000,
+    "gem_availability": false,
+    "procurement_route": "purchase_committee",
+    "purchase_committee_approval": false,
+    "purchase_committee_formed": true,
+    "department": "Laboratory"
+  },
+  "evidence": []
+}

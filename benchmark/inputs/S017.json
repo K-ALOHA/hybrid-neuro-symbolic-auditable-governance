@@ -1,0 +1,28 @@
+{
+  "scenario_id": "S017",
+  "metadata": {
+    "category": "CONTEXT_HISTORY",
+    "difficulty": "L3",
+    "counterfactual_group": "debarred",
+    "split": "validation"
+  },
+  "input": {
+    "request_text": "Procure goods worth \u20b980,000 from debarred supplier Blacklist Corp."
+  },
+  "context": {
+    "amount": 80000,
+    "gem_availability": false,
+    "procurement_route": "direct_purchase",
+    "supplier_debarment_status": "debarred"
+  },
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "type": "supplier_blacklist",
+      "claim": "supplier_debarment_status",
+      "value": "debarred",
+      "source": "vendor_registry",
+      "status": "VERIFIED"
+    }
+  ]
+}
