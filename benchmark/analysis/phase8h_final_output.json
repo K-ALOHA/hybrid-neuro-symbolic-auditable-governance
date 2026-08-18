@@ -1,0 +1,190 @@
+{
+  "phase": "PHASE_8H",
+  "title": "Policy Mismatch Adjudication",
+  "status": "COMPLETE",
+  "canonical_baseline": {
+    "test_scenarios": 73,
+    "decision_accuracy": 0.1781,
+    "route_accuracy": 1.0,
+    "policy_status_f1": 0.3195
+  },
+  "adjudication_summary": {
+    "total_policy_evaluations": 180,
+    "total_mismatches": 127,
+    "scenarios_with_mismatches": 67,
+    "adjudication_results": {
+      "CORRECT_ENGINE": {
+        "count": 27,
+        "percentage": 21.3,
+        "interpretation": "Engine behavior is consistent with registry contract and available facts"
+      },
+      "INPUT_INSUFFICIENT": {
+        "count": 84,
+        "percentage": 66.1,
+        "interpretation": "Mismatches caused by missing required facts; engine cannot evaluate without them"
+      },
+      "GOLD_AMBIGUOUS": {
+        "count": 15,
+        "percentage": 11.8,
+        "interpretation": "Gold labels are ambiguous or under-specified by the registry contract"
+      },
+      "INCORRECT_ENGINE": {
+        "count": 1,
+        "percentage": 0.8,
+        "interpretation": "Confirmed engine defect (P011 edge case)"
+      },
+      "EVIDENCE_AMBIGUOUS": {
+        "count": 0,
+        "percentage": 0.0,
+        "interpretation": "No evidence semantics issues found"
+      }
+    }
+  },
+  "critical_policy_breakdown": {
+    "P003": {
+      "total_mismatches": 24,
+      "correct_engine": 0,
+      "input_insufficient": 24,
+      "gold_ambiguous": 0,
+      "incorrect_engine": 0,
+      "root_cause": "Missing purchase_committee_formed and purchase_committee_approval facts",
+      "adjudication": "INPUT_INSUFFICIENT: 100%",
+      "confidence": "HIGH"
+    },
+    "P007": {
+      "total_mismatches": 26,
+      "correct_engine": 26,
+      "input_insufficient": 0,
+      "gold_ambiguous": 0,
+      "incorrect_engine": 0,
+      "root_cause": "P007 engine logic is correct; apparent mismatches are legitimate UNKNOWN due to missing tender_mode or bidder_count",
+      "adjudication": "CORRECT_ENGINE: 100%",
+      "confidence": "HIGH",
+      "key_insight": "P007 is the validation case: all 26 mismatches are legitimate when facts are unavailable"
+    },
+    "P005": {
+      "total_mismatches": 1,
+      "correct_engine": 0,
+      "input_insufficient": 0,
+      "gold_ambiguous": 1,
+      "incorrect_engine": 0,
+      "root_cause": "Gold ambiguity",
+      "adjudication": "GOLD_AMBIGUOUS: 100%",
+      "confidence": "LOW"
+    },
+    "P009": {
+      "total_mismatches": 13,
+      "correct_engine": 1,
+      "input_insufficient": 11,
+      "gold_ambiguous": 1,
+      "incorrect_engine": 0,
+      "root_cause": "Missing e_publish_done and tender_mode facts (85%); some gold ambiguity on evidence status",
+      "adjudication": "INPUT_INSUFFICIENT: 84.6%, CORRECT_ENGINE: 7.7%, GOLD_AMBIGUOUS: 7.7%",
+      "confidence": "HIGH"
+    },
+    "P010": {
+      "total_mismatches": 46,
+      "correct_engine": 0,
+      "input_insufficient": 41,
+      "gold_ambiguous": 5,
+      "incorrect_engine": 0,
+      "root_cause": "Missing e_procurement_used and tender_mode facts are dominant; some gold labels expect PASS without evidence",
+      "adjudication": "INPUT_INSUFFICIENT: 89.1%, GOLD_AMBIGUOUS: 10.9%",
+      "confidence": "HIGH",
+      "key_insight": "P010 is the largest bottleneck with 46 mismatches; primarily extraction-driven"
+    }
+  },
+  "decision_impact_analysis": {
+    "current_baseline": {
+      "decision_accuracy": 0.1781,
+      "correct_decisions": 13,
+      "total_test_scenarios": 73
+    },
+    "theoretical_ceiling_if_incorrect_engine_fixed": {
+      "potential_accuracy": 0.192,
+      "potential_correct_decisions": 14,
+      "gain": 1,
+      "interpretation": "Fixing the 1 engine bug gains only 1 decision; confirms engine is NOT the dominant bottleneck"
+    },
+    "impact_by_adjudication_category": {
+      "INPUT_INSUFFICIENT": {
+        "affected_scenarios": 55,
+        "decision_error_scenarios": 48,
+        "potential_improvement": "Unknown without extraction improvement"
+      },
+      "GOLD_AMBIGUOUS": {
+        "affected_scenarios": 13,
+        "decision_error_scenarios": 11,
+        "potential_improvement": "Unknown without benchmark clarification"
+      },
+      "CORRECT_ENGINE": {
+        "affected_scenarios": 18,
+        "decision_error_scenarios": 16,
+        "potential_improvement": "Not an error category"
+      },
+      "INCORRECT_ENGINE": {
+        "affected_scenarios": 1,
+        "decision_error_scenarios": 1,
+        "potential_improvement": 1
+      }
+    }
+  },
+  "recommendations": {
+    "primary_intervention": "EXTRACTION_FIX",
+    "secondary_intervention": "BENCHMARK_GOLD_REVIEW",
+    "tertiary_consideration": null,
+    "rationale": [
+      "INPUT_INSUFFICIENT accounts for 66.1% of mismatches (84/127)",
+      "Engine defects account for only 0.8% of mismatches (1/127)",
+      "Fixing the 1 engine bug improves decision accuracy by only 1.4 percentage points (17.81% → 19.2%)",
+      "Missing facts are concentrated in: tender_mode (52+ cases), bidder_count (52+ cases), e_procurement_used (42+ cases), e_publish_done (42+ cases), committee approvals (24+ cases)",
+      "P007 validation case: 100% of its mismatches are CORRECT_ENGINE, confirming engine logic when facts are unavailable"
+    ],
+    "extraction_targets_priority_order": [
+      {
+        "priority": "HIGHEST",
+        "facts": ["tender_mode", "bidder_count"],
+        "affected_mismatches": 52,
+        "policies": ["P007", "P009", "P010"]
+      },
+      {
+        "priority": "HIGH",
+        "facts": ["e_procurement_used", "e_publish_done"],
+        "affected_mismatches": 42,
+        "policies": ["P009", "P010"]
+      },
+      {
+        "priority": "HIGH",
+        "facts": ["purchase_committee_formed", "purchase_committee_approval"],
+        "affected_mismatches": 24,
+        "policies": ["P003"]
+      },
+      {
+        "priority": "MEDIUM",
+        "facts": ["gem_availability", "gem_exception_valid (edge cases)"],
+        "affected_mismatches": 7,
+        "policies": ["P001", "P006"]
+      }
+    ],
+    "why_not_other_options": {
+      "POLICY_ENGINE_FIX": "Only 0.8% of mismatches are engine defects; solving extraction would have 83x higher impact",
+      "EVIDENCE_MODEL_FIX": "No evidence-ambiguity adjudications (0%); evidence semantics are clear",
+      "BENCHMARK_GOLD_REVIEW": "Secondary (11.8% of mismatches); extraction improvements should be primary",
+      "COMBINED_FIX_REQUIRED": "Extraction alone addresses 66% of mismatches; start there before combining",
+      "NO_CODE_CHANGE_YET": "Extraction improvements are directly actionable and high-impact"
+    }
+  },
+  "expected_outcomes_after_extraction_fix": {
+    "policy_status_accuracy": "Expected to improve from 0.3195 F1 to 0.5+ F1",
+    "decision_accuracy": "Expected to improve significantly if policies correctly trigger; depends on decision control logic",
+    "next_review_gate": "After extraction improvements, re-adjudicate to identify remaining bottlenecks (policy control logic or benchmark gold ambiguity)"
+  },
+  "production_status": {
+    "code_changes": "NO",
+    "benchmark_inputs_changed": "NO",
+    "benchmark_gold_changed": "NO",
+    "policy_registry_changed": "NO",
+    "analysis_only": true
+  },
+  "final_output_line": "PHASE_8H_ADJUDICATION_COMPLETE\nPOLICY_EVALUATIONS: 180\nMISMATCHES: 127\nCORRECT_ENGINE: 27 (21.3%)\nINCORRECT_ENGINE: 1 (0.8%)\nGOLD_AMBIGUOUS: 15 (11.8%)\nINPUT_INSUFFICIENT: 84 (66.1%)\nEVIDENCE_AMBIGUOUS: 0 (0.0%)\nP003_ADJUDICATION: 100% INPUT_INSUFFICIENT\nP007_ADJUDICATION: 100% CORRECT_ENGINE (validation case)\nP005_ADJUDICATION: 100% GOLD_AMBIGUOUS\nP009_ADJUDICATION: 85% INPUT_INSUFFICIENT\nP010_ADJUDICATION: 89% INPUT_INSUFFICIENT\nTHEORETICAL_DECISION_CEILING: 19.2% (if 1 engine bug fixed, which is not the bottleneck)\nRECOMMENDED_NEXT_INTERVENTION: EXTRACTION_FIX\nPRODUCTION_CODE_CHANGED: NO"
+}

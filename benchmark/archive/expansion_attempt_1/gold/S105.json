@@ -1,0 +1,31 @@
+{
+  "scenario_id": "S105",
+  "ground_truth": {
+    "applicable_policies": [
+      "P003"
+    ],
+    "policy_evaluations": [
+      {
+        "policy_id": "P003",
+        "status": "PASS",
+        "source_document": "GFR_2017",
+        "source_rule_or_section": "Rule 155 / Procurement Manual \u00a74.13",
+        "version": "GFR updated through 31.01.2026; Manual for Procurement of Goods, Second Edition, 2024"
+      }
+    ],
+    "policy_statuses": {
+      "P003": "PASS"
+    },
+    "procurement_route": "purchase_committee",
+    "final_decision": "PROCEED",
+    "source_rules": [
+      "GFR_2017: Rule 155 / Procurement Manual \u00a74.13"
+    ]
+  },
+  "source": {
+    "document": "GFR_2017",
+    "source_rule_or_section": "Rule 155 / Procurement Manual \u00a74.13",
+    "version": "GFR updated through 31.01.2026; Manual for Procurement of Goods, Second Edition, 2024",
+    "source_verification_needed": []
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "total_scenarios": 30,
+  "route_correct_count": 20,
+  "route_accuracy": 0.6666666666666666,
+  "decision_correct_count": 12,
+  "decision_accuracy": 0.4,
+  "both_correct_count": 12,
+  "both_accuracy": 0.4,
+  "incorrect_scenario_ids": [
+    "S024",
+    "S034",
+    "S044",
+    "S049",
+    "S054",
+    "S059",
+    "S064",
+    "S069",
+    "S074",
+    "S079",
+    "S084",
+    "S089",
+    "S094",
+    "S099",
+    "S104",
+    "S109",
+    "S114",
+    "S119"
+  ],
+  "failure_distribution": {
+    "by_gold_route": {
+      "purchase_committee": {
+        "count": 10,
+        "ids": [
+          "S024",
+          "S034",
+          "S044",
+          "S054",
+          "S064",
+          "S074",
+          "S084",
+          "S094",
+          "S104",
+          "S114"
+        ]
+      },
+      "limited_tender": {
+        "count": 8,
+        "ids": [
+          "S049",
+          "S059",
+          "S069",
+          "S079",
+          "S089",
+          "S099",
+          "S109",
+          "S119"
+        ]
+      },
+      "single_tender": {
+        "count": 0,
+        "ids": []
+      },
+      "direct_purchase": {
+        "count": 0,
+        "ids": []
+      }
+    },
+    "route_mismatch_count": 10,
+    "route_mismatch_ids": [
+      "S024",
+      "S034",
+      "S044",
+      "S054",
+      "S064",
+      "S074",
+      "S084",
+      "S094",
+      "S104",
+      "S114"
+    ],
+    "decision_mismatch_count": 18,
+    "decision_mismatch_ids": [
+      "S024",
+      "S034",
+      "S044",
+      "S049",
+      "S054",
+      "S059",
+      "S064",
+      "S069",
+      "S074",
+      "S079",
+      "S084",
+      "S089",
+      "S094",
+      "S099",
+      "S104",
+      "S109",
+      "S114",
+      "S119"
+    ],
+    "policy_evidence_failure_count": 11,
+    "policy_evidence_failure_ids": [
+      "S024",
+      "S034",
+      "S044",
+      "S054",
+      "S064",
+      "S074",
+      "S084",
+      "S094",
+      "S104",
+      "S114",
+      "S119"
+    ]
+  },
+  "root_cause_categories": {
+    "missing_required_evidence": {
+      "count": 30,
+      "pct": 1.0,
+      "ids": [
+        "S024",
+        "S029",
+        "S030",
+        "S034",
+        "S039",
+        "S040",
+        "S044",
+        "S049",
+        "S050",
+        "S054",
+        "S059",
+        "S060",
+        "S064",
+        "S069",
+        "S070",
+        "S074",
+        "S079",
+        "S080",
+        "S084",
+        "S089",
+        "S090",
+        "S094",
+        "S099",
+        "S100",
+        "S104",
+        "S109",
+        "S110",
+        "S114",
+        "S119",
+        "S120"
+      ]
+    },
+    "policy_hard_failures": {
+      "count": 10,
+      "pct": 0.3333333333333333,
+      "ids": [
+        "S024",
+        "S034",
+        "S044",
+        "S054",
+        "S064",
+        "S074",
+        "S084",
+        "S094",
+        "S104",
+        "S114"
+      ]
+    },
+    "decision_conflict_with_audit": {
+      "count": 30,
+      "pct": 1.0,
+      "ids": [
+        "S024",
+        "S029",
+        "S030",
+        "S034",
+        "S039",
+        "S040",
+        "S044",
+        "S049",
+        "S050",
+        "S054",
+        "S059",
+        "S060",
+        "S064",
+        "S069",
+        "S070",
+        "S074",
+        "S079",
+        "S080",
+        "S084",
+        "S089",
+        "S090",
+        "S094",
+        "S099",
+        "S100",
+        "S104",
+        "S109",
+        "S110",
+        "S114",
+        "S119",
+        "S120"
+      ]
+    }
+  },
+  "accuracy_improvement_analysis": {
+    "clusters": [
+      {
+        "name": "purchase_committee_misroute",
+        "scenario_ids": [
+          "S024",
+          "S034",
+          "S044",
+          "S054",
+          "S064",
+          "S074",
+          "S084",
+          "S094",
+          "S104",
+          "S114"
+        ],
+        "size": 10,
+        "current_accuracy": 0.0,
+        "failure_pattern": "gold=purchase_committee but predicted_route!=purchase_committee (often direct_purchase)",
+        "evidence": {
+          "audit_extracted_purchase_committee_present": []
+        },
+        "likely_implementation_component": "neural_agent (extraction)",
+        "genuine_implementation_issue": "no",
+        "evidence_issue": "yes",
+        "benchmark_gold_issue": "no",
+        "general_fix_possible": "yes",
+        "risk_of_overfitting": "low"
+      },
+      {
+        "name": "limited_tender",
+        "scenario_ids": [
+          "S049",
+          "S059",
+          "S069",
+          "S079",
+          "S089",
+          "S099",
+          "S109",
+          "S119"
+        ],
+        "size": 8,
+        "current_accuracy": 0.0,
+        "failure_pattern": "gold=limited_tender but predicted route/decision mismatch",
+        "evidence": {},
+        "likely_implementation_component": "neural_agent (extraction)",
+        "genuine_implementation_issue": "no",
+        "evidence_issue": "yes",
+        "benchmark_gold_issue": "no",
+        "general_fix_possible": "yes",
+        "risk_of_overfitting": "low"
+      }
+    ],
+    "A_current_measured_decision_accuracy": 0.4,
+    "B_if_only_route_errors_corrected": "not determinable without implementing and rerunning the benchmark",
+    "C_if_only_evidence_extraction_errors_corrected": "not determinable without implementing and rerunning the benchmark",
+    "D_if_all_genuine_implementation_errors_corrected": "not determinable without implementing and rerunning the benchmark"
+  }
+}

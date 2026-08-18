@@ -1,0 +1,21 @@
+{
+  "scenario_id": "S31",
+  "ground_truth": {
+    "applicable_policies": [
+      "P002",
+      "P004"
+    ],
+    "policy_evaluations": [],
+    "policy_statuses": {
+      "P002": "PASS",
+      "P004": "PASS"
+    },
+    "procurement_route": "direct_purchase",
+    "final_decision": "PROCEED",
+    "source_rules": []
+  },
+  "source": {
+    "policy_version": "GFR_2017",
+    "benchmark_version": "v2_expanded_100"
+  }
+}

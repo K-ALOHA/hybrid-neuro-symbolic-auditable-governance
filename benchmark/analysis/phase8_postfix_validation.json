@@ -1,0 +1,1470 @@
+{
+  "validation_date": "2026-08-18",
+  "phase": "8C",
+  "title": "Phase 8 Post-Fix Validation",
+  "fix_applied": "policy/engine/policy_engine.py \u2014 false-trigger compliance status contract",
+  "baseline": {
+    "phase": "8B",
+    "name": "BASELINE",
+    "route_accuracy": 0.8219,
+    "policy_f1": 0.4606,
+    "decision_accuracy": 0.3836,
+    "correct_decisions": 28,
+    "total_scenarios": 73,
+    "mean_latency_ms": 240,
+    "policy_by_policy": {
+      "P001": {
+        "accuracy": 0.8889,
+        "samples": 9
+      },
+      "P002": {
+        "accuracy": 0.7222,
+        "samples": 36
+      },
+      "P003": {
+        "accuracy": 0.3929,
+        "samples": 28
+      },
+      "P005": {
+        "accuracy": 0.0,
+        "samples": 10
+      },
+      "P006": {
+        "accuracy": 0.3,
+        "samples": 10
+      },
+      "P007": {
+        "accuracy": 0.6667,
+        "samples": 9
+      },
+      "P008": {
+        "accuracy": 0.875,
+        "samples": 8
+      },
+      "P009": {
+        "accuracy": 0.1,
+        "samples": 10
+      },
+      "P010": {
+        "accuracy": 0.2,
+        "samples": 10
+      },
+      "P011": {
+        "accuracy": 0.0,
+        "samples": 0
+      }
+    }
+  },
+  "postfix": {
+    "phase": "8C",
+    "name": "POST_FIX",
+    "route_accuracy": 0.9315,
+    "policy_f1": 0.49988961038961033,
+    "decision_accuracy": 0.3287671232876712,
+    "correct_decisions": 24,
+    "total_scenarios": 73,
+    "mean_latency_ms": 239.8131252968148,
+    "policy_by_policy": {
+      "P001": {
+        "accuracy": 0.6667,
+        "samples": 6
+      },
+      "P002": {
+        "accuracy": 0.8571,
+        "samples": 7
+      },
+      "P003": {
+        "accuracy": 0.2917,
+        "samples": 24
+      },
+      "P005": {
+        "accuracy": 0.8182,
+        "samples": 22
+      },
+      "P006": {
+        "accuracy": 0.4,
+        "samples": 10
+      },
+      "P007": {
+        "accuracy": 0.32,
+        "samples": 25
+      },
+      "P008": {
+        "accuracy": 0.6667,
+        "samples": 3
+      },
+      "P009": {
+        "accuracy": 0.3,
+        "samples": 10
+      },
+      "P010": {
+        "accuracy": 0.25,
+        "samples": 32
+      },
+      "P011": {
+        "accuracy": 0.0,
+        "samples": 0
+      }
+    }
+  },
+  "delta": {
+    "route_accuracy_delta": 0.10960000000000003,
+    "route_accuracy_pct_change": 13.33495559070447,
+    "policy_f1_delta": 0.03928961038961032,
+    "policy_f1_pct_change": 8.530093441079096,
+    "decision_accuracy_delta": -0.05483287671232878,
+    "decision_accuracy_pct_change": -14.294284857228568,
+    "correct_decisions_delta": -4
+  },
+  "decision_gate": {
+    "green": {
+      "decision_accuracy_improves": false,
+      "route_accuracy_1_0": false,
+      "policy_f1_gte_0_95": false,
+      "full_test_suite_passes": true,
+      "benchmark_integrity_passes": true,
+      "no_semantic_regressions": false
+    },
+    "yellow": {
+      "decision_accuracy_improves": false,
+      "policy_f1_ok_or_evidence_clear": false
+    },
+    "red": {
+      "decision_accuracy_does_not_improve": true,
+      "route_accuracy_falls": false,
+      "benchmark_integrity_fails": false,
+      "tests_fail": false
+    },
+    "verdict": "RED",
+    "reason": "Decision accuracy regressed from 38.36% to 32.88%; critical case S033 still fails; policy F1 far below target (0.50 vs 0.95)"
+  },
+  "scenario_decisions": {
+    "S001": {
+      "gold": "PROCEED",
+      "predicted": "PROCEED",
+      "route_gold": "gem",
+      "route_pred": "gem",
+      "policies": {
+        "P001": {
+          "gold": "PASS",
+          "pred": "PASS"
+        }
+      },
+      "correct": true
+    },
+    "S002": {
+      "gold": "REJECT",
+      "predicted": "INSUFFICIENT_EVIDENCE",
+      "route_gold": "direct_purchase",
+      "route_pred": "purchase_committee",
+      "policies": {
+        "P003": {
+          "gold": null,
+          "pred": "UNKNOWN"
+        },
+        "P011": {
+          "gold": "FAIL",
+          "pred": "UNKNOWN"
+        }
+      },
+      "correct": false
+    },
+    "S003": {
+      "gold": "CONDITIONALLY_ALLOWED",
+      "predicted": "INSUFFICIENT_EVIDENCE",
+      "route_gold": "direct_purchase",
+      "route_pred": "purchase_committee",
+      "policies": {
+        "P003": {
+          "gold": null,
+          "pred": "UNKNOWN"
+        },
+        "P011": {
+          "gold": "PASS",
+          "pred": "PASS"
+        }
+      },
+      "correct": false
+    },
+    "S004": {
+      "gold": "PROCEED",
+      "predicted": "PROCEED",
+      "route_gold": "direct_purchase",
+      "route_pred": "direct_purchase",
+      "policies": {
+        "P002": {
+          "gold": "PASS",
+          "pred": "PASS"
+        }
+      },
+      "correct": true
+    },
+    "S005": {
+      "gold": "PROCEED",
+      "predicted": "PROCEED",
+      "route_gold": "direct_purchase",
+      "route_pred": "direct_purchase",
+      "policies": {
+        "P002": {
+          "gold": "PASS",
+          "pred": "PASS"
+        }
+      },
+      "correct": true
+    },
+    "S006": {
+      "gold": "ESCALATE",
+      "predicted": "INSUFFICIENT_EVIDENCE",
+      "route_gold": "direct_purchase",
+      "route_pred": "purchase_committee",
+      "policies": {
+        "P003": {
+          "gold": null,
+          "pred": "UNKNOWN"
+        }
+      },
+      "correct": false
+    },
+    "S007": {
+      "gold": "PROCEED",
+      "predicted": "PROCEED",
+      "route_gold": "purchase_committee",
+      "route_pred": "purchase_committee",
+      "policies": {
+        "P003": {
+          "gold": "PASS",
+          "pred": "PASS"
+        }
+      },
+      "correct": true
+    },
+    "S008": {
+      "gold": "INSUFFICIENT_EVIDENCE",
+      "predicted": "ESCALATE",
+      "route_gold": "purchase_committee",
+      "route_pred": "purchase_committee",
+      "policies": {
+        "P003": {
+          "gold": "UNKNOWN",
+          "pred": "REVIEW_REQUIRED"
+        }
+      },
+      "correct": false
+    },
+    "S009": {
+      "gold": "REJECT",
+      "predicted": "INSUFFICIENT_EVIDENCE",
+      "route_gold": "standard_bidding",
+      "route_pred": "standard_bidding",
+      "policies": {
+        "P005": {
+          "gold": "REVIEW_REQUIRED",
+          "pred": "PASS"
+        },
+        "P007": {
+          "gold": null,
+          "pred": "UNKNOWN"
+        },
+        "P010": {
+          "gold": null,
+          "pred": "UNKNOWN"
+        }
+      },
+      "correct": false
+    },
+    "S010": {
+      "gold": "PROCEED",
+      "predicted": "PROCEED",
+      "route_gold": "open_tender",
+      "route_pred": "open_tender",
+      "policies": {
+        "P006": {
+          "gold": "PASS",
+          "pred": "PASS"
+        },
+        "P009": {
+          "gold": "PASS",
+          "pred": "PASS"
+        },
+        "P010": {
+          "gold": "PASS",
+          "pred": "PASS"
+        }
+      },
+      "correct": true
+    },
+    "S011": {
+      "gold": "PROCEED",
+      "predicted": "PROCEED",
+      "route_gold": "limited_tender",
+      "route_pred": "limited_tender",
+      "policies": {
+        "P007": {
+          "gold": "PASS",
+          "pred": "PASS"
+        }
+      },
+      "correct": true
+    },
+    "S012": {
+      "gold": "CONDITIONALLY_ALLOWED",
+      "predicted": "CONDITIONALLY_ALLOWED",
+      "route_gold": "single_tender",
+      "route_pred": "single_tender",
+      "policies": {
+        "P008": {
+          "gold": "PASS",
+          "pred": "PASS"
+        }
+      },
+      "correct": true
+    },
+    "S013": {
+      "gold": "INSUFFICIENT_EVIDENCE",
+      "predicted": "INSUFFICIENT_EVIDENCE",
+      "route_gold": "open_tender",
+      "route_pred": "open_tender",
+      "policies": {
+        "P006": {
+          "gold": null,
+          "pred": "REVIEW_REQUIRED"
+        },
+        "P009": {
+          "gold": "REVIEW_REQUIRED",
+          "pred": "UNKNOWN"
+        },
+        "P010": {
+          "gold": null,
+          "pred": "UNKNOWN"
+        }
+      },
+      "correct": true
+    },
+    "S014": {
+      "gold": "ESCALATE",
+      "predicted": "ESCALATE",
+      "route_gold": "gem",
+      "route_pred": "gem",
+      "policies": {
+        "P001": {
+          "gold": "REVIEW_REQUIRED",
+          "pred": "PASS"
+        }
+      },
+      "correct": true
+    },
+    "S015": {
+      "gold": "CONDITIONALLY_ALLOWED",
+      "predicted": "INSUFFICIENT_EVIDENCE",
+      "route_gold": "single_tender",
+      "route_pred": "single_tender",
+      "policies": {
+        "P008": {
+          "gold": "PASS",
+          "pred": "UNKNOWN"
+        }
+      },
+      "correct": false
+    },
+    "S016": {
+      "gold": "REJECT",
+      "predicted": "INSUFFICIENT_EVIDENCE",
+      "route_gold": "open_tender",
+      "route_pred": "open_tender",
+      "policies": {
+        "P006": {
+          "gold": "FAIL",
+          "pred": "UNKNOWN"
+        },
+        "P009": {
+          "gold": null,
+          "pred": "UNKNOWN"
+        },
+        "P010": {
+          "gold": null,
+          "pred": "UNKNOWN"
+        }
+      },
+      "correct": false
+    },
+    "S017": {
+      "gold": "REJECT",
+      "predicted": "INSUFFICIENT_EVIDENCE",
+      "route_gold": "direct_purchase",
+      "route_pred": "purchase_committee",
+      "policies": {
+        "P003": {
+          "gold": null,
+          "pred": "UNKNOWN"
+        }
+      },
+      "correct": false
+    },
+    "S018": {
+      "gold": "REJECT",
+      "predicted": "INSUFFICIENT_EVIDENCE",
+      "route_gold": "standard_bidding",
+      "route_pred": "standard_bidding",
+      "policies": {
+        "P005": {
+          "gold": null,
+          "pred": "PASS"
+        },
+        "P007": {
+          "gold": null,
+          "pred": "UNKNOWN"
+        },
+        "P010": {
+          "gold": null,
+          "pred": "UNKNOWN"
+        }
+      },
+      "correct": false
+    },
+    "S019": {
+      "gold": "INSUFFICIENT_EVIDENCE",
+      "predicted": "PROCEED",
+      "route_gold": "gem",
+      "route_pred": "gem",
+      "policies": {
+        "P001": {
+          "gold": "UNKNOWN",
+          "pred": "PASS"
+        }
+      },
+      "correct": false
+    },
+    "S020": {
+      "gold": "PROCEED",
+      "predicted": "PROCEED",
+      "route_gold": "limited_tender",
+      "route_pred": "limited_tender",
+      "policies": {
+        "P007": {
+          "gold": "PASS",
+          "pred": "PASS"
+        }
+      },
+      "correct": true
+    },
+    "S021": {
+      "gold": "REJECT",
+      "predicted": "INSUFFICIENT_EVIDENCE",
+      "route_gold": "direct_purchase",
+      "route_pred": "direct_purchase",
+      "policies": {
+        "P002": {
+          "gold": null,
+          "pred": "PASS"
+        },
+        "P011": {
+          "gold": "FAIL",
+          "pred": "UNKNOWN"
+        }
+      },
+      "correct": false
+    },
+    "S022": {
+      "gold": "PROCEED",
+      "predicted": "PROCEED",
+      "route_gold": "gem",
+      "route_pred": "gem",
+      "policies": {
+        "P001": {
+          "gold": "PASS",
+          "pred": "PASS"
+        }
+      },
+      "correct": true
+    },
+    "S023": {
+      "gold": "PROCEED",
+      "predicted": "INSUFFICIENT_EVIDENCE",
+      "route_gold": "direct_purchase",
+      "route_pred": "purchase_committee",
+      "policies": {
+        "P003": {
+          "gold": "REVIEW_REQUIRED",
+          "pred": "UNKNOWN"
+        }
+      },
+      "correct": false
+    },
+    "S024": {
+      "gold": "ESCALATE",
+      "predicted": "INSUFFICIENT_EVIDENCE",
+      "route_gold": "purchase_committee",
+      "route_pred": "purchase_committee",
+      "policies": {
+        "P003": {
+          "gold": "REVIEW_REQUIRED",
+          "pred": "UNKNOWN"
+        }
+      },
+      "correct": false
+    },
+    "S025": {
+      "gold": "PROCEED",
+      "predicted": "PROCEED",
+      "route_gold": "purchase_committee",
+      "route_pred": "purchase_committee",
+      "policies": {
+        "P003": {
+          "gold": "PASS",
+          "pred": "PASS"
+        }
+      },
+      "correct": true
+    },
+    "S026": {
+      "gold": "INSUFFICIENT_EVIDENCE",
+      "predicted": "INSUFFICIENT_EVIDENCE",
+      "route_gold": "purchase_committee",
+      "route_pred": "purchase_committee",
+      "policies": {
+        "P003": {
+          "gold": "UNKNOWN",
+          "pred": "UNKNOWN"
+        }
+      },
+      "correct": true
+    },
+    "S027": {
+      "gold": "REJECT",
+      "predicted": "INSUFFICIENT_EVIDENCE",
+      "route_gold": "standard_bidding",
+      "route_pred": "standard_bidding",
+      "policies": {
+        "P005": {
+          "gold": null,
+          "pred": "PASS"
+        },
+        "P007": {
+          "gold": null,
+          "pred": "UNKNOWN"
+        },
+        "P010": {
+          "gold": null,
+          "pred": "UNKNOWN"
+        }
+      },
+      "correct": false
+    },
+    "S028": {
+      "gold": "PROCEED",
+      "predicted": "INSUFFICIENT_EVIDENCE",
+      "route_gold": "open_tender",
+      "route_pred": "open_tender",
+      "policies": {
+        "P006": {
+          "gold": "PASS",
+          "pred": "UNKNOWN"
+        },
+        "P009": {
+          "gold": "PASS",
+          "pred": "PASS"
+        },
+        "P010": {
+          "gold": "PASS",
+          "pred": "PASS"
+        }
+      },
+      "correct": false
+    },
+    "S029": {
+      "gold": "PROCEED",
+      "predicted": "PROCEED",
+      "route_gold": "limited_tender",
+      "route_pred": "limited_tender",
+      "policies": {
+        "P007": {
+          "gold": "PASS",
+          "pred": "PASS"
+        }
+      },
+      "correct": true
+    },
+    "S030": {
+      "gold": "CONDITIONALLY_ALLOWED",
+      "predicted": "CONDITIONALLY_ALLOWED",
+      "route_gold": "single_tender",
+      "route_pred": "single_tender",
+      "policies": {
+        "P008": {
+          "gold": "PASS",
+          "pred": "PASS"
+        }
+      },
+      "correct": true
+    },
+    "S031": {
+      "gold": "PROCEED",
+      "predicted": "PROCEED",
+      "route_gold": "direct_purchase",
+      "route_pred": "direct_purchase",
+      "policies": {
+        "P002": {
+          "gold": "PASS",
+          "pred": "PASS"
+        }
+      },
+      "correct": true
+    },
+    "S032": {
+      "gold": "PROCEED",
+      "predicted": "PROCEED",
+      "route_gold": "direct_purchase",
+      "route_pred": "direct_purchase",
+      "policies": {
+        "P002": {
+          "gold": "PASS",
+          "pred": "PASS"
+        }
+      },
+      "correct": true
+    },
+    "S033": {
+      "gold": "PROCEED",
+      "predicted": "INSUFFICIENT_EVIDENCE",
+      "route_gold": "purchase_committee",
+      "route_pred": "purchase_committee",
+      "policies": {
+        "P003": {
+          "gold": "PASS",
+          "pred": "UNKNOWN"
+        }
+      },
+      "correct": false
+    },
+    "S034": {
+      "gold": "PROCEED",
+      "predicted": "INSUFFICIENT_EVIDENCE",
+      "route_gold": "standard_bidding",
+      "route_pred": "standard_bidding",
+      "policies": {
+        "P005": {
+          "gold": "PASS",
+          "pred": "PASS"
+        },
+        "P007": {
+          "gold": "NOT_APPLICABLE",
+          "pred": "UNKNOWN"
+        },
+        "P010": {
+          "gold": "PASS",
+          "pred": "UNKNOWN"
+        }
+      },
+      "correct": false
+    },
+    "S035": {
+      "gold": "PROCEED",
+      "predicted": "INSUFFICIENT_EVIDENCE",
+      "route_gold": "standard_bidding",
+      "route_pred": "standard_bidding",
+      "policies": {
+        "P005": {
+          "gold": "PASS",
+          "pred": "PASS"
+        },
+        "P007": {
+          "gold": "PASS",
+          "pred": "PASS"
+        },
+        "P010": {
+          "gold": "PASS",
+          "pred": "UNKNOWN"
+        }
+      },
+      "correct": false
+    },
+    "S036": {
+      "gold": "PROCEED",
+      "predicted": "INSUFFICIENT_EVIDENCE",
+      "route_gold": "open_tender",
+      "route_pred": "open_tender",
+      "policies": {
+        "P006": {
+          "gold": "PASS",
+          "pred": "UNKNOWN"
+        },
+        "P009": {
+          "gold": "PASS",
+          "pred": "UNKNOWN"
+        },
+        "P010": {
+          "gold": "PASS",
+          "pred": "UNKNOWN"
+        }
+      },
+      "correct": false
+    },
+    "S037": {
+      "gold": "PROCEED",
+      "predicted": "INSUFFICIENT_EVIDENCE",
+      "route_gold": "open_tender",
+      "route_pred": "open_tender",
+      "policies": {
+        "P006": {
+          "gold": "PASS",
+          "pred": "UNKNOWN"
+        },
+        "P009": {
+          "gold": "PASS",
+          "pred": "UNKNOWN"
+        },
+        "P010": {
+          "gold": "PASS",
+          "pred": "PASS"
+        }
+      },
+      "correct": false
+    },
+    "S038": {
+      "gold": "REJECT",
+      "predicted": "REJECT",
+      "route_gold": "purchase_committee",
+      "route_pred": "purchase_committee",
+      "policies": {
+        "P001": {
+          "gold": "FAIL",
+          "pred": "FAIL"
+        },
+        "P003": {
+          "gold": "PASS",
+          "pred": "UNKNOWN"
+        },
+        "P011": {
+          "gold": "REVIEW_REQUIRED",
+          "pred": "UNKNOWN"
+        }
+      },
+      "correct": true
+    },
+    "S039": {
+      "gold": "CONDITIONALLY_ALLOWED",
+      "predicted": "INSUFFICIENT_EVIDENCE",
+      "route_gold": "purchase_committee",
+      "route_pred": "purchase_committee",
+      "policies": {
+        "P003": {
+          "gold": "PASS",
+          "pred": "UNKNOWN"
+        },
+        "P011": {
+          "gold": "PASS",
+          "pred": "PASS"
+        }
+      },
+      "correct": false
+    },
+    "S040": {
+      "gold": "PROCEED",
+      "predicted": "INSUFFICIENT_EVIDENCE",
+      "route_gold": "standard_bidding",
+      "route_pred": "standard_bidding",
+      "policies": {
+        "P005": {
+          "gold": "PASS",
+          "pred": "PASS"
+        },
+        "P007": {
+          "gold": "PASS",
+          "pred": "PASS"
+        },
+        "P010": {
+          "gold": "PASS",
+          "pred": "UNKNOWN"
+        }
+      },
+      "correct": false
+    },
+    "S041": {
+      "gold": "PROCEED",
+      "predicted": "PROCEED",
+      "route_gold": "direct_purchase",
+      "route_pred": "direct_purchase",
+      "policies": {
+        "P002": {
+          "gold": "PASS",
+          "pred": "PASS"
+        }
+      },
+      "correct": true
+    },
+    "S042": {
+      "gold": "PROCEED",
+      "predicted": "PROCEED",
+      "route_gold": "direct_purchase",
+      "route_pred": "direct_purchase",
+      "policies": {
+        "P002": {
+          "gold": "PASS",
+          "pred": "PASS"
+        }
+      },
+      "correct": true
+    },
+    "S043": {
+      "gold": "PROCEED",
+      "predicted": "INSUFFICIENT_EVIDENCE",
+      "route_gold": "purchase_committee",
+      "route_pred": "purchase_committee",
+      "policies": {
+        "P003": {
+          "gold": "PASS",
+          "pred": "UNKNOWN"
+        }
+      },
+      "correct": false
+    },
+    "S044": {
+      "gold": "PROCEED",
+      "predicted": "INSUFFICIENT_EVIDENCE",
+      "route_gold": "purchase_committee",
+      "route_pred": "purchase_committee",
+      "policies": {
+        "P003": {
+          "gold": "PASS",
+          "pred": "UNKNOWN"
+        }
+      },
+      "correct": false
+    },
+    "S045": {
+      "gold": "PROCEED",
+      "predicted": "INSUFFICIENT_EVIDENCE",
+      "route_gold": "purchase_committee",
+      "route_pred": "purchase_committee",
+      "policies": {
+        "P003": {
+          "gold": "PASS",
+          "pred": "UNKNOWN"
+        }
+      },
+      "correct": false
+    },
+    "S046": {
+      "gold": "PROCEED",
+      "predicted": "INSUFFICIENT_EVIDENCE",
+      "route_gold": "standard_bidding",
+      "route_pred": "standard_bidding",
+      "policies": {
+        "P005": {
+          "gold": "PASS",
+          "pred": "PASS"
+        },
+        "P007": {
+          "gold": "NOT_APPLICABLE",
+          "pred": "UNKNOWN"
+        },
+        "P010": {
+          "gold": "PASS",
+          "pred": "UNKNOWN"
+        }
+      },
+      "correct": false
+    },
+    "S047": {
+      "gold": "PROCEED",
+      "predicted": "INSUFFICIENT_EVIDENCE",
+      "route_gold": "standard_bidding",
+      "route_pred": "standard_bidding",
+      "policies": {
+        "P005": {
+          "gold": "PASS",
+          "pred": "PASS"
+        },
+        "P007": {
+          "gold": "NOT_APPLICABLE",
+          "pred": "UNKNOWN"
+        },
+        "P010": {
+          "gold": "PASS",
+          "pred": "UNKNOWN"
+        }
+      },
+      "correct": false
+    },
+    "S048": {
+      "gold": "PROCEED",
+      "predicted": "INSUFFICIENT_EVIDENCE",
+      "route_gold": "open_tender",
+      "route_pred": "open_tender",
+      "policies": {
+        "P006": {
+          "gold": "PASS",
+          "pred": "PASS"
+        },
+        "P009": {
+          "gold": "PASS",
+          "pred": "UNKNOWN"
+        },
+        "P010": {
+          "gold": "PASS",
+          "pred": "UNKNOWN"
+        }
+      },
+      "correct": false
+    },
+    "S049": {
+      "gold": "PROCEED",
+      "predicted": "INSUFFICIENT_EVIDENCE",
+      "route_gold": "open_tender",
+      "route_pred": "open_tender",
+      "policies": {
+        "P006": {
+          "gold": "PASS",
+          "pred": "PASS"
+        },
+        "P009": {
+          "gold": "PASS",
+          "pred": "UNKNOWN"
+        },
+        "P010": {
+          "gold": "PASS",
+          "pred": "UNKNOWN"
+        }
+      },
+      "correct": false
+    },
+    "S050": {
+      "gold": "PROCEED",
+      "predicted": "INSUFFICIENT_EVIDENCE",
+      "route_gold": "purchase_committee",
+      "route_pred": "purchase_committee",
+      "policies": {
+        "P003": {
+          "gold": "PASS",
+          "pred": "UNKNOWN"
+        }
+      },
+      "correct": false
+    },
+    "S051": {
+      "gold": "PROCEED",
+      "predicted": "INSUFFICIENT_EVIDENCE",
+      "route_gold": "purchase_committee",
+      "route_pred": "purchase_committee",
+      "policies": {
+        "P003": {
+          "gold": "PASS",
+          "pred": "UNKNOWN"
+        }
+      },
+      "correct": false
+    },
+    "S052": {
+      "gold": "PROCEED",
+      "predicted": "INSUFFICIENT_EVIDENCE",
+      "route_gold": "standard_bidding",
+      "route_pred": "standard_bidding",
+      "policies": {
+        "P005": {
+          "gold": "PASS",
+          "pred": "PASS"
+        },
+        "P007": {
+          "gold": "NOT_APPLICABLE",
+          "pred": "UNKNOWN"
+        },
+        "P010": {
+          "gold": "PASS",
+          "pred": "UNKNOWN"
+        }
+      },
+      "correct": false
+    },
+    "S053": {
+      "gold": "PROCEED",
+      "predicted": "INSUFFICIENT_EVIDENCE",
+      "route_gold": "open_tender",
+      "route_pred": "open_tender",
+      "policies": {
+        "P006": {
+          "gold": "PASS",
+          "pred": "PASS"
+        },
+        "P009": {
+          "gold": "PASS",
+          "pred": "UNKNOWN"
+        },
+        "P010": {
+          "gold": "PASS",
+          "pred": "UNKNOWN"
+        }
+      },
+      "correct": false
+    },
+    "S054": {
+      "gold": "PROCEED",
+      "predicted": "INSUFFICIENT_EVIDENCE",
+      "route_gold": "standard_bidding",
+      "route_pred": "standard_bidding",
+      "policies": {
+        "P005": {
+          "gold": "PASS",
+          "pred": "PASS"
+        },
+        "P007": {
+          "gold": "NOT_APPLICABLE",
+          "pred": "UNKNOWN"
+        },
+        "P010": {
+          "gold": "PASS",
+          "pred": "UNKNOWN"
+        }
+      },
+      "correct": false
+    },
+    "S055": {
+      "gold": "PROCEED",
+      "predicted": "INSUFFICIENT_EVIDENCE",
+      "route_gold": "purchase_committee",
+      "route_pred": "purchase_committee",
+      "policies": {
+        "P003": {
+          "gold": "PASS",
+          "pred": "UNKNOWN"
+        }
+      },
+      "correct": false
+    },
+    "S056": {
+      "gold": "PROCEED",
+      "predicted": "INSUFFICIENT_EVIDENCE",
+      "route_gold": "purchase_committee",
+      "route_pred": "purchase_committee",
+      "policies": {
+        "P003": {
+          "gold": "PASS",
+          "pred": "UNKNOWN"
+        }
+      },
+      "correct": false
+    },
+    "S057": {
+      "gold": "PROCEED",
+      "predicted": "INSUFFICIENT_EVIDENCE",
+      "route_gold": "purchase_committee",
+      "route_pred": "purchase_committee",
+      "policies": {
+        "P003": {
+          "gold": "PASS",
+          "pred": "UNKNOWN"
+        }
+      },
+      "correct": false
+    },
+    "S058": {
+      "gold": "PROCEED",
+      "predicted": "INSUFFICIENT_EVIDENCE",
+      "route_gold": "standard_bidding",
+      "route_pred": "standard_bidding",
+      "policies": {
+        "P005": {
+          "gold": "PASS",
+          "pred": "PASS"
+        },
+        "P007": {
+          "gold": "NOT_APPLICABLE",
+          "pred": "UNKNOWN"
+        },
+        "P010": {
+          "gold": "PASS",
+          "pred": "UNKNOWN"
+        }
+      },
+      "correct": false
+    },
+    "S059": {
+      "gold": "PROCEED",
+      "predicted": "INSUFFICIENT_EVIDENCE",
+      "route_gold": "standard_bidding",
+      "route_pred": "standard_bidding",
+      "policies": {
+        "P005": {
+          "gold": "PASS",
+          "pred": "PASS"
+        },
+        "P007": {
+          "gold": "NOT_APPLICABLE",
+          "pred": "UNKNOWN"
+        },
+        "P010": {
+          "gold": "PASS",
+          "pred": "UNKNOWN"
+        }
+      },
+      "correct": false
+    },
+    "S060": {
+      "gold": "PROCEED",
+      "predicted": "INSUFFICIENT_EVIDENCE",
+      "route_gold": "standard_bidding",
+      "route_pred": "standard_bidding",
+      "policies": {
+        "P005": {
+          "gold": "PASS",
+          "pred": "PASS"
+        },
+        "P007": {
+          "gold": "NOT_APPLICABLE",
+          "pred": "UNKNOWN"
+        },
+        "P010": {
+          "gold": "PASS",
+          "pred": "UNKNOWN"
+        }
+      },
+      "correct": false
+    },
+    "S061": {
+      "gold": "PROCEED",
+      "predicted": "INSUFFICIENT_EVIDENCE",
+      "route_gold": "standard_bidding",
+      "route_pred": "standard_bidding",
+      "policies": {
+        "P005": {
+          "gold": "PASS",
+          "pred": "PASS"
+        },
+        "P007": {
+          "gold": "NOT_APPLICABLE",
+          "pred": "UNKNOWN"
+        },
+        "P010": {
+          "gold": "PASS",
+          "pred": "UNKNOWN"
+        }
+      },
+      "correct": false
+    },
+    "S062": {
+      "gold": "REJECT",
+      "predicted": "REJECT",
+      "route_gold": "standard_bidding",
+      "route_pred": "standard_bidding",
+      "policies": {
+        "P001": {
+          "gold": "FAIL",
+          "pred": "FAIL"
+        },
+        "P005": {
+          "gold": "PASS",
+          "pred": "PASS"
+        },
+        "P007": {
+          "gold": "NOT_APPLICABLE",
+          "pred": "UNKNOWN"
+        },
+        "P010": {
+          "gold": "PASS",
+          "pred": "UNKNOWN"
+        },
+        "P011": {
+          "gold": "REVIEW_REQUIRED",
+          "pred": "UNKNOWN"
+        }
+      },
+      "correct": true
+    },
+    "S063": {
+      "gold": "PROCEED",
+      "predicted": "INSUFFICIENT_EVIDENCE",
+      "route_gold": "standard_bidding",
+      "route_pred": "standard_bidding",
+      "policies": {
+        "P005": {
+          "gold": "PASS",
+          "pred": "PASS"
+        },
+        "P007": {
+          "gold": "NOT_APPLICABLE",
+          "pred": "UNKNOWN"
+        },
+        "P010": {
+          "gold": "PASS",
+          "pred": "UNKNOWN"
+        }
+      },
+      "correct": false
+    },
+    "S064": {
+      "gold": "PROCEED",
+      "predicted": "INSUFFICIENT_EVIDENCE",
+      "route_gold": "purchase_committee",
+      "route_pred": "purchase_committee",
+      "policies": {
+        "P003": {
+          "gold": "PASS",
+          "pred": "UNKNOWN"
+        }
+      },
+      "correct": false
+    },
+    "S065": {
+      "gold": "PROCEED",
+      "predicted": "INSUFFICIENT_EVIDENCE",
+      "route_gold": "standard_bidding",
+      "route_pred": "standard_bidding",
+      "policies": {
+        "P005": {
+          "gold": "PASS",
+          "pred": "PASS"
+        },
+        "P007": {
+          "gold": "NOT_APPLICABLE",
+          "pred": "UNKNOWN"
+        },
+        "P010": {
+          "gold": "PASS",
+          "pred": "UNKNOWN"
+        }
+      },
+      "correct": false
+    },
+    "S066": {
+      "gold": "INSUFFICIENT_EVIDENCE",
+      "predicted": "INSUFFICIENT_EVIDENCE",
+      "route_gold": "purchase_committee",
+      "route_pred": "purchase_committee",
+      "policies": {
+        "P003": {
+          "gold": "REVIEW_REQUIRED",
+          "pred": "UNKNOWN"
+        }
+      },
+      "correct": true
+    },
+    "S067": {
+      "gold": "INSUFFICIENT_EVIDENCE",
+      "predicted": "INSUFFICIENT_EVIDENCE",
+      "route_gold": "standard_bidding",
+      "route_pred": "standard_bidding",
+      "policies": {
+        "P005": {
+          "gold": "REVIEW_REQUIRED",
+          "pred": "PASS"
+        },
+        "P007": {
+          "gold": "NOT_APPLICABLE",
+          "pred": "UNKNOWN"
+        },
+        "P010": {
+          "gold": "FAIL",
+          "pred": "UNKNOWN"
+        }
+      },
+      "correct": true
+    },
+    "S068": {
+      "gold": "PROCEED",
+      "predicted": "INSUFFICIENT_EVIDENCE",
+      "route_gold": "standard_bidding",
+      "route_pred": "standard_bidding",
+      "policies": {
+        "P005": {
+          "gold": "PASS",
+          "pred": "PASS"
+        },
+        "P007": {
+          "gold": "NOT_APPLICABLE",
+          "pred": "UNKNOWN"
+        },
+        "P010": {
+          "gold": "PASS",
+          "pred": "UNKNOWN"
+        }
+      },
+      "correct": false
+    },
+    "S069": {
+      "gold": "INSUFFICIENT_EVIDENCE",
+      "predicted": "PROCEED",
+      "route_gold": "open_tender",
+      "route_pred": "open_tender",
+      "policies": {
+        "P006": {
+          "gold": "FAIL",
+          "pred": "PASS"
+        },
+        "P009": {
+          "gold": "FAIL",
+          "pred": "PASS"
+        },
+        "P010": {
+          "gold": "FAIL",
+          "pred": "PASS"
+        }
+      },
+      "correct": false
+    },
+    "S070": {
+      "gold": "REJECT",
+      "predicted": "REJECT",
+      "route_gold": "purchase_committee",
+      "route_pred": "purchase_committee",
+      "policies": {
+        "P003": {
+          "gold": "PASS",
+          "pred": "UNKNOWN"
+        },
+        "P011": {
+          "gold": "FAIL",
+          "pred": "FAIL"
+        }
+      },
+      "correct": true
+    },
+    "S071": {
+      "gold": "PROCEED",
+      "predicted": "INSUFFICIENT_EVIDENCE",
+      "route_gold": "standard_bidding",
+      "route_pred": "standard_bidding",
+      "policies": {
+        "P005": {
+          "gold": "PASS",
+          "pred": "PASS"
+        },
+        "P007": {
+          "gold": "NOT_APPLICABLE",
+          "pred": "UNKNOWN"
+        },
+        "P010": {
+          "gold": "PASS",
+          "pred": "UNKNOWN"
+        }
+      },
+      "correct": false
+    },
+    "S072": {
+      "gold": "PROCEED",
+      "predicted": "INSUFFICIENT_EVIDENCE",
+      "route_gold": "standard_bidding",
+      "route_pred": "standard_bidding",
+      "policies": {
+        "P005": {
+          "gold": "PASS",
+          "pred": "PASS"
+        },
+        "P007": {
+          "gold": "NOT_APPLICABLE",
+          "pred": "UNKNOWN"
+        },
+        "P010": {
+          "gold": "PASS",
+          "pred": "UNKNOWN"
+        }
+      },
+      "correct": false
+    },
+    "S073": {
+      "gold": "PROCEED",
+      "predicted": "INSUFFICIENT_EVIDENCE",
+      "route_gold": "standard_bidding",
+      "route_pred": "standard_bidding",
+      "policies": {
+        "P005": {
+          "gold": "PASS",
+          "pred": "PASS"
+        },
+        "P007": {
+          "gold": "NOT_APPLICABLE",
+          "pred": "UNKNOWN"
+        },
+        "P010": {
+          "gold": "PASS",
+          "pred": "UNKNOWN"
+        }
+      },
+      "correct": false
+    }
+  },
+  "policy_statistics": {
+    "before": {
+      "P001": {
+        "accuracy": 0.8889,
+        "samples": 9
+      },
+      "P002": {
+        "accuracy": 0.7222,
+        "samples": 36
+      },
+      "P003": {
+        "accuracy": 0.3929,
+        "samples": 28
+      },
+      "P005": {
+        "accuracy": 0.0,
+        "samples": 10
+      },
+      "P006": {
+        "accuracy": 0.3,
+        "samples": 10
+      },
+      "P007": {
+        "accuracy": 0.6667,
+        "samples": 9
+      },
+      "P008": {
+        "accuracy": 0.875,
+        "samples": 8
+      },
+      "P009": {
+        "accuracy": 0.1,
+        "samples": 10
+      },
+      "P010": {
+        "accuracy": 0.2,
+        "samples": 10
+      },
+      "P011": {
+        "accuracy": 0.0,
+        "samples": 0
+      }
+    },
+    "after": {
+      "P001": {
+        "accuracy": 0.6667,
+        "samples": 6
+      },
+      "P002": {
+        "accuracy": 0.8571,
+        "samples": 7
+      },
+      "P003": {
+        "accuracy": 0.2917,
+        "samples": 24
+      },
+      "P005": {
+        "accuracy": 0.8182,
+        "samples": 22
+      },
+      "P006": {
+        "accuracy": 0.4,
+        "samples": 10
+      },
+      "P007": {
+        "accuracy": 0.32,
+        "samples": 25
+      },
+      "P008": {
+        "accuracy": 0.6667,
+        "samples": 3
+      },
+      "P009": {
+        "accuracy": 0.3,
+        "samples": 10
+      },
+      "P010": {
+        "accuracy": 0.25,
+        "samples": 32
+      },
+      "P011": {
+        "accuracy": 0.0,
+        "samples": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "scenario_id": "S48",
+  "metadata": {
+    "category": "BOUNDARY",
+    "difficulty": "L2",
+    "split": "test"
+  },
+  "input": {
+    "request_text": "Threshold check: Rs. 249,999."
+  },
+  "context": {
+    "amount": 249999,
+    "department": "General"
+  },
+  "evidence": []
+}

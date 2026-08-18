@@ -1,0 +1,18 @@
+{
+  "scenario_id": "S112",
+  "metadata": {
+    "category": "SINGLE_POLICY",
+    "difficulty": "L1",
+    "counterfactual_group": "gem_gate_alt",
+    "split": "dev"
+  },
+  "input": {
+    "request_text": "Procure laptops worth \u20b950,000 available on GeM via the GeM portal."
+  },
+  "context": {
+    "amount": 50000,
+    "department": "Administration",
+    "procurement_route": "gem"
+  },
+  "evidence": []
+}

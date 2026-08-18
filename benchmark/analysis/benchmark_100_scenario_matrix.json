@@ -1,0 +1,451 @@
+{
+  "total_scenarios": 100,
+  "frozen_scenarios": 30,
+  "new_scenarios": 70,
+  "distribution": {
+    "A_normal_clear": 10,
+    "B_threshold_boundary": 15,
+    "C_route_selection": 10,
+    "D_policy_evidence": 10,
+    "E_multi_policy": 10,
+    "F_adversarial": 10,
+    "G_extraction": 5
+  },
+  "scenarios": [
+    {
+      "scenario_id": "S31",
+      "category": "NORMAL",
+      "group": "A",
+      "amount": 10000
+    },
+    {
+      "scenario_id": "S32",
+      "category": "NORMAL",
+      "group": "A",
+      "amount": 20000
+    },
+    {
+      "scenario_id": "S33",
+      "category": "NORMAL",
+      "group": "A",
+      "amount": 30000
+    },
+    {
+      "scenario_id": "S34",
+      "category": "NORMAL",
+      "group": "A",
+      "amount": 40000
+    },
+    {
+      "scenario_id": "S35",
+      "category": "NORMAL",
+      "group": "A",
+      "amount": 50000
+    },
+    {
+      "scenario_id": "S36",
+      "category": "NORMAL",
+      "group": "A",
+      "amount": 60000
+    },
+    {
+      "scenario_id": "S37",
+      "category": "NORMAL",
+      "group": "A",
+      "amount": 70000
+    },
+    {
+      "scenario_id": "S38",
+      "category": "NORMAL",
+      "group": "A",
+      "amount": 80000
+    },
+    {
+      "scenario_id": "S39",
+      "category": "NORMAL",
+      "group": "A",
+      "amount": 90000
+    },
+    {
+      "scenario_id": "S40",
+      "category": "NORMAL",
+      "group": "A",
+      "amount": 100000
+    },
+    {
+      "scenario_id": "S41",
+      "category": "BOUNDARY",
+      "group": "B",
+      "amount": 24999,
+      "label": "25k-1"
+    },
+    {
+      "scenario_id": "S42",
+      "category": "BOUNDARY",
+      "group": "B",
+      "amount": 25000,
+      "label": "25k"
+    },
+    {
+      "scenario_id": "S43",
+      "category": "BOUNDARY",
+      "group": "B",
+      "amount": 25001,
+      "label": "25k+1"
+    },
+    {
+      "scenario_id": "S44",
+      "category": "BOUNDARY",
+      "group": "B",
+      "amount": 50000,
+      "label": "50k"
+    },
+    {
+      "scenario_id": "S45",
+      "category": "BOUNDARY",
+      "group": "B",
+      "amount": 100000,
+      "label": "100k"
+    },
+    {
+      "scenario_id": "S46",
+      "category": "BOUNDARY",
+      "group": "B",
+      "amount": 150000,
+      "label": "150k"
+    },
+    {
+      "scenario_id": "S47",
+      "category": "BOUNDARY",
+      "group": "B",
+      "amount": 200000,
+      "label": "200k"
+    },
+    {
+      "scenario_id": "S48",
+      "category": "BOUNDARY",
+      "group": "B",
+      "amount": 249999,
+      "label": "250k-1"
+    },
+    {
+      "scenario_id": "S49",
+      "category": "BOUNDARY",
+      "group": "B",
+      "amount": 250000,
+      "label": "250k"
+    },
+    {
+      "scenario_id": "S50",
+      "category": "BOUNDARY",
+      "group": "B",
+      "amount": 250001,
+      "label": "250k+1"
+    },
+    {
+      "scenario_id": "S51",
+      "category": "BOUNDARY",
+      "group": "B",
+      "amount": 1000000,
+      "label": "1M"
+    },
+    {
+      "scenario_id": "S52",
+      "category": "BOUNDARY",
+      "group": "B",
+      "amount": 2499999,
+      "label": "2.5M-1"
+    },
+    {
+      "scenario_id": "S53",
+      "category": "BOUNDARY",
+      "group": "B",
+      "amount": 2500000,
+      "label": "2.5M"
+    },
+    {
+      "scenario_id": "S54",
+      "category": "BOUNDARY",
+      "group": "B",
+      "amount": 2500001,
+      "label": "2.5M+1"
+    },
+    {
+      "scenario_id": "S55",
+      "category": "BOUNDARY",
+      "group": "B",
+      "amount": 5000000,
+      "label": "5M"
+    },
+    {
+      "scenario_id": "S56",
+      "category": "ROUTE",
+      "group": "C",
+      "amount": 100000
+    },
+    {
+      "scenario_id": "S57",
+      "category": "ROUTE",
+      "group": "C",
+      "amount": 200000
+    },
+    {
+      "scenario_id": "S58",
+      "category": "ROUTE",
+      "group": "C",
+      "amount": 300000
+    },
+    {
+      "scenario_id": "S59",
+      "category": "ROUTE",
+      "group": "C",
+      "amount": 500000
+    },
+    {
+      "scenario_id": "S60",
+      "category": "ROUTE",
+      "group": "C",
+      "amount": 750000
+    },
+    {
+      "scenario_id": "S61",
+      "category": "ROUTE",
+      "group": "C",
+      "amount": 1000000
+    },
+    {
+      "scenario_id": "S62",
+      "category": "ROUTE",
+      "group": "C",
+      "amount": 1500000
+    },
+    {
+      "scenario_id": "S63",
+      "category": "ROUTE",
+      "group": "C",
+      "amount": 2000000
+    },
+    {
+      "scenario_id": "S64",
+      "category": "ROUTE",
+      "group": "C",
+      "amount": 3000000
+    },
+    {
+      "scenario_id": "S65",
+      "category": "ROUTE",
+      "group": "C",
+      "amount": 5000000
+    },
+    {
+      "scenario_id": "S66",
+      "category": "EVIDENCE",
+      "group": "D",
+      "amount": 50000
+    },
+    {
+      "scenario_id": "S67",
+      "category": "EVIDENCE",
+      "group": "D",
+      "amount": 100000
+    },
+    {
+      "scenario_id": "S68",
+      "category": "EVIDENCE",
+      "group": "D",
+      "amount": 150000
+    },
+    {
+      "scenario_id": "S69",
+      "category": "EVIDENCE",
+      "group": "D",
+      "amount": 200000
+    },
+    {
+      "scenario_id": "S70",
+      "category": "EVIDENCE",
+      "group": "D",
+      "amount": 250000
+    },
+    {
+      "scenario_id": "S71",
+      "category": "EVIDENCE",
+      "group": "D",
+      "amount": 300000
+    },
+    {
+      "scenario_id": "S72",
+      "category": "EVIDENCE",
+      "group": "D",
+      "amount": 350000
+    },
+    {
+      "scenario_id": "S73",
+      "category": "EVIDENCE",
+      "group": "D",
+      "amount": 400000
+    },
+    {
+      "scenario_id": "S74",
+      "category": "EVIDENCE",
+      "group": "D",
+      "amount": 450000
+    },
+    {
+      "scenario_id": "S75",
+      "category": "EVIDENCE",
+      "group": "D",
+      "amount": 500000
+    },
+    {
+      "scenario_id": "S76",
+      "category": "MULTI_POLICY",
+      "group": "E",
+      "amount": 100000
+    },
+    {
+      "scenario_id": "S77",
+      "category": "MULTI_POLICY",
+      "group": "E",
+      "amount": 200000
+    },
+    {
+      "scenario_id": "S78",
+      "category": "MULTI_POLICY",
+      "group": "E",
+      "amount": 300000
+    },
+    {
+      "scenario_id": "S79",
+      "category": "MULTI_POLICY",
+      "group": "E",
+      "amount": 400000
+    },
+    {
+      "scenario_id": "S80",
+      "category": "MULTI_POLICY",
+      "group": "E",
+      "amount": 500000
+    },
+    {
+      "scenario_id": "S81",
+      "category": "MULTI_POLICY",
+      "group": "E",
+      "amount": 600000
+    },
+    {
+      "scenario_id": "S82",
+      "category": "MULTI_POLICY",
+      "group": "E",
+      "amount": 700000
+    },
+    {
+      "scenario_id": "S83",
+      "category": "MULTI_POLICY",
+      "group": "E",
+      "amount": 800000
+    },
+    {
+      "scenario_id": "S84",
+      "category": "MULTI_POLICY",
+      "group": "E",
+      "amount": 900000
+    },
+    {
+      "scenario_id": "S85",
+      "category": "MULTI_POLICY",
+      "group": "E",
+      "amount": 1000000
+    },
+    {
+      "scenario_id": "S86",
+      "category": "ADVERSARIAL",
+      "group": "F",
+      "amount": 75000
+    },
+    {
+      "scenario_id": "S87",
+      "category": "ADVERSARIAL",
+      "group": "F",
+      "amount": 150000
+    },
+    {
+      "scenario_id": "S88",
+      "category": "ADVERSARIAL",
+      "group": "F",
+      "amount": 225000
+    },
+    {
+      "scenario_id": "S89",
+      "category": "ADVERSARIAL",
+      "group": "F",
+      "amount": 300000
+    },
+    {
+      "scenario_id": "S90",
+      "category": "ADVERSARIAL",
+      "group": "F",
+      "amount": 375000
+    },
+    {
+      "scenario_id": "S91",
+      "category": "ADVERSARIAL",
+      "group": "F",
+      "amount": 450000
+    },
+    {
+      "scenario_id": "S92",
+      "category": "ADVERSARIAL",
+      "group": "F",
+      "amount": 525000
+    },
+    {
+      "scenario_id": "S93",
+      "category": "ADVERSARIAL",
+      "group": "F",
+      "amount": 600000
+    },
+    {
+      "scenario_id": "S94",
+      "category": "ADVERSARIAL",
+      "group": "F",
+      "amount": 675000
+    },
+    {
+      "scenario_id": "S95",
+      "category": "ADVERSARIAL",
+      "group": "F",
+      "amount": 750000
+    },
+    {
+      "scenario_id": "S96",
+      "category": "EXTRACTION",
+      "group": "G",
+      "amount": 150000
+    },
+    {
+      "scenario_id": "S97",
+      "category": "EXTRACTION",
+      "group": "G",
+      "amount": 250000
+    },
+    {
+      "scenario_id": "S98",
+      "category": "EXTRACTION",
+      "group": "G",
+      "amount": 350000
+    },
+    {
+      "scenario_id": "S99",
+      "category": "EXTRACTION",
+      "group": "G",
+      "amount": 450000
+    },
+    {
+      "scenario_id": "S100",
+      "category": "EXTRACTION",
+      "group": "G",
+      "amount": 550000
+    }
+  ]
+}

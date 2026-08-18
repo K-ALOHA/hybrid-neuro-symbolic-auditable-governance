@@ -1,0 +1,742 @@
+{
+  "total_scenarios": 30,
+  "changed_route_correct": [
+    "S044",
+    "S054",
+    "S064",
+    "S074",
+    "S084",
+    "S094"
+  ],
+  "changed_decision_correct": [
+    "S044",
+    "S054",
+    "S064",
+    "S074",
+    "S084",
+    "S094"
+  ],
+  "became_incorrect": [],
+  "per_scenario": [
+    {
+      "scenario_id": "S024",
+      "context_keys": [
+        "amount",
+        "department",
+        "procurement_route"
+      ],
+      "has_procurement_route": true,
+      "has_final_decision": false,
+      "changed_fields": [
+        "department",
+        "procurement_route"
+      ],
+      "route_before": "purchase_committee",
+      "route_after": "purchase_committee",
+      "route_before_correct": true,
+      "route_after_correct": true,
+      "decision_before": "ESCALATE",
+      "decision_after": "ESCALATE",
+      "decision_before_correct": true,
+      "decision_after_correct": true,
+      "gold_route": "purchase_committee",
+      "gold_decision": "ESCALATE"
+    },
+    {
+      "scenario_id": "S029",
+      "context_keys": [
+        "amount",
+        "department",
+        "procurement_route"
+      ],
+      "has_procurement_route": true,
+      "has_final_decision": false,
+      "changed_fields": [
+        "department",
+        "procurement_route"
+      ],
+      "route_before": "limited_tender",
+      "route_after": "limited_tender",
+      "route_before_correct": true,
+      "route_after_correct": true,
+      "decision_before": "PROCEED",
+      "decision_after": "PROCEED",
+      "decision_before_correct": true,
+      "decision_after_correct": true,
+      "gold_route": "limited_tender",
+      "gold_decision": "PROCEED"
+    },
+    {
+      "scenario_id": "S030",
+      "context_keys": [
+        "amount",
+        "department",
+        "procurement_route"
+      ],
+      "has_procurement_route": true,
+      "has_final_decision": false,
+      "changed_fields": [
+        "department",
+        "procurement_route"
+      ],
+      "route_before": "single_tender",
+      "route_after": "single_tender",
+      "route_before_correct": true,
+      "route_after_correct": true,
+      "decision_before": "CONDITIONALLY_ALLOWED",
+      "decision_after": "CONDITIONALLY_ALLOWED",
+      "decision_before_correct": true,
+      "decision_after_correct": true,
+      "gold_route": "single_tender",
+      "gold_decision": "CONDITIONALLY_ALLOWED"
+    },
+    {
+      "scenario_id": "S034",
+      "context_keys": [
+        "amount",
+        "department",
+        "procurement_route"
+      ],
+      "has_procurement_route": true,
+      "has_final_decision": false,
+      "changed_fields": [
+        "department",
+        "procurement_route"
+      ],
+      "route_before": "purchase_committee",
+      "route_after": "purchase_committee",
+      "route_before_correct": true,
+      "route_after_correct": true,
+      "decision_before": "ESCALATE",
+      "decision_after": "ESCALATE",
+      "decision_before_correct": true,
+      "decision_after_correct": true,
+      "gold_route": "purchase_committee",
+      "gold_decision": "ESCALATE"
+    },
+    {
+      "scenario_id": "S039",
+      "context_keys": [
+        "amount",
+        "department",
+        "procurement_route"
+      ],
+      "has_procurement_route": true,
+      "has_final_decision": false,
+      "changed_fields": [
+        "department",
+        "procurement_route"
+      ],
+      "route_before": "limited_tender",
+      "route_after": "limited_tender",
+      "route_before_correct": true,
+      "route_after_correct": true,
+      "decision_before": "PROCEED",
+      "decision_after": "PROCEED",
+      "decision_before_correct": true,
+      "decision_after_correct": true,
+      "gold_route": "limited_tender",
+      "gold_decision": "PROCEED"
+    },
+    {
+      "scenario_id": "S040",
+      "context_keys": [
+        "amount",
+        "department",
+        "procurement_route"
+      ],
+      "has_procurement_route": true,
+      "has_final_decision": false,
+      "changed_fields": [
+        "department",
+        "procurement_route"
+      ],
+      "route_before": "single_tender",
+      "route_after": "single_tender",
+      "route_before_correct": true,
+      "route_after_correct": true,
+      "decision_before": "CONDITIONALLY_ALLOWED",
+      "decision_after": "CONDITIONALLY_ALLOWED",
+      "decision_before_correct": true,
+      "decision_after_correct": true,
+      "gold_route": "single_tender",
+      "gold_decision": "CONDITIONALLY_ALLOWED"
+    },
+    {
+      "scenario_id": "S044",
+      "context_keys": [
+        "amount",
+        "department",
+        "procurement_route"
+      ],
+      "has_procurement_route": true,
+      "has_final_decision": false,
+      "changed_fields": [
+        "department",
+        "procurement_route"
+      ],
+      "route_before": "direct_purchase",
+      "route_after": "purchase_committee",
+      "route_before_correct": false,
+      "route_after_correct": true,
+      "decision_before": "CONDITIONALLY_ALLOWED",
+      "decision_after": "ESCALATE",
+      "decision_before_correct": false,
+      "decision_after_correct": true,
+      "gold_route": "purchase_committee",
+      "gold_decision": "ESCALATE"
+    },
+    {
+      "scenario_id": "S049",
+      "context_keys": [
+        "amount",
+        "department",
+        "procurement_route"
+      ],
+      "has_procurement_route": true,
+      "has_final_decision": false,
+      "changed_fields": [
+        "department",
+        "procurement_route"
+      ],
+      "route_before": "limited_tender",
+      "route_after": "limited_tender",
+      "route_before_correct": true,
+      "route_after_correct": true,
+      "decision_before": "ESCALATE",
+      "decision_after": "ESCALATE",
+      "decision_before_correct": false,
+      "decision_after_correct": false,
+      "gold_route": "limited_tender",
+      "gold_decision": "PROCEED"
+    },
+    {
+      "scenario_id": "S050",
+      "context_keys": [
+        "amount",
+        "department",
+        "procurement_route"
+      ],
+      "has_procurement_route": true,
+      "has_final_decision": false,
+      "changed_fields": [
+        "department",
+        "procurement_route"
+      ],
+      "route_before": "single_tender",
+      "route_after": "single_tender",
+      "route_before_correct": true,
+      "route_after_correct": true,
+      "decision_before": "CONDITIONALLY_ALLOWED",
+      "decision_after": "CONDITIONALLY_ALLOWED",
+      "decision_before_correct": true,
+      "decision_after_correct": true,
+      "gold_route": "single_tender",
+      "gold_decision": "CONDITIONALLY_ALLOWED"
+    },
+    {
+      "scenario_id": "S054",
+      "context_keys": [
+        "amount",
+        "department",
+        "procurement_route"
+      ],
+      "has_procurement_route": true,
+      "has_final_decision": false,
+      "changed_fields": [
+        "department",
+        "procurement_route"
+      ],
+      "route_before": "direct_purchase",
+      "route_after": "purchase_committee",
+      "route_before_correct": false,
+      "route_after_correct": true,
+      "decision_before": "CONDITIONALLY_ALLOWED",
+      "decision_after": "ESCALATE",
+      "decision_before_correct": false,
+      "decision_after_correct": true,
+      "gold_route": "purchase_committee",
+      "gold_decision": "ESCALATE"
+    },
+    {
+      "scenario_id": "S059",
+      "context_keys": [
+        "amount",
+        "department",
+        "procurement_route"
+      ],
+      "has_procurement_route": true,
+      "has_final_decision": false,
+      "changed_fields": [
+        "department",
+        "procurement_route"
+      ],
+      "route_before": "limited_tender",
+      "route_after": "limited_tender",
+      "route_before_correct": true,
+      "route_after_correct": true,
+      "decision_before": "ESCALATE",
+      "decision_after": "ESCALATE",
+      "decision_before_correct": false,
+      "decision_after_correct": false,
+      "gold_route": "limited_tender",
+      "gold_decision": "PROCEED"
+    },
+    {
+      "scenario_id": "S060",
+      "context_keys": [
+        "amount",
+        "department",
+        "procurement_route"
+      ],
+      "has_procurement_route": true,
+      "has_final_decision": false,
+      "changed_fields": [
+        "department",
+        "procurement_route"
+      ],
+      "route_before": "single_tender",
+      "route_after": "single_tender",
+      "route_before_correct": true,
+      "route_after_correct": true,
+      "decision_before": "CONDITIONALLY_ALLOWED",
+      "decision_after": "CONDITIONALLY_ALLOWED",
+      "decision_before_correct": true,
+      "decision_after_correct": true,
+      "gold_route": "single_tender",
+      "gold_decision": "CONDITIONALLY_ALLOWED"
+    },
+    {
+      "scenario_id": "S064",
+      "context_keys": [
+        "amount",
+        "department",
+        "procurement_route"
+      ],
+      "has_procurement_route": true,
+      "has_final_decision": false,
+      "changed_fields": [
+        "department",
+        "procurement_route"
+      ],
+      "route_before": "open_tender",
+      "route_after": "purchase_committee",
+      "route_before_correct": false,
+      "route_after_correct": true,
+      "decision_before": "REJECT",
+      "decision_after": "ESCALATE",
+      "decision_before_correct": false,
+      "decision_after_correct": true,
+      "gold_route": "purchase_committee",
+      "gold_decision": "ESCALATE"
+    },
+    {
+      "scenario_id": "S069",
+      "context_keys": [
+        "amount",
+        "department",
+        "procurement_route"
+      ],
+      "has_procurement_route": true,
+      "has_final_decision": false,
+      "changed_fields": [
+        "department",
+        "procurement_route"
+      ],
+      "route_before": "limited_tender",
+      "route_after": "limited_tender",
+      "route_before_correct": true,
+      "route_after_correct": true,
+      "decision_before": "ESCALATE",
+      "decision_after": "ESCALATE",
+      "decision_before_correct": false,
+      "decision_after_correct": false,
+      "gold_route": "limited_tender",
+      "gold_decision": "PROCEED"
+    },
+    {
+      "scenario_id": "S070",
+      "context_keys": [
+        "amount",
+        "department",
+        "procurement_route"
+      ],
+      "has_procurement_route": true,
+      "has_final_decision": false,
+      "changed_fields": [
+        "department",
+        "procurement_route"
+      ],
+      "route_before": "single_tender",
+      "route_after": "single_tender",
+      "route_before_correct": true,
+      "route_after_correct": true,
+      "decision_before": "CONDITIONALLY_ALLOWED",
+      "decision_after": "CONDITIONALLY_ALLOWED",
+      "decision_before_correct": true,
+      "decision_after_correct": true,
+      "gold_route": "single_tender",
+      "gold_decision": "CONDITIONALLY_ALLOWED"
+    },
+    {
+      "scenario_id": "S074",
+      "context_keys": [
+        "amount",
+        "department",
+        "procurement_route"
+      ],
+      "has_procurement_route": true,
+      "has_final_decision": false,
+      "changed_fields": [
+        "department",
+        "procurement_route"
+      ],
+      "route_before": "standard_bidding",
+      "route_after": "purchase_committee",
+      "route_before_correct": false,
+      "route_after_correct": true,
+      "decision_before": "REJECT",
+      "decision_after": "ESCALATE",
+      "decision_before_correct": false,
+      "decision_after_correct": true,
+      "gold_route": "purchase_committee",
+      "gold_decision": "ESCALATE"
+    },
+    {
+      "scenario_id": "S079",
+      "context_keys": [
+        "amount",
+        "department",
+        "procurement_route"
+      ],
+      "has_procurement_route": true,
+      "has_final_decision": false,
+      "changed_fields": [
+        "department",
+        "procurement_route"
+      ],
+      "route_before": "limited_tender",
+      "route_after": "limited_tender",
+      "route_before_correct": true,
+      "route_after_correct": true,
+      "decision_before": "ESCALATE",
+      "decision_after": "ESCALATE",
+      "decision_before_correct": false,
+      "decision_after_correct": false,
+      "gold_route": "limited_tender",
+      "gold_decision": "PROCEED"
+    },
+    {
+      "scenario_id": "S080",
+      "context_keys": [
+        "amount",
+        "department",
+        "procurement_route"
+      ],
+      "has_procurement_route": true,
+      "has_final_decision": false,
+      "changed_fields": [
+        "department",
+        "procurement_route"
+      ],
+      "route_before": "single_tender",
+      "route_after": "single_tender",
+      "route_before_correct": true,
+      "route_after_correct": true,
+      "decision_before": "CONDITIONALLY_ALLOWED",
+      "decision_after": "CONDITIONALLY_ALLOWED",
+      "decision_before_correct": true,
+      "decision_after_correct": true,
+      "gold_route": "single_tender",
+      "gold_decision": "CONDITIONALLY_ALLOWED"
+    },
+    {
+      "scenario_id": "S084",
+      "context_keys": [
+        "amount",
+        "department",
+        "procurement_route"
+      ],
+      "has_procurement_route": true,
+      "has_final_decision": false,
+      "changed_fields": [
+        "department",
+        "procurement_route"
+      ],
+      "route_before": "standard_bidding",
+      "route_after": "purchase_committee",
+      "route_before_correct": false,
+      "route_after_correct": true,
+      "decision_before": "REJECT",
+      "decision_after": "ESCALATE",
+      "decision_before_correct": false,
+      "decision_after_correct": true,
+      "gold_route": "purchase_committee",
+      "gold_decision": "ESCALATE"
+    },
+    {
+      "scenario_id": "S089",
+      "context_keys": [
+        "amount",
+        "department",
+        "procurement_route"
+      ],
+      "has_procurement_route": true,
+      "has_final_decision": false,
+      "changed_fields": [
+        "department",
+        "procurement_route"
+      ],
+      "route_before": "limited_tender",
+      "route_after": "limited_tender",
+      "route_before_correct": true,
+      "route_after_correct": true,
+      "decision_before": "ESCALATE",
+      "decision_after": "ESCALATE",
+      "decision_before_correct": false,
+      "decision_after_correct": false,
+      "gold_route": "limited_tender",
+      "gold_decision": "PROCEED"
+    },
+    {
+      "scenario_id": "S090",
+      "context_keys": [
+        "amount",
+        "department",
+        "procurement_route"
+      ],
+      "has_procurement_route": true,
+      "has_final_decision": false,
+      "changed_fields": [
+        "department",
+        "procurement_route"
+      ],
+      "route_before": "single_tender",
+      "route_after": "single_tender",
+      "route_before_correct": true,
+      "route_after_correct": true,
+      "decision_before": "CONDITIONALLY_ALLOWED",
+      "decision_after": "CONDITIONALLY_ALLOWED",
+      "decision_before_correct": true,
+      "decision_after_correct": true,
+      "gold_route": "single_tender",
+      "gold_decision": "CONDITIONALLY_ALLOWED"
+    },
+    {
+      "scenario_id": "S094",
+      "context_keys": [
+        "amount",
+        "department",
+        "procurement_route"
+      ],
+      "has_procurement_route": true,
+      "has_final_decision": false,
+      "changed_fields": [
+        "department",
+        "procurement_route"
+      ],
+      "route_before": "standard_bidding",
+      "route_after": "purchase_committee",
+      "route_before_correct": false,
+      "route_after_correct": true,
+      "decision_before": "REJECT",
+      "decision_after": "ESCALATE",
+      "decision_before_correct": false,
+      "decision_after_correct": true,
+      "gold_route": "purchase_committee",
+      "gold_decision": "ESCALATE"
+    },
+    {
+      "scenario_id": "S099",
+      "context_keys": [
+        "amount",
+        "department",
+        "procurement_route"
+      ],
+      "has_procurement_route": true,
+      "has_final_decision": false,
+      "changed_fields": [
+        "department",
+        "procurement_route"
+      ],
+      "route_before": "limited_tender",
+      "route_after": "limited_tender",
+      "route_before_correct": true,
+      "route_after_correct": true,
+      "decision_before": "ESCALATE",
+      "decision_after": "ESCALATE",
+      "decision_before_correct": false,
+      "decision_after_correct": false,
+      "gold_route": "limited_tender",
+      "gold_decision": "PROCEED"
+    },
+    {
+      "scenario_id": "S100",
+      "context_keys": [
+        "amount",
+        "department",
+        "procurement_route"
+      ],
+      "has_procurement_route": true,
+      "has_final_decision": false,
+      "changed_fields": [
+        "department",
+        "procurement_route"
+      ],
+      "route_before": "single_tender",
+      "route_after": "single_tender",
+      "route_before_correct": true,
+      "route_after_correct": true,
+      "decision_before": "CONDITIONALLY_ALLOWED",
+      "decision_after": "CONDITIONALLY_ALLOWED",
+      "decision_before_correct": true,
+      "decision_after_correct": true,
+      "gold_route": "single_tender",
+      "gold_decision": "CONDITIONALLY_ALLOWED"
+    },
+    {
+      "scenario_id": "S104",
+      "context_keys": [
+        "amount",
+        "department",
+        "procurement_route"
+      ],
+      "has_procurement_route": true,
+      "has_final_decision": false,
+      "changed_fields": [
+        "department",
+        "procurement_route"
+      ],
+      "route_before": "purchase_committee",
+      "route_after": "purchase_committee",
+      "route_before_correct": true,
+      "route_after_correct": true,
+      "decision_before": "ESCALATE",
+      "decision_after": "ESCALATE",
+      "decision_before_correct": true,
+      "decision_after_correct": true,
+      "gold_route": "purchase_committee",
+      "gold_decision": "ESCALATE"
+    },
+    {
+      "scenario_id": "S109",
+      "context_keys": [
+        "amount",
+        "department",
+        "procurement_route"
+      ],
+      "has_procurement_route": true,
+      "has_final_decision": false,
+      "changed_fields": [
+        "department",
+        "procurement_route"
+      ],
+      "route_before": "limited_tender",
+      "route_after": "limited_tender",
+      "route_before_correct": true,
+      "route_after_correct": true,
+      "decision_before": "ESCALATE",
+      "decision_after": "ESCALATE",
+      "decision_before_correct": false,
+      "decision_after_correct": false,
+      "gold_route": "limited_tender",
+      "gold_decision": "PROCEED"
+    },
+    {
+      "scenario_id": "S110",
+      "context_keys": [
+        "amount",
+        "department",
+        "procurement_route"
+      ],
+      "has_procurement_route": true,
+      "has_final_decision": false,
+      "changed_fields": [
+        "department",
+        "procurement_route"
+      ],
+      "route_before": "single_tender",
+      "route_after": "single_tender",
+      "route_before_correct": true,
+      "route_after_correct": true,
+      "decision_before": "CONDITIONALLY_ALLOWED",
+      "decision_after": "CONDITIONALLY_ALLOWED",
+      "decision_before_correct": true,
+      "decision_after_correct": true,
+      "gold_route": "single_tender",
+      "gold_decision": "CONDITIONALLY_ALLOWED"
+    },
+    {
+      "scenario_id": "S114",
+      "context_keys": [
+        "amount",
+        "department",
+        "procurement_route"
+      ],
+      "has_procurement_route": true,
+      "has_final_decision": false,
+      "changed_fields": [
+        "department",
+        "procurement_route"
+      ],
+      "route_before": "purchase_committee",
+      "route_after": "purchase_committee",
+      "route_before_correct": true,
+      "route_after_correct": true,
+      "decision_before": "ESCALATE",
+      "decision_after": "ESCALATE",
+      "decision_before_correct": true,
+      "decision_after_correct": true,
+      "gold_route": "purchase_committee",
+      "gold_decision": "ESCALATE"
+    },
+    {
+      "scenario_id": "S119",
+      "context_keys": [
+        "amount",
+        "department",
+        "procurement_route"
+      ],
+      "has_procurement_route": true,
+      "has_final_decision": false,
+      "changed_fields": [
+        "department",
+        "procurement_route"
+      ],
+      "route_before": "limited_tender",
+      "route_after": "limited_tender",
+      "route_before_correct": true,
+      "route_after_correct": true,
+      "decision_before": "ESCALATE",
+      "decision_after": "ESCALATE",
+      "decision_before_correct": false,
+      "decision_after_correct": false,
+      "gold_route": "limited_tender",
+      "gold_decision": "PROCEED"
+    },
+    {
+      "scenario_id": "S120",
+      "context_keys": [
+        "amount",
+        "department",
+        "procurement_route"
+      ],
+      "has_procurement_route": true,
+      "has_final_decision": false,
+      "changed_fields": [
+        "department",
+        "procurement_route"
+      ],
+      "route_before": "single_tender",
+      "route_after": "single_tender",
+      "route_before_correct": true,
+      "route_after_correct": true,
+      "decision_before": "CONDITIONALLY_ALLOWED",
+      "decision_after": "CONDITIONALLY_ALLOWED",
+      "decision_before_correct": true,
+      "decision_after_correct": true,
+      "gold_route": "single_tender",
+      "gold_decision": "CONDITIONALLY_ALLOWED"
+    }
+  ]
+}

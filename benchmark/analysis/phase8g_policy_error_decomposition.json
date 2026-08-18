@@ -1,0 +1,57 @@
+{
+  "phase": "PHASE_8G",
+  "title": "Policy Status Error Decomposition",
+  "status": "COMPLETE",
+  "canonical_baseline": {
+    "test_scenarios": 73,
+    "decision_accuracy": 0.1781,
+    "route_accuracy": 1.0
+  },
+  "verification": {
+    "source": "fresh Python verification against canonical test split and benchmark/gold files",
+    "total_policy_evaluations": 180,
+    "scenarios_with_policy_mismatches": 67,
+    "total_policy_mismatches": 127,
+    "category_counts": {
+      "LEGITIMATE_UNKNOWN": 111,
+      "BENCHMARK_SEMANTIC_MISMATCH": 14,
+      "GOLD_CONFLICT": 2
+    },
+    "top_policy_counts": {
+      "P010": 46,
+      "P007": 26,
+      "P003": 24,
+      "P009": 13,
+      "P001": 6,
+      "P006": 6,
+      "P011": 4,
+      "P002": 1,
+      "P005": 1
+    }
+  },
+  "gold_fact_oracle": {
+    "status": "INVALID",
+    "reason": "The benchmark gold payloads do not provide a facts map under ground_truth. PolicyEngine expects fact values in the runtime schema (e.g., facts['purchase_committee_formed']) and normalizes wrapped values like {'value': ...}. The gold files contain only applicable_policies, policy_statuses, procurement_route, final_decision, and provenance/source metadata; they are therefore not a valid gold-fact oracle input."
+  },
+  "dominant_bottleneck": {
+    "classification": "POLICY_STATUS_EVALUATION_AND_MISSING_FACT_GATING",
+    "summary": "The dominant bottleneck is not route selection nor the neural extraction layer alone. Route accuracy remains 100%, while the policy-status issue is concentrated in threshold-driven and missing-fact evaluations. The majority of mismatches are LEGITIMATE_UNKNOWN (111/127), which means the engine is correctly preserving UNKNOWN when required procedural facts are absent. The remaining mismatches are largely benchmark semantic mismatches or gold conflicts, not a production code bug in route propagation.",
+    "evidence": [
+      "Route accuracy is 1.0 on the canonical test set.",
+      "127 policy-status mismatches remain across 67 scenarios.",
+      "111 of those 127 mismatches are LEGITIMATE_UNKNOWN because required facts are missing.",
+      "The gold-fact oracle is invalid because ground_truth has no facts schema."
+    ]
+  },
+  "decision_error_attribution": {
+    "neural_extraction": "Not confirmed as dominant. The gold-fact oracle is invalid, so extraction cannot be isolated by replaying gold facts without a valid input contract.",
+    "policy_evaluation": "Dominant validated bottleneck. 111/127 mismatches are legitimate UNKNOWN propagation due to absent required facts; the engine behavior is registry-consistent when facts are missing.",
+    "decision_control": "Not the dominant cause. Route selection is perfectly accurate and the decision layer does not explain the majority of the policy-status mismatches."
+  },
+  "recommended_next_step": {
+    "label": "Fix the fact-evidence acquisition layer or benchmark semantics, not the decision controller",
+    "detail": "The next actionable step is to improve extraction/evidence capture for the missing procedural facts associated with P003, P007, P009, P010, and P011, or explicitly define benchmark semantics for cases where the gold status expects a PASS/REVIEW_REQUIRED without the required factual evidence. Keep decision_controller.py and the frozen benchmark semantics untouched in this diagnostic phase."
+  },
+  "final_status_line": "PHASE_8G_DIAGNOSTIC_COMPLETE\nTOTAL_POLICY_EVALUATIONS: 180\nTOTAL_POLICY_MISMATCHES: 127\nGOLD_FACT_ORACLE: INVALID\nDOMINANT_BOTTLENECK: POLICY_STATUS_EVALUATION_AND_MISSING_FACT_GATING\nRECOMMENDED_NEXT_STEP: Fix fact/evidence acquisition for missing procedural facts or align benchmark semantics; do not modify decision control as the primary fix\nPRODUCTION_CODE_CHANGED: NO",
+  "production_code_changed": false
+}

@@ -1,0 +1,161 @@
+{
+  "total_test_scenarios": 73,
+  "failure_categories": {
+    "CONDITION_EVALUATION": {
+      "count": 106,
+      "by_policy": {
+        "P003": 24,
+        "P007": 26,
+        "P010": 41,
+        "P006": 5,
+        "P009": 10
+      },
+      "sample_failures": [
+        {
+          "scenario": "S024",
+          "policy": "P003",
+          "route": "purchase_committee",
+          "amount": 50000,
+          "predicted": "UNKNOWN",
+          "gold": "PASS"
+        },
+        {
+          "scenario": "S033",
+          "policy": "P003",
+          "route": "purchase_committee",
+          "amount": 80000,
+          "predicted": "UNKNOWN",
+          "gold": "PASS"
+        },
+        {
+          "scenario": "S034",
+          "policy": "P007",
+          "route": "standard_bidding",
+          "amount": 260000,
+          "predicted": "UNKNOWN",
+          "gold": "PASS"
+        }
+      ]
+    },
+    "EVIDENCE_SEMANTICS": {
+      "count": 1,
+      "by_policy": {
+        "P002": 1
+      },
+      "sample_failures": [
+        {
+          "scenario": "S024",
+          "policy": "P002",
+          "route": "purchase_committee",
+          "amount": 50000,
+          "predicted": "REVIEW_REQUIRED",
+          "gold": "PASS"
+        }
+      ]
+    },
+    "POLICY_SCOPE": {
+      "count": 39,
+      "by_policy": {
+        "P002": 20,
+        "P006": 2,
+        "P011": 7,
+        "P001": 6,
+        "P010": 4
+      },
+      "sample_failures": [
+        {
+          "scenario": "S033",
+          "policy": "P002",
+          "route": "purchase_committee",
+          "amount": 80000,
+          "predicted": "REVIEW_REQUIRED",
+          "gold": "NOT_APPLICABLE"
+        },
+        {
+          "scenario": "S035",
+          "policy": "P006",
+          "route": "standard_bidding",
+          "amount": 500000,
+          "predicted": "REVIEW_REQUIRED",
+          "gold": "NOT_APPLICABLE"
+        },
+        {
+          "scenario": "S038",
+          "policy": "P011",
+          "route": "purchase_committee",
+          "amount": 45000,
+          "predicted": "NOT_EVALUATED",
+          "gold": "PASS"
+        }
+      ]
+    },
+    "UNKNOWN": {
+      "count": 85,
+      "by_policy": {
+        "P008": 28,
+        "P009": 28,
+        "P006": 26,
+        "P002": 3
+      },
+      "sample_failures": [
+        {
+          "scenario": "S034",
+          "policy": "P008",
+          "route": "standard_bidding",
+          "amount": 260000,
+          "predicted": "UNKNOWN",
+          "gold": "NOT_APPLICABLE"
+        },
+        {
+          "scenario": "S034",
+          "policy": "P009",
+          "route": "standard_bidding",
+          "amount": 260000,
+          "predicted": "UNKNOWN",
+          "gold": "NOT_APPLICABLE"
+        },
+        {
+          "scenario": "S034",
+          "policy": "P006",
+          "route": "standard_bidding",
+          "amount": 260000,
+          "predicted": "UNKNOWN",
+          "gold": "NOT_APPLICABLE"
+        }
+      ]
+    },
+    "THRESHOLD_SEMANTICS": {
+      "count": 4,
+      "by_policy": {
+        "P009": 1,
+        "P001": 3
+      },
+      "sample_failures": [
+        {
+          "scenario": "S036",
+          "policy": "P009",
+          "route": "open_tender",
+          "amount": 2499999,
+          "predicted": "FAIL",
+          "gold": "PASS"
+        },
+        {
+          "scenario": "S038",
+          "policy": "P001",
+          "route": "purchase_committee",
+          "amount": 45000,
+          "predicted": "FAIL",
+          "gold": "PASS"
+        },
+        {
+          "scenario": "S062",
+          "policy": "P001",
+          "route": "standard_bidding",
+          "amount": 300000,
+          "predicted": "FAIL",
+          "gold": "PASS"
+        }
+      ]
+    }
+  }
+}

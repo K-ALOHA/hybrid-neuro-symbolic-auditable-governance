@@ -1,0 +1,16 @@
+{
+  "scenario_id": "S59",
+  "metadata": {
+    "category": "ROUTE",
+    "difficulty": "L2",
+    "split": "test"
+  },
+  "input": {
+    "request_text": "Route determination for Rs. 500,000."
+  },
+  "context": {
+    "amount": 500000,
+    "department": "General"
+  },
+  "evidence": []
+}

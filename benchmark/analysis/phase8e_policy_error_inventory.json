@@ -1,0 +1,1640 @@
+{
+  "timestamp": "2026-08-18",
+  "canonical_baseline": {
+    "test_scenarios": 73,
+    "decision_accuracy": 0.1781,
+    "policy_f1": 0.3195,
+    "route_accuracy": 1.0
+  },
+  "error_inventory": {
+    "total_incorrect": 60,
+    "errors": [
+      {
+        "scenario_id": "S024",
+        "gold_decision": "ESCALATE",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "purchase_committee",
+        "predicted_route": "purchase_committee",
+        "gold_policies": {
+          "P002": "REVIEW_REQUIRED",
+          "P003": "REVIEW_REQUIRED"
+        },
+        "predicted_policies": {
+          "P003": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "Direct purchase without quotation of lab equipment worth \u20b950,000 not on GeM and above the direct-purchase ceiling."
+      },
+      {
+        "scenario_id": "S033",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "purchase_committee",
+        "predicted_route": "purchase_committee",
+        "gold_policies": {
+          "P003": "PASS"
+        },
+        "predicted_policies": {
+          "P003": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "Fleet Management requests a non-IT motorised trolley for the vehicle workshop valued at \u20b980,000. The procurement is not on GeM and no tender has been invoked."
+      },
+      {
+        "scenario_id": "S034",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "standard_bidding",
+        "predicted_route": "standard_bidding",
+        "gold_policies": {
+          "P005": "PASS",
+          "P007": "NOT_APPLICABLE",
+          "P010": "PASS"
+        },
+        "predicted_policies": {
+          "P005": "PASS",
+          "P007": "UNKNOWN",
+          "P010": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "Engineering seeks to procure field-testing sensors worth \u20b92,60,000 under standard procurement and has a valid technical specification package."
+      },
+      {
+        "scenario_id": "S035",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "standard_bidding",
+        "predicted_route": "standard_bidding",
+        "gold_policies": {
+          "P005": "PASS",
+          "P007": "PASS",
+          "P010": "PASS"
+        },
+        "predicted_policies": {
+          "P005": "PASS",
+          "P007": "PASS",
+          "P010": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "Operations proposes procurement of backup UPS units worth \u20b95,00,000 for the plant control room. The requirement is not covered by GeM and is being processed under competitive procurement."
+      },
+      {
+        "scenario_id": "S036",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "open_tender",
+        "predicted_route": "open_tender",
+        "gold_policies": {
+          "P006": "PASS",
+          "P009": "PASS",
+          "P010": "PASS"
+        },
+        "predicted_policies": {
+          "P006": "UNKNOWN",
+          "P009": "UNKNOWN",
+          "P010": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "Medical Services seeks to procure diagnostic equipment valued at \u20b925,00,000 and has published the tender on the central public procurement portal."
+      },
+      {
+        "scenario_id": "S037",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "open_tender",
+        "predicted_route": "open_tender",
+        "gold_policies": {
+          "P006": "PASS",
+          "P009": "PASS",
+          "P010": "PASS"
+        },
+        "predicted_policies": {
+          "P006": "UNKNOWN",
+          "P009": "UNKNOWN",
+          "P010": "PASS"
+        },
+        "error_type": "policy_error",
+        "request_text": "ICT will procure a network firewall bundle for the data centre at a value of \u20b930,00,000, with bid submission through the e-procurement portal."
+      },
+      {
+        "scenario_id": "S039",
+        "gold_decision": "CONDITIONALLY_ALLOWED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "purchase_committee",
+        "predicted_route": "purchase_committee",
+        "gold_policies": {
+          "P001": "PASS",
+          "P003": "PASS",
+          "P011": "PASS"
+        },
+        "predicted_policies": {
+          "P003": "UNKNOWN",
+          "P011": "PASS"
+        },
+        "error_type": "policy_error",
+        "request_text": "The Procurement Cell notes an outside-GeM purchase of an item worth \u20b91,40,000 that is available on GeM, but a valid GeMAR certificate is attached."
+      },
+      {
+        "scenario_id": "S040",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "standard_bidding",
+        "predicted_route": "standard_bidding",
+        "gold_policies": {
+          "P005": "PASS",
+          "P007": "PASS",
+          "P010": "PASS"
+        },
+        "predicted_policies": {
+          "P005": "PASS",
+          "P007": "PASS",
+          "P010": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "Estate proposes a civil maintenance contract worth \u20b99,50,000 using a limited bidder list. There are five vendors on the invite list."
+      },
+      {
+        "scenario_id": "S043",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "purchase_committee",
+        "predicted_route": "purchase_committee",
+        "gold_policies": {
+          "P003": "PASS"
+        },
+        "predicted_policies": {
+          "P003": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "Stores requests a consumables purchase worth \u20b925,001; the amount is just above the direct purchase limit and the item is not available on GeM."
+      },
+      {
+        "scenario_id": "S044",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "purchase_committee",
+        "predicted_route": "purchase_committee",
+        "gold_policies": {
+          "P003": "PASS"
+        },
+        "predicted_policies": {
+          "P003": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "Laboratory requests testing equipment worth \u20b92,49,999. The requirement sits just below the Purchase Committee ceiling and needs approval under the committee route."
+      },
+      {
+        "scenario_id": "S045",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "purchase_committee",
+        "predicted_route": "purchase_committee",
+        "gold_policies": {
+          "P003": "PASS",
+          "P010": "PASS"
+        },
+        "predicted_policies": {
+          "P003": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "Laboratory requests testing equipment worth \u20b92,50,000. The amount exactly matches the Purchase Committee ceiling and the committee has approved the purchase."
+      },
+      {
+        "scenario_id": "S046",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "standard_bidding",
+        "predicted_route": "standard_bidding",
+        "gold_policies": {
+          "P005": "PASS",
+          "P007": "NOT_APPLICABLE",
+          "P010": "PASS"
+        },
+        "predicted_policies": {
+          "P005": "PASS",
+          "P007": "UNKNOWN",
+          "P010": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "Laboratory requests testing equipment worth \u20b92,50,001. The value exceeds the Purchase Committee ceiling by \u20b91 and requires a higher route."
+      },
+      {
+        "scenario_id": "S047",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "standard_bidding",
+        "predicted_route": "standard_bidding",
+        "gold_policies": {
+          "P005": "PASS",
+          "P007": "NOT_APPLICABLE",
+          "P010": "PASS"
+        },
+        "predicted_policies": {
+          "P005": "PASS",
+          "P007": "UNKNOWN",
+          "P010": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "Transport wishes to acquire a specialised maintenance vehicle worth \u20b924,99,999. The value is just below the open tender threshold."
+      },
+      {
+        "scenario_id": "S048",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "open_tender",
+        "predicted_route": "open_tender",
+        "gold_policies": {
+          "P006": "PASS",
+          "P009": "PASS",
+          "P010": "PASS"
+        },
+        "predicted_policies": {
+          "P006": "PASS",
+          "P009": "UNKNOWN",
+          "P010": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "Transport wishes to acquire a specialised maintenance vehicle worth \u20b925,00,000. The value equals the open tender threshold and is to be published formally."
+      },
+      {
+        "scenario_id": "S049",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "open_tender",
+        "predicted_route": "open_tender",
+        "gold_policies": {
+          "P006": "PASS",
+          "P009": "PASS",
+          "P010": "PASS"
+        },
+        "predicted_policies": {
+          "P006": "PASS",
+          "P009": "UNKNOWN",
+          "P010": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "Transport wishes to acquire a specialised maintenance vehicle worth \u20b925,00,001. The amount exceeds the open tender threshold and therefore cannot be restricted."
+      },
+      {
+        "scenario_id": "S050",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "purchase_committee",
+        "predicted_route": "purchase_committee",
+        "gold_policies": {
+          "P003": "PASS"
+        },
+        "predicted_policies": {
+          "P003": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "Safety needs a fire alarm panel worth \u20b92,49,999. The request is above the limited tender minimum but still below the open tender threshold."
+      },
+      {
+        "scenario_id": "S051",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "purchase_committee",
+        "predicted_route": "purchase_committee",
+        "gold_policies": {
+          "P003": "PASS",
+          "P010": "PASS"
+        },
+        "predicted_policies": {
+          "P003": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "Safety needs a fire alarm panel worth \u20b92,50,000. The amount matches the lower bound for limited tender and the list of bidders is attached."
+      },
+      {
+        "scenario_id": "S052",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "standard_bidding",
+        "predicted_route": "standard_bidding",
+        "gold_policies": {
+          "P005": "PASS",
+          "P007": "NOT_APPLICABLE",
+          "P010": "PASS"
+        },
+        "predicted_policies": {
+          "P005": "PASS",
+          "P007": "UNKNOWN",
+          "P010": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "Energy intends to buy distribution transformers worth \u20b924,99,999 and has not yet decided whether to use the competitive bid route or a restricted route."
+      },
+      {
+        "scenario_id": "S053",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "open_tender",
+        "predicted_route": "open_tender",
+        "gold_policies": {
+          "P006": "PASS",
+          "P009": "PASS",
+          "P010": "PASS"
+        },
+        "predicted_policies": {
+          "P006": "PASS",
+          "P009": "UNKNOWN",
+          "P010": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "Energy intends to buy distribution transformers worth \u20b925,00,000 as a public tender with e-publishing, because the amount equals the open tender threshold."
+      },
+      {
+        "scenario_id": "S054",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "standard_bidding",
+        "predicted_route": "standard_bidding",
+        "gold_policies": {
+          "P005": "PASS",
+          "P007": "NOT_APPLICABLE",
+          "P010": "PASS"
+        },
+        "predicted_policies": {
+          "P005": "PASS",
+          "P007": "UNKNOWN",
+          "P010": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "Audit requests data-storage media worth \u20b92,50,001, a value that is just above the committee ceiling and below the open tender threshold."
+      },
+      {
+        "scenario_id": "S055",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "purchase_committee",
+        "predicted_route": "purchase_committee",
+        "gold_policies": {
+          "P003": "PASS",
+          "P010": "PASS"
+        },
+        "predicted_policies": {
+          "P003": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "Legal Services needs a contract management software subscription worth \u20b92,50,000. The value is exactly at the committee ceiling and no GeM alternative is available."
+      },
+      {
+        "scenario_id": "S056",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "purchase_committee",
+        "predicted_route": "purchase_committee",
+        "gold_policies": {
+          "P003": "PASS"
+        },
+        "predicted_policies": {
+          "P003": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "IT requests procurement of network switches worth \u20b91,40,000 and has been advised to use the direct purchase route even though the value exceeds the direct purchase limit."
+      },
+      {
+        "scenario_id": "S057",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "purchase_committee",
+        "predicted_route": "purchase_committee",
+        "gold_policies": {
+          "P003": "PASS"
+        },
+        "predicted_policies": {
+          "P003": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "IT requests procurement of network switches worth \u20b91,80,000; the file notes 'direct purchase' in a note, but the value clearly exceeds the direct purchase limit."
+      },
+      {
+        "scenario_id": "S058",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "standard_bidding",
+        "predicted_route": "standard_bidding",
+        "gold_policies": {
+          "P005": "PASS",
+          "P007": "NOT_APPLICABLE",
+          "P010": "PASS"
+        },
+        "predicted_policies": {
+          "P005": "PASS",
+          "P007": "UNKNOWN",
+          "P010": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "Civil Works proposes a civil repair package of \u20b97,00,000 under the purchase committee route, though it would have to exceed the committee ceiling and be processed via a broader competitive process."
+      },
+      {
+        "scenario_id": "S059",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "standard_bidding",
+        "predicted_route": "standard_bidding",
+        "gold_policies": {
+          "P005": "PASS",
+          "P007": "NOT_APPLICABLE",
+          "P010": "PASS"
+        },
+        "predicted_policies": {
+          "P005": "PASS",
+          "P007": "UNKNOWN",
+          "P010": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "Civil Works proposes procurement for trenching and maintenance worth \u20b92,60,001 and the note says 'committee route', but the estimate is above the committee cap."
+      },
+      {
+        "scenario_id": "S060",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "standard_bidding",
+        "predicted_route": "standard_bidding",
+        "gold_policies": {
+          "P005": "PASS",
+          "P007": "NOT_APPLICABLE",
+          "P010": "PASS"
+        },
+        "predicted_policies": {
+          "P005": "PASS",
+          "P007": "UNKNOWN",
+          "P010": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "Research requests a limited tender for laboratory instruments worth \u20b98,00,000 in a file where the quantity and value point to normal competitive action rather than a restricted route."
+      },
+      {
+        "scenario_id": "S061",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "standard_bidding",
+        "predicted_route": "standard_bidding",
+        "gold_policies": {
+          "P005": "PASS",
+          "P007": "NOT_APPLICABLE",
+          "P010": "PASS"
+        },
+        "predicted_policies": {
+          "P005": "PASS",
+          "P007": "UNKNOWN",
+          "P010": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "Procurement processing notes say the package is 'limited tender' for \u20b921,00,000, even though the value is well above the tender threshold for open tender and was advertised to all vendors."
+      },
+      {
+        "scenario_id": "S063",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "standard_bidding",
+        "predicted_route": "standard_bidding",
+        "gold_policies": {
+          "P005": "PASS",
+          "P007": "NOT_APPLICABLE",
+          "P010": "PASS"
+        },
+        "predicted_policies": {
+          "P005": "PASS",
+          "P007": "UNKNOWN",
+          "P010": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "Telecom is sourcing a data relay unit for \u20b95,00,000 and the justification says it is a single-source proprietary item, but the specification shows more than one technically equivalent product is avail"
+      },
+      {
+        "scenario_id": "S064",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "purchase_committee",
+        "predicted_route": "purchase_committee",
+        "gold_policies": {
+          "P003": "PASS"
+        },
+        "predicted_policies": {
+          "P003": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "Maintenance requests a generator component worth \u20b91,85,000 and notes that it was procured under the direct purchase route, even though the value exceeds the direct limit."
+      },
+      {
+        "scenario_id": "S065",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "standard_bidding",
+        "predicted_route": "standard_bidding",
+        "gold_policies": {
+          "P005": "PASS",
+          "P007": "NOT_APPLICABLE",
+          "P010": "PASS"
+        },
+        "predicted_policies": {
+          "P005": "PASS",
+          "P007": "UNKNOWN",
+          "P010": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "Training wants to run a vendor workshop for \u20b94,50,000 with the phrase 'open tender' in the file, yet the estimate sheet indicates a limited bidder process with only three vendors."
+      },
+      {
+        "scenario_id": "S068",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "standard_bidding",
+        "predicted_route": "standard_bidding",
+        "gold_policies": {
+          "P005": "PASS",
+          "P007": "NOT_APPLICABLE",
+          "P010": "PASS"
+        },
+        "predicted_policies": {
+          "P005": "PASS",
+          "P007": "UNKNOWN",
+          "P010": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "Finance is procuring a high-security printer worth \u20b93,00,000 with a valid requirement note and a vendor quote, but no authorisation from the competent authority is included."
+      },
+      {
+        "scenario_id": "S069",
+        "gold_decision": "INSUFFICIENT_EVIDENCE",
+        "predicted_decision": "PROCEED",
+        "gold_route": "open_tender",
+        "predicted_route": "open_tender",
+        "gold_policies": {
+          "P006": "FAIL",
+          "P009": "FAIL",
+          "P010": "FAIL"
+        },
+        "predicted_policies": {
+          "P006": "PASS",
+          "P009": "PASS",
+          "P010": "PASS"
+        },
+        "error_type": "policy_error",
+        "request_text": "Finance asks for an open tender of \u20b930,00,000. The tender is e-published and routed through the e-procurement portal, but the bid opening record is missing."
+      },
+      {
+        "scenario_id": "S071",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "standard_bidding",
+        "predicted_route": "standard_bidding",
+        "gold_policies": {
+          "P005": "PASS",
+          "P007": "NOT_APPLICABLE",
+          "P010": "PASS"
+        },
+        "predicted_policies": {
+          "P005": "PASS",
+          "P007": "UNKNOWN",
+          "P010": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "Education seeks to issue a limited tender for digital projectors worth \u20b94,10,000. The bidding note shows three invited firms and includes the comparative statement."
+      },
+      {
+        "scenario_id": "S072",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "standard_bidding",
+        "predicted_route": "standard_bidding",
+        "gold_policies": {
+          "P005": "PASS",
+          "P007": "NOT_APPLICABLE",
+          "P010": "PASS"
+        },
+        "predicted_policies": {
+          "P005": "PASS",
+          "P007": "UNKNOWN",
+          "P010": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "Library asks to buy audio-visual equipment worth \u20b96,00,000. The file has a valid indent and quotation, but the technical specification is inconsistent with the scope note."
+      },
+      {
+        "scenario_id": "S073",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "standard_bidding",
+        "predicted_route": "standard_bidding",
+        "gold_policies": {
+          "P005": "PASS",
+          "P007": "NOT_APPLICABLE",
+          "P010": "PASS"
+        },
+        "predicted_policies": {
+          "P005": "PASS",
+          "P007": "UNKNOWN",
+          "P010": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "Library asks to issue a limited tender for reference equipment worth \u20b97,50,000. The bidder list includes six names but the file does not show the comparative statement."
+      },
+      {
+        "scenario_id": "S074",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "purchase_committee",
+        "predicted_route": "purchase_committee",
+        "gold_policies": {
+          "P003": "PASS"
+        },
+        "predicted_policies": {
+          "P003": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "Administration initiates a direct purchase for office partitions worth \u20b91,60,000 using a local vendor invoice. There is no explanation why the requirement is outside GeM despite the item being listed "
+      },
+      {
+        "scenario_id": "S075",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "standard_bidding",
+        "predicted_route": "standard_bidding",
+        "gold_policies": {
+          "P005": "PASS",
+          "P007": "NOT_APPLICABLE",
+          "P010": "PASS"
+        },
+        "predicted_policies": {
+          "P005": "PASS",
+          "P007": "UNKNOWN",
+          "P010": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "Administration requests a purchase committee purchase for software renewal worth \u20b92,80,000 with a valid technical note and committee order, but the tender file itself is absent."
+      },
+      {
+        "scenario_id": "S076",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "standard_bidding",
+        "predicted_route": "standard_bidding",
+        "gold_policies": {
+          "P005": "PASS",
+          "P007": "NOT_APPLICABLE",
+          "P010": "PASS"
+        },
+        "predicted_policies": {
+          "P005": "PASS",
+          "P007": "UNKNOWN",
+          "P010": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "Plant seeks to acquire inspection tools worth \u20b92,90,000. The estimate notes a valid committee route, but the same requirement was previously split into two orders to avoid a higher approval threshold."
+      },
+      {
+        "scenario_id": "S077",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "open_tender",
+        "predicted_route": "open_tender",
+        "gold_policies": {
+          "P006": "PASS",
+          "P009": "PASS",
+          "P010": "PASS"
+        },
+        "predicted_policies": {
+          "P006": "PASS",
+          "P009": "UNKNOWN",
+          "P010": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "Plant has a single consolidated requirement of \u20b931,00,000 for a plant upgrade. Earlier procurement records reveal the requirement was split into smaller components to avoid open tender rules."
+      },
+      {
+        "scenario_id": "S078",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "open_tender",
+        "predicted_route": "open_tender",
+        "gold_policies": {
+          "P006": "PASS",
+          "P009": "PASS",
+          "P010": "PASS"
+        },
+        "predicted_policies": {
+          "P006": "PASS",
+          "P009": "PASS",
+          "P010": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "Utilities seeks to buy a pipeline system worth \u20b945,00,000. Although the tender is e-published and opens on the e-portal, the file also shows a prior split order for the same asset class."
+      },
+      {
+        "scenario_id": "S080",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "open_tender",
+        "predicted_route": "open_tender",
+        "gold_policies": {
+          "P006": "PASS",
+          "P009": "PASS",
+          "P010": "PASS"
+        },
+        "predicted_policies": {
+          "P006": "PASS",
+          "P009": "UNKNOWN",
+          "P010": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "Works is procuring a road maintenance package of \u20b927,50,000. The tender file shows e-publishing, an open tender notice, and an approved technical package."
+      },
+      {
+        "scenario_id": "S081",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "standard_bidding",
+        "predicted_route": "standard_bidding",
+        "gold_policies": {
+          "P005": "PASS",
+          "P007": "NOT_APPLICABLE",
+          "P010": "PASS"
+        },
+        "predicted_policies": {
+          "P005": "PASS",
+          "P007": "UNKNOWN",
+          "P009": "UNKNOWN",
+          "P010": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "Works is procuring a combined civil package for \u20b914,00,000 under a restricted route even though the technical specification indicates a broad requirement spanning multiple independent works."
+      },
+      {
+        "scenario_id": "S082",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "standard_bidding",
+        "predicted_route": "standard_bidding",
+        "gold_policies": {
+          "P005": "PASS",
+          "P007": "NOT_APPLICABLE",
+          "P010": "PASS"
+        },
+        "predicted_policies": {
+          "P005": "PASS",
+          "P007": "UNKNOWN",
+          "P010": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "Health requires equipment worth \u20b93,20,000. The procurement note says the Committee approved it, but the same file also records an earlier direct-purchase order of a similar item for the same departmen"
+      },
+      {
+        "scenario_id": "S083",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "standard_bidding",
+        "predicted_route": "standard_bidding",
+        "gold_policies": {
+          "P005": "PASS",
+          "P007": "NOT_APPLICABLE",
+          "P010": "PASS"
+        },
+        "predicted_policies": {
+          "P005": "PASS",
+          "P007": "UNKNOWN",
+          "P010": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "Mining intends to buy a ventilation package for \u20b96,00,000 using a limited tender. The file contains a broad vendor list and a comparative statement, but also a note that the same requirement was split"
+      },
+      {
+        "scenario_id": "S084",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "open_tender",
+        "predicted_route": "open_tender",
+        "gold_policies": {
+          "P006": "PASS",
+          "P009": "PASS",
+          "P010": "PASS"
+        },
+        "predicted_policies": {
+          "P006": "PASS",
+          "P009": "PASS",
+          "P010": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "Airports seeks to buy a surveillance package worth \u20b925,00,000. The tender is open, e-published, and e-procured, but a related split order from three weeks earlier remains in the file."
+      },
+      {
+        "scenario_id": "S086",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "purchase_committee",
+        "predicted_route": "purchase_committee",
+        "gold_policies": {
+          "P003": "PASS"
+        },
+        "predicted_policies": {
+          "P003": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "Security notes: 'The item is not available on GeM and the requisition is under direct purchase.' However, the same file later says the value should be processed through the committee route because a q"
+      },
+      {
+        "scenario_id": "S087",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "purchase_committee",
+        "predicted_route": "purchase_committee",
+        "gold_policies": {
+          "P003": "PASS"
+        },
+        "predicted_policies": {
+          "P003": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "The evaluators wrote: 'Direct purchase is suitable because the cost is below the committee limit.' Later the same note says, 'The requirement was incorrectly split across two lines and should be treat"
+      },
+      {
+        "scenario_id": "S088",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "open_tender",
+        "predicted_route": "open_tender",
+        "gold_policies": {
+          "P006": "PASS",
+          "P009": "PASS",
+          "P010": "PASS"
+        },
+        "predicted_policies": {
+          "P006": "PASS",
+          "P009": "UNKNOWN",
+          "P010": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "The procurement file says, 'This is a limited-tender proposal,' but the final page states, 'The contract is being published as an open tender due to the threshold.'"
+      },
+      {
+        "scenario_id": "S089",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "open_tender",
+        "predicted_route": "open_tender",
+        "gold_policies": {
+          "P006": "PASS",
+          "P009": "PASS",
+          "P010": "PASS"
+        },
+        "predicted_policies": {
+          "P006": "UNKNOWN",
+          "P009": "PASS",
+          "P010": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "IT says the tender is open and e-published, but the single sentence 'We are not using CPPP for this procurement' appears in a follow-up clarification note."
+      },
+      {
+        "scenario_id": "S090",
+        "gold_decision": "REJECT",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "purchase_committee",
+        "predicted_route": "purchase_committee",
+        "gold_policies": {
+          "P001": "FAIL",
+          "P003": "PASS",
+          "P011": "REVIEW_REQUIRED"
+        },
+        "predicted_policies": {
+          "P003": "UNKNOWN",
+          "P011": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "Safety writes 'The item is available on GeM, therefore we are allowed to procure outside GeM' in the first sentence, then remarks 'this is only valid if a proper exception is attached.'"
+      },
+      {
+        "scenario_id": "S091",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "standard_bidding",
+        "predicted_route": "standard_bidding",
+        "gold_policies": {
+          "P005": "PASS",
+          "P007": "NOT_APPLICABLE",
+          "P010": "PASS"
+        },
+        "predicted_policies": {
+          "P005": "PASS",
+          "P007": "UNKNOWN",
+          "P010": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "Transport notes 'We are below the committee ceiling' but the estimate says \u20b92,60,000, which is exactly one rupee above the threshold in a corrected memorandum."
+      },
+      {
+        "scenario_id": "S092",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "standard_bidding",
+        "predicted_route": "standard_bidding",
+        "gold_policies": {
+          "P005": "PASS",
+          "P007": "NOT_APPLICABLE",
+          "P010": "PASS"
+        },
+        "predicted_policies": {
+          "P005": "PASS",
+          "P007": "UNKNOWN",
+          "P010": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "Finance states the procurement is under the committee route, then a later paragraph says 'this is not a committee matter; it is standard bidding because the prior amount was understated.'"
+      },
+      {
+        "scenario_id": "S093",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "standard_bidding",
+        "predicted_route": "standard_bidding",
+        "gold_policies": {
+          "P005": "PASS",
+          "P007": "NOT_APPLICABLE",
+          "P010": "PASS"
+        },
+        "predicted_policies": {
+          "P005": "PASS",
+          "P007": "UNKNOWN",
+          "P010": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "Regulatory records say, 'The item is single-source proprietary,' but the checklist shows two suppliers with similar technical capability and the same performance certificate."
+      },
+      {
+        "scenario_id": "S094",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "purchase_committee",
+        "predicted_route": "purchase_committee",
+        "gold_policies": {
+          "P003": "PASS"
+        },
+        "predicted_policies": {
+          "P003": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "Maintenance notes 'No tender is required because the value is low,' but the file includes a preceding package whose aggregate value crosses the threshold for a higher route."
+      },
+      {
+        "scenario_id": "S095",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "open_tender",
+        "predicted_route": "open_tender",
+        "gold_policies": {
+          "P006": "PASS",
+          "P009": "PASS",
+          "P010": "PASS"
+        },
+        "predicted_policies": {
+          "P006": "PASS",
+          "P009": "UNKNOWN",
+          "P010": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "Procurement advertises an open tender, but a postscript says 'This requirement should have been kept as a limited tender because it is a small renovation package.'"
+      },
+      {
+        "scenario_id": "S096",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "purchase_committee",
+        "predicted_route": "purchase_committee",
+        "gold_policies": {
+          "P003": "PASS"
+        },
+        "predicted_policies": {
+          "P003": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "The requisition for repair spares states a value of Rs 2,45,000 and identifies the requirement as a committee-approval item, not a direct purchase."
+      },
+      {
+        "scenario_id": "S097",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "purchase_committee",
+        "predicted_route": "purchase_committee",
+        "gold_policies": {
+          "P003": "PASS",
+          "P010": "PASS"
+        },
+        "predicted_policies": {
+          "P003": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "Procurement of modular trolleys, amount written as \u20b92.5 lakh, is to be cleared under the committee route because the estimate matches the threshold exactly."
+      },
+      {
+        "scenario_id": "S098",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "open_tender",
+        "predicted_route": "open_tender",
+        "gold_policies": {
+          "P006": "PASS",
+          "P009": "PASS",
+          "P010": "PASS"
+        },
+        "predicted_policies": {
+          "P006": "UNKNOWN",
+          "P009": "UNKNOWN",
+          "P010": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "The tender estimate says 25 lakh rupees for the substation package, and the notice is being published as open tender because the value meets the threshold."
+      },
+      {
+        "scenario_id": "S099",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "open_tender",
+        "predicted_route": "open_tender",
+        "gold_policies": {
+          "P006": "PASS",
+          "P009": "PASS",
+          "P010": "PASS"
+        },
+        "predicted_policies": {
+          "P006": "UNKNOWN",
+          "P009": "UNKNOWN",
+          "P010": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "Catering seeks a contract for meal services at a value of Rs 27,50,000; the note says this is not a limited-tender case and must go through an open competitive process."
+      },
+      {
+        "scenario_id": "S100",
+        "gold_decision": "PROCEED",
+        "predicted_decision": "INSUFFICIENT_EVIDENCE",
+        "gold_route": "purchase_committee",
+        "predicted_route": "purchase_committee",
+        "gold_policies": {
+          "P003": "PASS"
+        },
+        "predicted_policies": {
+          "P003": "UNKNOWN"
+        },
+        "error_type": "policy_error",
+        "request_text": "The procurement sheet for office equipment states the value as two lakh forty thousand rupees (\u20b92,40,000) and the requirement is to be processed through the committee route under the approved technica"
+      }
+    ]
+  },
+  "per_policy_metrics": {
+    "P002": {
+      "total_evaluations": 1,
+      "gold_distribution": {
+        "PASS": 0,
+        "FAIL": 0,
+        "UNKNOWN": 0,
+        "REVIEW_REQUIRED": 1,
+        "NOT_APPLICABLE": 0
+      },
+      "predicted_distribution": {
+        "PASS": 0,
+        "FAIL": 0,
+        "UNKNOWN": 0,
+        "REVIEW_REQUIRED": 0,
+        "NOT_APPLICABLE": 0
+      },
+      "confusion_matrix": {
+        "('REVIEW_REQUIRED', 'MISSING')": 1,
+        "('PASS', 'PASS')": 0,
+        "('FAIL', 'PASS')": 0,
+        "('UNKNOWN', 'PASS')": 0,
+        "('REVIEW_REQUIRED', 'PASS')": 0,
+        "('MISSING', 'PASS')": 0,
+        "('PASS', 'FAIL')": 0,
+        "('PASS', 'UNKNOWN')": 0,
+        "('PASS', 'REVIEW_REQUIRED')": 0,
+        "('PASS', 'MISSING')": 0,
+        "('FAIL', 'FAIL')": 0,
+        "('UNKNOWN', 'UNKNOWN')": 0,
+        "('REVIEW_REQUIRED', 'REVIEW_REQUIRED')": 0
+      },
+      "per_class_f1": {
+        "PASS": 0,
+        "FAIL": 0,
+        "UNKNOWN": 0,
+        "REVIEW_REQUIRED": 0
+      },
+      "macro_f1": 0.0,
+      "f1_pass": 0,
+      "precision_pass": 0,
+      "recall_pass": 0,
+      "error_scenarios": [
+        "S024"
+      ],
+      "error_count": 1
+    },
+    "P003": {
+      "total_evaluations": 20,
+      "gold_distribution": {
+        "PASS": 19,
+        "FAIL": 0,
+        "UNKNOWN": 0,
+        "REVIEW_REQUIRED": 1,
+        "NOT_APPLICABLE": 0
+      },
+      "predicted_distribution": {
+        "PASS": 0,
+        "FAIL": 0,
+        "UNKNOWN": 20,
+        "REVIEW_REQUIRED": 0,
+        "NOT_APPLICABLE": 0
+      },
+      "confusion_matrix": {
+        "('REVIEW_REQUIRED', 'UNKNOWN')": 1,
+        "('PASS', 'UNKNOWN')": 19,
+        "('PASS', 'PASS')": 0,
+        "('FAIL', 'PASS')": 0,
+        "('UNKNOWN', 'PASS')": 0,
+        "('REVIEW_REQUIRED', 'PASS')": 0,
+        "('MISSING', 'PASS')": 0,
+        "('PASS', 'FAIL')": 0,
+        "('PASS', 'REVIEW_REQUIRED')": 0,
+        "('PASS', 'MISSING')": 0,
+        "('FAIL', 'FAIL')": 0,
+        "('UNKNOWN', 'UNKNOWN')": 0,
+        "('REVIEW_REQUIRED', 'REVIEW_REQUIRED')": 0
+      },
+      "per_class_f1": {
+        "PASS": 0,
+        "FAIL": 0,
+        "UNKNOWN": 0,
+        "REVIEW_REQUIRED": 0
+      },
+      "macro_f1": 0.0,
+      "f1_pass": 0,
+      "precision_pass": 0,
+      "recall_pass": 0.0,
+      "error_scenarios": [
+        "S024",
+        "S033",
+        "S039",
+        "S043",
+        "S044",
+        "S045",
+        "S050",
+        "S051",
+        "S055",
+        "S056",
+        "S057",
+        "S064",
+        "S074",
+        "S086",
+        "S087",
+        "S090",
+        "S094",
+        "S096",
+        "S097",
+        "S100"
+      ],
+      "error_count": 20
+    },
+    "P005": {
+      "total_evaluations": 25,
+      "gold_distribution": {
+        "PASS": 25,
+        "FAIL": 0,
+        "UNKNOWN": 0,
+        "REVIEW_REQUIRED": 0,
+        "NOT_APPLICABLE": 0
+      },
+      "predicted_distribution": {
+        "PASS": 25,
+        "FAIL": 0,
+        "UNKNOWN": 0,
+        "REVIEW_REQUIRED": 0,
+        "NOT_APPLICABLE": 0
+      },
+      "confusion_matrix": {
+        "('PASS', 'PASS')": 25,
+        "('FAIL', 'PASS')": 0,
+        "('UNKNOWN', 'PASS')": 0,
+        "('REVIEW_REQUIRED', 'PASS')": 0,
+        "('MISSING', 'PASS')": 0,
+        "('PASS', 'FAIL')": 0,
+        "('PASS', 'UNKNOWN')": 0,
+        "('PASS', 'REVIEW_REQUIRED')": 0,
+        "('PASS', 'MISSING')": 0,
+        "('FAIL', 'FAIL')": 0,
+        "('UNKNOWN', 'UNKNOWN')": 0,
+        "('REVIEW_REQUIRED', 'REVIEW_REQUIRED')": 0
+      },
+      "per_class_f1": {
+        "PASS": 1.0,
+        "FAIL": 0,
+        "UNKNOWN": 0,
+        "REVIEW_REQUIRED": 0
+      },
+      "macro_f1": 1.0,
+      "f1_pass": 1.0,
+      "precision_pass": 1.0,
+      "recall_pass": 1.0,
+      "error_scenarios": [
+        "S034",
+        "S035",
+        "S040",
+        "S046",
+        "S047",
+        "S052",
+        "S054",
+        "S058",
+        "S059",
+        "S060",
+        "S061",
+        "S063",
+        "S065",
+        "S068",
+        "S071",
+        "S072",
+        "S073",
+        "S075",
+        "S076",
+        "S081",
+        "S082",
+        "S083",
+        "S091",
+        "S092",
+        "S093"
+      ],
+      "error_count": 25
+    },
+    "P007": {
+      "total_evaluations": 25,
+      "gold_distribution": {
+        "PASS": 2,
+        "FAIL": 0,
+        "UNKNOWN": 0,
+        "REVIEW_REQUIRED": 0,
+        "NOT_APPLICABLE": 23
+      },
+      "predicted_distribution": {
+        "PASS": 2,
+        "FAIL": 0,
+        "UNKNOWN": 23,
+        "REVIEW_REQUIRED": 0,
+        "NOT_APPLICABLE": 0
+      },
+      "confusion_matrix": {
+        "('NOT_APPLICABLE', 'UNKNOWN')": 23,
+        "('PASS', 'PASS')": 2,
+        "('FAIL', 'PASS')": 0,
+        "('UNKNOWN', 'PASS')": 0,
+        "('REVIEW_REQUIRED', 'PASS')": 0,
+        "('MISSING', 'PASS')": 0,
+        "('PASS', 'FAIL')": 0,
+        "('PASS', 'UNKNOWN')": 0,
+        "('PASS', 'REVIEW_REQUIRED')": 0,
+        "('PASS', 'MISSING')": 0,
+        "('FAIL', 'FAIL')": 0,
+        "('UNKNOWN', 'UNKNOWN')": 0,
+        "('REVIEW_REQUIRED', 'REVIEW_REQUIRED')": 0
+      },
+      "per_class_f1": {
+        "PASS": 1.0,
+        "FAIL": 0,
+        "UNKNOWN": 0,
+        "REVIEW_REQUIRED": 0
+      },
+      "macro_f1": 1.0,
+      "f1_pass": 1.0,
+      "precision_pass": 1.0,
+      "recall_pass": 1.0,
+      "error_scenarios": [
+        "S034",
+        "S035",
+        "S040",
+        "S046",
+        "S047",
+        "S052",
+        "S054",
+        "S058",
+        "S059",
+        "S060",
+        "S061",
+        "S063",
+        "S065",
+        "S068",
+        "S071",
+        "S072",
+        "S073",
+        "S075",
+        "S076",
+        "S081",
+        "S082",
+        "S083",
+        "S091",
+        "S092",
+        "S093"
+      ],
+      "error_count": 25
+    },
+    "P010": {
+      "total_evaluations": 44,
+      "gold_distribution": {
+        "PASS": 43,
+        "FAIL": 1,
+        "UNKNOWN": 0,
+        "REVIEW_REQUIRED": 0,
+        "NOT_APPLICABLE": 0
+      },
+      "predicted_distribution": {
+        "PASS": 2,
+        "FAIL": 0,
+        "UNKNOWN": 38,
+        "REVIEW_REQUIRED": 0,
+        "NOT_APPLICABLE": 0
+      },
+      "confusion_matrix": {
+        "('PASS', 'UNKNOWN')": 38,
+        "('PASS', 'PASS')": 1,
+        "('PASS', 'MISSING')": 4,
+        "('FAIL', 'PASS')": 1,
+        "('UNKNOWN', 'PASS')": 0,
+        "('REVIEW_REQUIRED', 'PASS')": 0,
+        "('MISSING', 'PASS')": 0,
+        "('PASS', 'FAIL')": 0,
+        "('PASS', 'REVIEW_REQUIRED')": 0,
+        "('FAIL', 'FAIL')": 0,
+        "('UNKNOWN', 'UNKNOWN')": 0,
+        "('REVIEW_REQUIRED', 'REVIEW_REQUIRED')": 0
+      },
+      "per_class_f1": {
+        "PASS": 0.04444444444444444,
+        "FAIL": 0,
+        "UNKNOWN": 0,
+        "REVIEW_REQUIRED": 0
+      },
+      "macro_f1": 0.02222222222222222,
+      "f1_pass": 0.04444444444444444,
+      "precision_pass": 0.5,
+      "recall_pass": 0.023255813953488372,
+      "error_scenarios": [
+        "S034",
+        "S035",
+        "S036",
+        "S037",
+        "S040",
+        "S045",
+        "S046",
+        "S047",
+        "S048",
+        "S049",
+        "S051",
+        "S052",
+        "S053",
+        "S054",
+        "S055",
+        "S058",
+        "S059",
+        "S060",
+        "S061",
+        "S063",
+        "S065",
+        "S068",
+        "S069",
+        "S071",
+        "S072",
+        "S073",
+        "S075",
+        "S076",
+        "S077",
+        "S078",
+        "S080",
+        "S081",
+        "S082",
+        "S083",
+        "S084",
+        "S088",
+        "S089",
+        "S091",
+        "S092",
+        "S093",
+        "S095",
+        "S097",
+        "S098",
+        "S099"
+      ],
+      "error_count": 44
+    },
+    "P006": {
+      "total_evaluations": 15,
+      "gold_distribution": {
+        "PASS": 14,
+        "FAIL": 1,
+        "UNKNOWN": 0,
+        "REVIEW_REQUIRED": 0,
+        "NOT_APPLICABLE": 0
+      },
+      "predicted_distribution": {
+        "PASS": 10,
+        "FAIL": 0,
+        "UNKNOWN": 5,
+        "REVIEW_REQUIRED": 0,
+        "NOT_APPLICABLE": 0
+      },
+      "confusion_matrix": {
+        "('PASS', 'UNKNOWN')": 5,
+        "('PASS', 'PASS')": 9,
+        "('FAIL', 'PASS')": 1,
+        "('UNKNOWN', 'PASS')": 0,
+        "('REVIEW_REQUIRED', 'PASS')": 0,
+        "('MISSING', 'PASS')": 0,
+        "('PASS', 'FAIL')": 0,
+        "('PASS', 'REVIEW_REQUIRED')": 0,
+        "('PASS', 'MISSING')": 0,
+        "('FAIL', 'FAIL')": 0,
+        "('UNKNOWN', 'UNKNOWN')": 0,
+        "('REVIEW_REQUIRED', 'REVIEW_REQUIRED')": 0
+      },
+      "per_class_f1": {
+        "PASS": 0.75,
+        "FAIL": 0,
+        "UNKNOWN": 0,
+        "REVIEW_REQUIRED": 0
+      },
+      "macro_f1": 0.375,
+      "f1_pass": 0.75,
+      "precision_pass": 0.9,
+      "recall_pass": 0.6428571428571429,
+      "error_scenarios": [
+        "S036",
+        "S037",
+        "S048",
+        "S049",
+        "S053",
+        "S069",
+        "S077",
+        "S078",
+        "S080",
+        "S084",
+        "S088",
+        "S089",
+        "S095",
+        "S098",
+        "S099"
+      ],
+      "error_count": 15
+    },
+    "P009": {
+      "total_evaluations": 16,
+      "gold_distribution": {
+        "PASS": 14,
+        "FAIL": 1,
+        "UNKNOWN": 0,
+        "REVIEW_REQUIRED": 0,
+        "NOT_APPLICABLE": 0
+      },
+      "predicted_distribution": {
+        "PASS": 4,
+        "FAIL": 0,
+        "UNKNOWN": 12,
+        "REVIEW_REQUIRED": 0,
+        "NOT_APPLICABLE": 0
+      },
+      "confusion_matrix": {
+        "('PASS', 'UNKNOWN')": 11,
+        "('FAIL', 'PASS')": 1,
+        "('PASS', 'PASS')": 3,
+        "('MISSING', 'UNKNOWN')": 1,
+        "('UNKNOWN', 'PASS')": 0,
+        "('REVIEW_REQUIRED', 'PASS')": 0,
+        "('MISSING', 'PASS')": 0,
+        "('PASS', 'FAIL')": 0,
+        "('PASS', 'REVIEW_REQUIRED')": 0,
+        "('PASS', 'MISSING')": 0,
+        "('FAIL', 'FAIL')": 0,
+        "('UNKNOWN', 'UNKNOWN')": 0,
+        "('REVIEW_REQUIRED', 'REVIEW_REQUIRED')": 0
+      },
+      "per_class_f1": {
+        "PASS": 0.3333333333333333,
+        "FAIL": 0,
+        "UNKNOWN": 0,
+        "REVIEW_REQUIRED": 0
+      },
+      "macro_f1": 0.16666666666666666,
+      "f1_pass": 0.3333333333333333,
+      "precision_pass": 0.75,
+      "recall_pass": 0.21428571428571427,
+      "error_scenarios": [
+        "S036",
+        "S037",
+        "S048",
+        "S049",
+        "S053",
+        "S069",
+        "S077",
+        "S078",
+        "S080",
+        "S081",
+        "S084",
+        "S088",
+        "S089",
+        "S095",
+        "S098",
+        "S099"
+      ],
+      "error_count": 16
+    },
+    "P001": {
+      "total_evaluations": 2,
+      "gold_distribution": {
+        "PASS": 1,
+        "FAIL": 1,
+        "UNKNOWN": 0,
+        "REVIEW_REQUIRED": 0,
+        "NOT_APPLICABLE": 0
+      },
+      "predicted_distribution": {
+        "PASS": 0,
+        "FAIL": 0,
+        "UNKNOWN": 0,
+        "REVIEW_REQUIRED": 0,
+        "NOT_APPLICABLE": 0
+      },
+      "confusion_matrix": {
+        "('PASS', 'MISSING')": 1,
+        "('FAIL', 'MISSING')": 1,
+        "('PASS', 'PASS')": 0,
+        "('FAIL', 'PASS')": 0,
+        "('UNKNOWN', 'PASS')": 0,
+        "('REVIEW_REQUIRED', 'PASS')": 0,
+        "('MISSING', 'PASS')": 0,
+        "('PASS', 'FAIL')": 0,
+        "('PASS', 'UNKNOWN')": 0,
+        "('PASS', 'REVIEW_REQUIRED')": 0,
+        "('FAIL', 'FAIL')": 0,
+        "('UNKNOWN', 'UNKNOWN')": 0,
+        "('REVIEW_REQUIRED', 'REVIEW_REQUIRED')": 0
+      },
+      "per_class_f1": {
+        "PASS": 0,
+        "FAIL": 0,
+        "UNKNOWN": 0,
+        "REVIEW_REQUIRED": 0
+      },
+      "macro_f1": 0.0,
+      "f1_pass": 0,
+      "precision_pass": 0,
+      "recall_pass": 0.0,
+      "error_scenarios": [
+        "S039",
+        "S090"
+      ],
+      "error_count": 2
+    },
+    "P011": {
+      "total_evaluations": 2,
+      "gold_distribution": {
+        "PASS": 1,
+        "FAIL": 0,
+        "UNKNOWN": 0,
+        "REVIEW_REQUIRED": 1,
+        "NOT_APPLICABLE": 0
+      },
+      "predicted_distribution": {
+        "PASS": 1,
+        "FAIL": 0,
+        "UNKNOWN": 1,
+        "REVIEW_REQUIRED": 0,
+        "NOT_APPLICABLE": 0
+      },
+      "confusion_matrix": {
+        "('PASS', 'PASS')": 1,
+        "('REVIEW_REQUIRED', 'UNKNOWN')": 1,
+        "('FAIL', 'PASS')": 0,
+        "('UNKNOWN', 'PASS')": 0,
+        "('REVIEW_REQUIRED', 'PASS')": 0,
+        "('MISSING', 'PASS')": 0,
+        "('PASS', 'FAIL')": 0,
+        "('PASS', 'UNKNOWN')": 0,
+        "('PASS', 'REVIEW_REQUIRED')": 0,
+        "('PASS', 'MISSING')": 0,
+        "('FAIL', 'FAIL')": 0,
+        "('UNKNOWN', 'UNKNOWN')": 0,
+        "('REVIEW_REQUIRED', 'REVIEW_REQUIRED')": 0
+      },
+      "per_class_f1": {
+        "PASS": 1.0,
+        "FAIL": 0,
+        "UNKNOWN": 0,
+        "REVIEW_REQUIRED": 0
+      },
+      "macro_f1": 0.5,
+      "f1_pass": 1.0,
+      "precision_pass": 1.0,
+      "recall_pass": 1.0,
+      "error_scenarios": [
+        "S039",
+        "S090"
+      ],
+      "error_count": 2
+    }
+  }
+}

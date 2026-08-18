@@ -1,0 +1,520 @@
+{
+  "by_policy": {
+    "P007": [
+      "S049",
+      "S049",
+      "S059",
+      "S059",
+      "S069",
+      "S069",
+      "S079",
+      "S079",
+      "S089",
+      "S089",
+      "S099",
+      "S099",
+      "S109",
+      "S109",
+      "S119",
+      "S119"
+    ]
+  },
+  "cases": [
+    {
+      "scenario": "S049",
+      "policy": "P007",
+      "pred": {
+        "policy_id": "P007",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P007_C2",
+          "P007_C3"
+        ],
+        "failed_conditions": [
+          "P007_C1"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bidder_list",
+          "quotation_invitations",
+          "comparative_statement"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      },
+      "gold": "PASS"
+    },
+    {
+      "scenario": "S049",
+      "policy": "P007",
+      "pred": {
+        "policy_id": "P007",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P007_C2",
+          "P007_C3"
+        ],
+        "failed_conditions": [
+          "P007_C1"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bidder_list",
+          "quotation_invitations",
+          "comparative_statement"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      },
+      "gold": "PASS"
+    },
+    {
+      "scenario": "S059",
+      "policy": "P007",
+      "pred": {
+        "policy_id": "P007",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P007_C2",
+          "P007_C3"
+        ],
+        "failed_conditions": [
+          "P007_C1"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bidder_list",
+          "quotation_invitations",
+          "comparative_statement"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      },
+      "gold": "PASS"
+    },
+    {
+      "scenario": "S059",
+      "policy": "P007",
+      "pred": {
+        "policy_id": "P007",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P007_C2",
+          "P007_C3"
+        ],
+        "failed_conditions": [
+          "P007_C1"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bidder_list",
+          "quotation_invitations",
+          "comparative_statement"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      },
+      "gold": "PASS"
+    },
+    {
+      "scenario": "S069",
+      "policy": "P007",
+      "pred": {
+        "policy_id": "P007",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P007_C2",
+          "P007_C3"
+        ],
+        "failed_conditions": [
+          "P007_C1"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bidder_list",
+          "quotation_invitations",
+          "comparative_statement"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      },
+      "gold": "PASS"
+    },
+    {
+      "scenario": "S069",
+      "policy": "P007",
+      "pred": {
+        "policy_id": "P007",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P007_C2",
+          "P007_C3"
+        ],
+        "failed_conditions": [
+          "P007_C1"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bidder_list",
+          "quotation_invitations",
+          "comparative_statement"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      },
+      "gold": "PASS"
+    },
+    {
+      "scenario": "S079",
+      "policy": "P007",
+      "pred": {
+        "policy_id": "P007",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P007_C2",
+          "P007_C3"
+        ],
+        "failed_conditions": [
+          "P007_C1"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bidder_list",
+          "quotation_invitations",
+          "comparative_statement"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      },
+      "gold": "PASS"
+    },
+    {
+      "scenario": "S079",
+      "policy": "P007",
+      "pred": {
+        "policy_id": "P007",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P007_C2",
+          "P007_C3"
+        ],
+        "failed_conditions": [
+          "P007_C1"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bidder_list",
+          "quotation_invitations",
+          "comparative_statement"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      },
+      "gold": "PASS"
+    },
+    {
+      "scenario": "S089",
+      "policy": "P007",
+      "pred": {
+        "policy_id": "P007",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P007_C2",
+          "P007_C3"
+        ],
+        "failed_conditions": [
+          "P007_C1"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bidder_list",
+          "quotation_invitations",
+          "comparative_statement"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      },
+      "gold": "PASS"
+    },
+    {
+      "scenario": "S089",
+      "policy": "P007",
+      "pred": {
+        "policy_id": "P007",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P007_C2",
+          "P007_C3"
+        ],
+        "failed_conditions": [
+          "P007_C1"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bidder_list",
+          "quotation_invitations",
+          "comparative_statement"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      },
+      "gold": "PASS"
+    },
+    {
+      "scenario": "S099",
+      "policy": "P007",
+      "pred": {
+        "policy_id": "P007",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P007_C2",
+          "P007_C3"
+        ],
+        "failed_conditions": [
+          "P007_C1"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bidder_list",
+          "quotation_invitations",
+          "comparative_statement"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      },
+      "gold": "PASS"
+    },
+    {
+      "scenario": "S099",
+      "policy": "P007",
+      "pred": {
+        "policy_id": "P007",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P007_C2",
+          "P007_C3"
+        ],
+        "failed_conditions": [
+          "P007_C1"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bidder_list",
+          "quotation_invitations",
+          "comparative_statement"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      },
+      "gold": "PASS"
+    },
+    {
+      "scenario": "S109",
+      "policy": "P007",
+      "pred": {
+        "policy_id": "P007",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P007_C2",
+          "P007_C3"
+        ],
+        "failed_conditions": [
+          "P007_C1"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bidder_list",
+          "quotation_invitations",
+          "comparative_statement"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      },
+      "gold": "PASS"
+    },
+    {
+      "scenario": "S109",
+      "policy": "P007",
+      "pred": {
+        "policy_id": "P007",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P007_C2",
+          "P007_C3"
+        ],
+        "failed_conditions": [
+          "P007_C1"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bidder_list",
+          "quotation_invitations",
+          "comparative_statement"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      },
+      "gold": "PASS"
+    },
+    {
+      "scenario": "S119",
+      "policy": "P007",
+      "pred": {
+        "policy_id": "P007",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P007_C2",
+          "P007_C3"
+        ],
+        "failed_conditions": [
+          "P007_C1"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bidder_list",
+          "quotation_invitations",
+          "comparative_statement"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      },
+      "gold": "PASS"
+    },
+    {
+      "scenario": "S119",
+      "policy": "P007",
+      "pred": {
+        "policy_id": "P007",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P007_C2",
+          "P007_C3"
+        ],
+        "failed_conditions": [
+          "P007_C1"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bidder_list",
+          "quotation_invitations",
+          "comparative_statement"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      },
+      "gold": "PASS"
+    }
+  ]
+}

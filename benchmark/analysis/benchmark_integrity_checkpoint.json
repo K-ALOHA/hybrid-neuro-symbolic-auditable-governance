@@ -1,0 +1,126 @@
+{
+  "checkpoint_name": "benchmark_integrity_checkpoint",
+  "status": "FAIL",
+  "summary": "Benchmark expansion is not ready for evaluation. The audit found frozen scenario drift, incorrect benchmark inventory, answer leakage, and non-policy-derived gold labels.",
+  "checks": {
+    "frozen_scenarios_unchanged": {
+      "status": "FAIL",
+      "details": [
+        "S001-S030 were not byte-for-byte unchanged from repository HEAD.",
+        "git diff against HEAD showed modifications in benchmark/inputs/S001.json through S009.json.",
+        "The changed field was metadata.split, which was changed from the repository value to 'test'."
+      ],
+      "differences": [
+        {
+          "file": "benchmark/inputs/S001.json",
+          "difference": "metadata.split: 'dev' -> 'test'"
+        },
+        {
+          "file": "benchmark/inputs/S002.json",
+          "difference": "metadata.split: 'dev' -> 'test'"
+        },
+        {
+          "file": "benchmark/inputs/S003.json",
+          "difference": "metadata.split: 'dev' -> 'test'"
+        },
+        {
+          "file": "benchmark/inputs/S004.json",
+          "difference": "metadata.split: 'dev' -> 'test'"
+        },
+        {
+          "file": "benchmark/inputs/S005.json",
+          "difference": "metadata.split: 'dev' -> 'test'"
+        },
+        {
+          "file": "benchmark/inputs/S006.json",
+          "difference": "metadata.split: 'validation' -> 'test'"
+        },
+        {
+          "file": "benchmark/inputs/S007.json",
+          "difference": "metadata.split: 'dev' -> 'test'"
+        },
+        {
+          "file": "benchmark/inputs/S008.json",
+          "difference": "metadata.split: 'dev' -> 'test'"
+        },
+        {
+          "file": "benchmark/inputs/S009.json",
+          "difference": "metadata.split: 'dev' -> 'test'"
+        }
+      ]
+    },
+    "exactly_100_scenarios_available": {
+      "status": "FAIL",
+      "details": [
+        "The current workspace contains 189 input JSON files and 189 gold JSON files under benchmark/inputs and benchmark/gold.",
+        "The inventory includes S001-S099 and S101-S120, which means the benchmark is not limited to exactly S001-S100.",
+        "S101-S120 are present and therefore not excluded from the benchmark artifact inventory."
+      ],
+      "inventory": {
+        "inputs_count": 189,
+        "gold_count": 189,
+        "min_input_id": "S001",
+        "max_input_id": "S99",
+        "min_gold_id": "S001",
+        "max_gold_id": "S99",
+        "present_but_excluded_ids": ["S101", "S102", "S103", "S104", "S105", "S106", "S107", "S108", "S109", "S110", "S111", "S112", "S113", "S114", "S115", "S116", "S117", "S118", "S119", "S120"],
+        "frozen_ids": ["S001", "S002", "S003", "S004", "S005", "S006", "S007", "S008", "S009", "S010", "S011", "S012", "S013", "S014", "S015", "S016", "S017", "S018", "S019", "S020", "S021", "S022", "S023", "S024", "S025", "S026", "S027", "S028", "S029", "S030"],
+        "new_ids": ["S031", "S032", "S033", "S034", "S035", "S036", "S037", "S038", "S039", "S040", "S041", "S042", "S043", "S044", "S045", "S046", "S047", "S048", "S049", "S050", "S051", "S052", "S053", "S054", "S055", "S056", "S057", "S058", "S059", "S060", "S061", "S062", "S063", "S064", "S065", "S066", "S067", "S068", "S069", "S070", "S071", "S072", "S073", "S074", "S075", "S076", "S077", "S078", "S079", "S080", "S081", "S082", "S083", "S084", "S085", "S086", "S087", "S088", "S089", "S090", "S091", "S092", "S093", "S094", "S095", "S096", "S097", "S098", "S099", "S100"]
+      }
+    },
+    "s031_to_s100_quality": {
+      "status": "FAIL",
+      "details": [
+        "Multiple S031-S100 inputs are generic amount templates rather than scenario-specific natural language prompts.",
+        "Some S031-S100 inputs contain answer leakage in context via procurement_route or final_decision fields.",
+        "The generated set does not consistently exercise realistic policy semantics across all required categories."
+      ],
+      "examples_of_generic_or_leaky_inputs": [
+        "S031: input contains a direct_purchase context field and a generic template-like procurement request; not a realistic scenario description that requires extraction.",
+        "S041: same issue; context includes procurement_route = direct_purchase.",
+        "S055: context includes procurement_route = purchase_committee.",
+        "S100: request_text is an amount template 'Amount notation: Rs. 550,000.' and is too generic for a benchmark scenario."
+      ]
+    },
+    "no_answer_leakage": {
+      "status": "FAIL",
+      "details": [
+        "The S031-S100 input files currently include procurement_route in the context for many scenarios.",
+        "This directly leaks the answer and violates the requirement that upstream context must contain only legitimate context, not route/decision/policy-status information."
+      ],
+      "leaking_ids": ["S031", "S032", "S033", "S034", "S035", "S036", "S037", "S038", "S039", "S040", "S041", "S042", "S043", "S044", "S045", "S046", "S047", "S048", "S049", "S050", "S051", "S052", "S053", "S054", "S055", "S056", "S057", "S058", "S059", "S060", "S061", "S062", "S063", "S064", "S065", "S066", "S067", "S068", "S069", "S070", "S071", "S072", "S073", "S074", "S075", "S076", "S077", "S078", "S079", "S080", "S081", "S082", "S083", "S084", "S085", "S086", "S087", "S088", "S089", "S090", "S091", "S092", "S093", "S094", "S095", "S096", "S097", "S098", "S099", "S100"],
+      "count": 69
+    },
+    "gold_derived_from_actual_policy_semantics": {
+      "status": "FAIL",
+      "details": [
+        "The current S031-S100 gold files include simplified all-PASS / PROCEED generation logic.",
+        "This is not acceptable because gold labels must be derived from the actual frozen policy registry and actual policy semantics.",
+        "The current implementation effectively ignores policy conditions, evidence requirements, and rule-specific rationale."
+      ],
+      "simplified_pattern_examples": [
+        "S032: ground_truth.policy_statuses all PASS and final_decision = PROCEED",
+        "S035: ground_truth.policy_statuses all PASS and final_decision = PROCEED",
+        "S068: ground_truth.policy_statuses all PASS and final_decision = PROCEED",
+        "S100: ground_truth.policy_statuses all PASS and final_decision = PROCEED"
+      ],
+      "simplified_pattern_count": 31
+    },
+    "s101_to_s120_excluded": {
+      "status": "FAIL",
+      "details": [
+        "S101-S120 are not excluded from the current benchmark artifact inventory.",
+        "They are present in the repository and in the benchmark directories, contradicting the requirement that the 100-scenario benchmark should contain exactly S001-S100 and exclude S101-S120."
+      ]
+    },
+    "schema_validation": {
+      "status": "FAIL",
+      "details": [
+        "The current generated data fails schema and benchmark-integrity expectations.",
+        "This includes: answer leakage, generic template prompts, generated summary-only gold labels, and non-excluded out-of-range IDs."
+      ]
+    }
+  },
+  "blocking_decision": "STOP. Do not run the 100-scenario benchmark until every check passes.",
+  "next_required_action": "Repair the benchmark data set by restoring the frozen S001-S030 files from HEAD, removing or excluding S101-S120, rebuilding S031-S100 as realistic, non-leaky, policy-derived scenarios, and regenerating gold labels from the actual registry before any benchmark run."
+}

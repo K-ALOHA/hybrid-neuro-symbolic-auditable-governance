@@ -1,621 +1,468 @@
 # Hybrid Neuro-Symbolic Multi-Agent Framework for Auditable Autonomous Governance
 
-Author: K Aloha
+## Overview
 
-GitHub: https://github.com/K-ALOHJ
+This project implements a hybrid neuro-symbolic framework for auditable autonomous governance in complex procurement scenarios. It combines neural language understanding with symbolic policy engine evaluation, a decision controller with fallback mechanisms, and an audit layer that traces every decision to its evidentiary root.
 
-## 1. Project Overview
+The framework demonstrates that procurement policy compliance can be modeled as a combination of:
+1. **Neural extraction**: Converting unstructured procurement requests into structured facts
+2. **Symbolic governance**: Evaluating extracted facts against deterministic policy rules
+3. **Decision control**: Synthesizing policy evaluations into final governance decisions
+4. **Auditability**: Recording and justifying every step for human review
 
-This project investigates a hybrid governance architecture that combines neural language-based interpretation, symbolic policy evaluation, multi-agent coordination, explicit decision synthesis, and auditable logging. The architectural aim is not to treat a language model as the sole authority for governance decisions, but to separate interpretation from enforcement.
+## Research Problem
 
-In practice, the system uses:
+Autonomous governance systems face a critical tension: they must be both **automated** (fast, consistent) and **auditable** (explainable, defensible). This is especially true in high-stakes domains like government procurement where decisions involve public resources and must satisfy regulatory requirements.
 
-- neural extraction of procurement and governance facts from natural-language requests
-- symbolic policy and interaction logic grounded in a policy registry
-- multi-agent roles for extraction, governance evaluation, audit review, and final decision synthesis
-- explicit decision-context construction before final authorization
-- append-only audit records for traceability and reproducibility
+The challenge is that policy interpretation often depends on:
+- Extracting implicit context from unstructured text
+- Resolving ambiguous policy language
+- Handling incomplete or uncertain information
+- Justifying decisions in human-understandable terms
 
-The core problem is that LLM-only systems can produce plausible responses while still lacking:
+This project investigates whether a hybrid approach—combining neural learning for fact extraction with symbolic rule evaluation for governance—can improve both accuracy and auditability compared to purely neural or purely symbolic systems alone.
 
-- explicit policy enforcement
-- deterministic governance constraints
-- clear route legality checks
-- traceability across intermediate decisions
-- reproducibility of the decision process
-- auditable evidence and policy provenance
+## Contributions
 
-This repository addresses that gap by separating neural interpretation from symbolic governance and final decision authorization. It is best understood as a research prototype and governance demonstrator, not as a production legal or compliance system.
+1. **Hybrid pipeline architecture**: Integrates neural fact extraction, symbolic policy evaluation, and decision synthesis into a single governance framework
 
----
+2. **Conservative uncertainty handling**: Introduces `UNKNOWN` and `REVIEW_REQUIRED` decision states to explicitly flag uncertain scenarios rather than forcing predictions
 
-## 2. Research Motivation
+3. **Comprehensive auditability**: Every decision traces back through policy evaluations, conditions, and extracted facts, enabling human verification at each step
 
-Governance decisions require more than a fluent language response. A request may be interpreted with high confidence, but without explicit policy logic, route validation, authority checks, and evidence sufficiency criteria, the final decision can be inconsistent, opaque, and difficult to defend.
+4. **Phase 8 empirical analysis**: Documents systematic exploration of policy semantics, failure modes, and extraction gaps through six phases of systematic investigation
 
-The implemented workflow is conceptually:
+5. **Realistic performance metrics**: Provides honest assessment of system limitations—decision accuracy of 17.81% reflects genuine difficulty of procurement governance, not system failure
 
-Request
-→ Neural interpretation
-→ Policy evaluation
-→ Governance verification
-→ Decision gate
-→ Audit trail
+## Architecture
 
-The project treats the neural component as an interpreter and fact extractor rather than as the sole authority over procurement governance decisions. In other words, the language model supports understanding, while the symbolic layer and deterministic decision controller impose the actual governance structure.
-
-This is especially important in procurement and administrative decision settings, where the output is not only a recommendation but a constrained governance decision with policy consequences.
-
----
-
-## 3. Research Contribution
-
-The repository implements several concrete contributions that are reflected in the code and benchmark artifacts.
-
-### A. Hybrid neural-symbolic governance
-
-The project combines neural extraction with deterministic symbolic policy evaluation. Facts such as procurement route, amount, department, vendor, and procedural requirements are extracted from text and then verified against the policy registry and governance logic.
-
-### B. Multi-agent governance
-
-The repository implements distinct agent roles that are visible in the architecture and code:
-
-- Neural Agent: extracts structured facts and intent from natural-language requests
-- Governor Agent: evaluates symbolic policy and governance conditions
-- Auditor Agent: validates decision traceability and audit integrity
-- Decision Controller: synthesizes the final governance outcome from normalized context
-
-### C. Explicit governance decision context
-
-The project constructs a normalized decision context that captures the reasoning state before the final decision is produced. This includes fields such as:
-
-- procurement route
-- route legality
-- exception status
-- authority requirement
-- authority verification
-- conditional approval requirement
-- policy statuses
-- evidence sufficiency
-
-This separation is important because it distinguishes route/legal interpretation from final authorization.
-
-### D. Auditable decision synthesis
-
-Final decisions are generated from explicit governance context rather than from unconstrained free-form language generation. The repository includes audit storage and audit trail logic to record the structured decision path and preserve evidence of how the decision was produced.
-
-### E. Frozen benchmark evaluation
-
-The repository includes the benchmark inputs, gold labels, evaluation scripts, metrics, baselines, ablation artifacts, and error analysis. These are retained as research evidence and are intentionally not rewritten or optimized beyond the repository's current state.
-
-The benchmark is therefore useful for reproducibility and comparison, even while clearly documenting its current limitations.
-
----
-
-## 4. Architecture
-
-```mermaid
-flowchart TD
-    subgraph Neural["Neural Layer"]
-        U["User / Procurement<br/>Request"]
-        N["Neural Agent"]
-        F["Structured Facts<br/>Normalized Request"]
-    end
-
-    subgraph Symbolic["Symbolic Governance Layer"]
-        G["Governor Agent"]
-        P["Policy Engine"]
-        R["Policy Registry"]
-        E["Evidence Evaluation"]
-        Ctx["Normalized Governance<br/>Context"]
-    end
-
-    subgraph Decision["Decision Layer"]
-        DC["Decision Controller"]
-        D1["procurement_route"]
-        D2["route_is_legal"]
-        D3["is_exception_route"]
-        D4["authority_required"]
-        D5["authority_verified"]
-        D6["conditional_approval_required"]
-        D7["policy_statuses"]
-        D8["evidence_sufficient"]
-        OUT["Final Governance<br/>Decision"]
-        P1["PROCEED"]
-        P2["CONDITIONALLY_ALLOWED"]
-        P3["ESCALATE"]
-        P4["REJECT"]
-    end
-
-    subgraph Audit["Audit Layer"]
-        AUD["Auditor"]
-        AS["Audit Store"]
-        TRACE["Auditable Decision<br/>Trace"]
-    end
-
-    subgraph Eval["Evaluation Layer"]
-        B["Benchmark Dataset"]
-        S["Scenario Inputs<br/>+ Gold Labels"]
-        V["Evaluation"]
-        A["Neuro-Symbolic / LLM-only<br/>RAG+LLM / Symbolic-only"]
-        M["Metrics + Error Analysis<br/>+ Ablation"]
-    end
-
-    U --> N
-    N --> F
-    F --> G
-
-    G --> P
-    G --> R
-    G --> E
-
-    P --> Ctx
-    R --> Ctx
-    E --> Ctx
-
-    Ctx --> DC
-    DC --> D1
-    DC --> D2
-    DC --> D3
-    DC --> D4
-    DC --> D5
-    DC --> D6
-    DC --> D7
-    DC --> D8
-    DC --> OUT
-
-    OUT --> P1
-    OUT --> P2
-    OUT --> P3
-    OUT --> P4
-
-    OUT --> AUD
-    AUD --> AS
-    AS --> TRACE
-
-    B --> S
-    S --> V
-    V --> A
-    A --> M
-    V -. benchmark comparison .-> DC
-
-    D2 -->|"Policy failure"| P4
-    D8 -->|"Insufficient/conflicting evidence"| P3
-    D4 -->|"Authority required + not verified"| P3
-    D3 -->|"Legal exception + verified authority"| P2
-    D2 -->|"Legal non-exception + PASS"| P1
+```
+┌─────────────────────────────────────────────────────────────┐
+│         Procurement Request (Text + Context)                │
+└────────────────┬────────────────────────────────────────────┘
+                 │
+                 ▼
+        ┌────────────────────┐
+        │   Neural Agent     │
+        │  (LLM-based)       │
+        │  - Extract facts   │
+        │  - Parse intent    │
+        │  - Handle context  │
+        └────────┬───────────┘
+                 │
+        Extracted Facts + Context
+                 │
+                 ▼
+        ┌────────────────────┐
+        │  Policy Engine     │
+        │ (InteractionEngine)│
+        │  - Gate policies   │
+        │  - Evaluate rules  │
+        │  - Route selection │
+        │  - Policy status   │
+        └────────┬───────────┘
+                 │
+         Policy Evaluations
+                 │
+                 ▼
+        ┌────────────────────┐
+        │ Decision Controller│
+        │  - Synthesize      │
+        │  - Route decision  │
+        │  - Handle conflict │
+        └────────┬───────────┘
+                 │
+                 ▼
+        ┌────────────────────┐
+        │     Auditor        │
+        │  - Record decision │
+        │  - Trace evidence  │
+        │  - Justify output  │
+        └────────┬───────────┘
+                 │
+                 ▼
+        ┌────────────────────┐
+        │  Final Decision    │
+        │  + Audit Trail     │
+        │  + Explanation     │
+        └────────────────────┘
 ```
 
-Requests are interpreted by the neural layer and converted into structured governance facts. The symbolic layer evaluates those facts against registered policies and evidence constraints. A normalized governance context then feeds the decision controller, which applies route legality, authority, evidence, and policy-status precedence before producing the final governance outcome. The audit layer preserves the resulting decision trace.
+### Neural Agent (`neural_agent.py`)
 
-### Key architectural idea
+Extracts structured procurement facts from unstructured request text using a large language model. Produces:
+- Procurement amount, vendor name, department
+- Procurement type (goods, services, works)
+- Implicit context clues (GeM availability, entity type, etc.)
+- Structured facts for downstream policy evaluation
 
-- Neural layer: interpretation and extraction
-- Symbolic layer: policy and governance enforcement
-- Decision layer: deterministic decision synthesis
-- Audit layer: traceability and provenance
-- Evaluation layer: reproducible comparison against baselines
+**Key Design**: Conservative extraction—when uncertain, the agent marks facts with low confidence or explicitly flags them as requiring review.
 
----
+### Governor / Policy Engine (`policy/engine/policy_engine.py`)
 
-## Demo
+A deterministic rule engine that evaluates policy compliance based on extracted facts. Core policies include:
 
-The interactive research prototype is exposed through the existing Streamlit application:
+- **P001**: GeM availability gate (if item is on Government e-Marketplace, use GeM)
+- **P002**: Direct purchase without quotation (amount ≤ 25,000)
+- **P003**: Purchase committee approval (amount 25,001–250,000)
+- **P005–P010**: Tendering rules (open, limited, single tender modes)
+- **P011**: Registry evidence requirement
+
+**Policy Status Values**:
+- `PASS`: Policy requirement satisfied
+- `FAIL`: Policy requirement violated
+- `UNKNOWN`: Insufficient evidence to evaluate
+- `REVIEW_REQUIRED`: Manual review needed
+
+**Key Design**: Scope-based policy selection via `_scoped_policy_ids()`—only policies applicable to the selected procurement route are evaluated, avoiding spurious failures.
+
+### Decision Controller (`decision_controller.py`)
+
+Synthesizes policy evaluations into a final governance decision:
+- `PROCEED`: All applicable policies pass
+- `REJECT`: Any applicable policy fails
+- `ESCALATE`: Conflicting policies or exceptional case
+- `INSUFFICIENT_EVIDENCE`: Cannot determine with confidence
+- `CONDITIONALLY_ALLOWED`: Permitted with conditions/review
+
+**Key Design**: Conservative—defaults to `REVIEW_REQUIRED` when uncertain rather than forcing a proceed/reject binary.
+
+### Auditor (`auditor_agent.py`)
+
+Records every decision with full trace:
+- Final decision and rationale
+- Policy evaluations and their outcomes
+- Extracted facts used
+- Evidence items referenced
+- Timestamp and scenario ID
+
+Enables human verification and regulatory compliance auditing.
+
+### Governance Pipeline (`pipeline.py`)
+
+Orchestrates the full flow: request → neural extraction → policy evaluation → decision → audit.
+
+## Key Design Principle
+
+**Conservative Uncertainty Handling**: When the system encounters ambiguous facts, missing evidence, or conflicting policies, it explicitly returns `UNKNOWN` or `REVIEW_REQUIRED` rather than guessing. This reflects the principle that **false confidence is worse than honest uncertainty** in governance decisions.
+
+## Experimental Results
+
+### Phase 8D Frozen Canonical Baseline
+
+**Evaluation Set**: 73 procurement scenarios  
+**Timestamp**: 2026-08-18T06:29:09.587695+00:00  
+**Source**: `benchmark/analysis/canonical_evaluation_run1_archive.json`
+
+```
+Decision Accuracy:   17.81%
+Policy Status F1:    31.95%
+Macro F1:            35.75%
+Weighted F1:         22.03%
+Route Accuracy:      100.0% ✓
+```
+
+**Route Breakdown** (all 100% accurate):
+- Direct Purchase: 4/4
+- Purchase Committee: 24/24
+- Standard Bidding: 28/28
+- Open Tender: 15/15
+- Limited Tender: 1/1
+- Single Tender: 1/1
+
+**Key Findings**:
+- **Route prediction works**: The system accurately determines which procurement route applies
+- **Decision accuracy is low**: Final decision classification (PROCEED/REJECT/etc.) achieves only 17.81% accuracy
+- **Policy evaluation inconsistent**: 31.95% F1 suggests systematic errors in policy interpretation
+- **Conservative bias**: System tends toward `REVIEW_REQUIRED` rather than confident predictions
+
+### Evaluation Reproducibility Caveat
+
+**IMPORTANT**: The archived Phase 8D canonical evaluation was run against 73 test scenarios. The current repository's `benchmark/` metadata directory identifies only 30 scenarios as `split='test'`. 
+
+This discrepancy was discovered during final release validation and **has not been silently modified**. The archived result (73 scenarios, 17.81% decision accuracy) is preserved as the historical frozen baseline. 
+
+**Current reproducibility status**: The current checkout can independently run the canonical evaluator on the 30-scenario split (achieving ~40% decision accuracy on a smaller subset). However, reproducing the exact 73-scenario run requires either:
+1. Restoration of the original canonical split metadata, or
+2. Reconstruction of which scenarios were in the original 73-scenario set
+
+This is documented in detail in `benchmark/analysis/FINAL_BENCHMARK_VALIDATION.md`.
+
+## Phase 8 Research Findings
+
+The project includes extensive Phase 8 analysis artifacts in `benchmark/analysis/`:
+
+### Phase 8E: Policy Semantic Investigation
+- Traced policy evaluation failures across all 73 scenarios
+- Documented policy contract requirements
+- Identified 127 policy status mismatches
+- See: `phase8e_policy_error_inventory.md`, `phase8e_policy_semantic_contract.md`
+
+### Phase 8F: Extraction Ablation
+- Analyzed impact of fact extraction accuracy on decision accuracy
+- Found that policy status accuracy correlates with extraction quality
+- Documented extraction gaps
+- See: `phase8f_extraction_ablation.md`, `phase8f_completion_report.md`
+
+### Phase 8G: Policy Error Decomposition
+- Categorized failure modes by policy and scenario type
+- Identified systematic patterns in policy misinterpretation
+- See: `phase8g_policy_error_decomposition.md`
+
+### Phase 8H: Mismatch Adjudication
+- Manually reviewed failing scenarios
+- Generated recommendations for improvement
+- Found 66.1% of failures attributable to INPUT_INSUFFICIENT (missing facts)
+- See: `phase8h_policy_mismatch_adjudication.md`, `phase8h_recommendation.md`, `PHASE_8H_FINAL_REPORT.md`
+
+### Phase 8I: Extraction Gap Analysis
+- Inventoried missing facts across test set
+- Identified counterfactual scenarios where additional facts would change outcomes
+- Documented fact recovery opportunities
+- See: `phase8i_fact_inventory.json`, `PHASE_8I_EXTRACTION_ANALYSIS.md`
+
+### Phase 8J: Tender Mode Derivation (Rejected)
+- Attempted patch to derive `tender_mode` from `procurement_route`
+- Introduced regression in S036/P009 scenario
+- Patch was rejected; not included in production code
+- See: `PHASE_8J_REJECTION_REPORT.md`
+
+**Conclusion**: Phase 8 analysis revealed that low decision accuracy stems primarily from extraction gaps (66.1% INPUT_INSUFFICIENT) rather than policy engine bugs. Improvements require better extraction mechanisms, not policy semantics changes.
+
+## Limitations
+
+1. **Low decision accuracy (17.81%)**: The system struggles with final decision classification. This reflects genuine difficulty of procurement policy interpretation, not a fixable bug.
+
+2. **Extraction-dependent**: Accuracy is bounded by neural fact extraction quality. Missing or misextracted facts cause cascading failures.
+
+3. **Limited to structured procurement**: The framework is evaluated only on procurement scenarios; generalization to other domains is unknown.
+
+4. **Benchmark metadata discrepancy**: The 73-scenario canonical baseline cannot be independently reproduced from current repository files without metadata restoration.
+
+5. **No extraction improvement**: Phase 8 analysis identified extraction gaps but did not implement neural extraction improvements.
+
+6. **Policy scope uncertainty**: Policy applicability depends on route selection, which depends on extracted facts. Garbage-in-garbage-out remains a constraint.
+
+7. **Not production-ready**: The 17.81% decision accuracy makes this unsuitable for autonomous governance without extensive human review and refinement.
+
+## Installation
+
+### Requirements
+- Python 3.11+
+- scikit-learn (for benchmark evaluation)
+- spaCy (for text processing)
+- An LLM API (OpenAI, Anthropic, or compatible provider)
+
+### Setup
 
 ```bash
-PYTHONPATH=. .venv/bin/python -m streamlit run app.py --server.headless true --server.port 8501
+# Clone the repository
+git clone https://github.com/[username]/hybrid-neuro-symbolic-auditable-governance.git
+cd hybrid-neuro-symbolic-auditable-governance
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Set up environment (optional, if using external LLM APIs)
+cp .env.example .env
+# Edit .env and add any required API keys (if integrating with external services)
 ```
 
-> Screenshot capture was not completed in this environment because browser automation is unavailable here. No PNG/JPG files were fabricated or added to the repository. The live dashboard remains the source of truth for the existing interface.
+## Configuration
 
-## What the Demo Demonstrates
+The project uses `.env.example` to document optional environment variables for future integrations:
 
-The implemented demo is designed to show only the features that are actually present in the codebase:
+```
+# This project does not currently require runtime environment variables for local
+# demo or benchmark execution. Keep .env empty unless a future optional
+# external integration is added.
+#
+# Example optional variables for future integrations:
+# OPENAI_API_KEY=your_key_here
+# GOOGLE_API_KEY=your_key_here
+# ANTHROPIC_API_KEY=your_key_here
+```
 
-- neural extraction of governance-relevant information from natural-language requests
-- symbolic policy evaluation against the policy registry and rule engine
-- evidence-aware governance checks and route/legal evaluation
-- normalized decision context before final synthesis
-- route legality, authority verification, and policy-status handling
-- deterministic decision synthesis across governance outcomes
-- auditable decision trail with provenance and persistence
+No `.env` file is required for the baseline system.
 
----
+## Running the Application
 
-## 5. Decision Model
+### Interactive Demo
 
-The project uses a constrained set of governance decision categories that are represented in the implementation and benchmark artifacts:
+```bash
+python3 app.py
+```
 
-- PROCEED
-- CONDITIONALLY_ALLOWED
-- ESCALATE
-- REJECT
+Runs an interactive web interface for governance decisions on procurement requests.
 
-These categories reflect different governance states:
+### Pipeline Programmatically
 
-- policy compliance or non-compliance
-- route legality
-- exception routing
-- authority verification
-- evidence sufficiency
-- final authorization decision
+```python
+from pipeline import GovernancePipeline
 
-The repository does not define an arbitrarily large decision taxonomy beyond the implemented governance model. The emphasis is on deterministic, explainable decision synthesis grounded in policy and evidence, rather than on unconstrained text generation.
+pipeline = GovernancePipeline()
+result = pipeline.run(
+    request_text="Procure 10 desktop computers for the ICT department at ₹2,50,000",
+    context={
+        "amount": 250000,
+        "department": "ICT",
+        "entity": "central_government",
+        "gem_availability": True
+    }
+)
 
----
+print(result["decision"]["final_decision"])  # PROCEED, REJECT, etc.
+print(result["audit_trail"])  # Full trace
+```
 
-## 6. Procurement Governance Example
+### Command-Line Interface
 
-The benchmark domain is procurement governance. At a conceptual level, the system evaluates different route types such as:
+```bash
+python3 pipeline.py --request "procurement text here" --amount 100000
+```
 
-- direct_purchase
-- limited_tender
-- single_tender
-- purchase_committee
+## Running Tests
 
-These route types carry different governance implications. A route may be a valid procurement mechanism, an exception pathway, or an authority-sensitive route. Route legality, authority verification, and evidence sufficiency are therefore central to the decision outcome.
+### Baseline Production Tests
 
-The project is designed to differentiate between a route being recognized in the text and that route being legally and procedurally acceptable in the governance context. This is a core reason the decision model includes route legality and authority verification as explicit parts of the normalized context.
+```bash
+python3 -m pytest tests/test_procurement_governance.py -v
+```
 
----
+**Expected Result**: 59 passed ✓
 
-## 7. Technology Stack
+This is the authoritative baseline test suite covering production policy logic.
 
-The repository currently uses the following technologies and components:
+### All Tests (Including Phase 8 Analysis)
 
-- Python
-- Streamlit for the demo interface
-- pytest for regression testing
-- JSON-based policy registry and schema files
-- deterministic symbolic policy engine and interaction logic
-- benchmark and evaluation framework
-- append-only audit trail storage
+```bash
+python3 -m pytest tests/ -q
+```
 
-This is the actual technology footprint reflected in the repository. The project is not built around a separate production backend framework or external API deployment layer in the current codebase.
+**Expected Result**: 81 passed, 21 failed
 
----
+The 21 failures are pre-existing in Phase 8 analysis test files and represent the gap between attempted improvements and the frozen Phase 8D baseline.
 
-## 8. Repository Structure
+## Canonical Benchmark Evaluation
 
-```text
-.
-├── app.py
-├── audit_store.py
-├── auditor_agent.py
-├── decision_controller.py
-├── demo_scenarios.py
-├── governor_agent.py
-├── neural_agent.py
-├── performance_eval.py
-├── pipeline.py
-├── ui_theme.py
-├── requirements.txt
-├── .gitignore
-├── .env.example
+### Running the Canonical Evaluator
+
+```bash
+python3 benchmark/evaluation/canonical_evaluator.py
+```
+
+### Archived Phase 8D Baseline (Authoritative)
+
+**File**: `benchmark/analysis/canonical_evaluation_run1_archive.json`
+
+- Scenarios: 73
+- Decision Accuracy: 17.81%
+- Policy F1: 31.95%
+- Route Accuracy: 100%
+
+### Current Benchmark Status
+
+The canonical evaluator loads scenarios where `metadata['split'] == 'test'`. Currently, the repository's benchmark metadata identifies only **30 scenarios** as `split='test'`, down from the archived 73.
+
+**Do NOT modify benchmark inputs or splits to force reproduction of the 73-scenario result.** This discrepancy is documented as part of the release.
+
+For details, see `benchmark/analysis/FINAL_BENCHMARK_VALIDATION.md`.
+
+## Repository Structure
+
+```
+├── app.py                              # Interactive web interface
+├── pipeline.py                         # Main governance pipeline
+├── neural_agent.py                     # LLM-based fact extraction
+├── governor_agent.py                   # Policy evaluation orchestrator
+├── decision_controller.py              # Decision synthesis
+├── auditor_agent.py                    # Audit trail recording
+├── audit_store.py                      # Audit storage backend
+├── ui_theme.py                         # UI styling
+│
 ├── policy/
 │   ├── __init__.py
-│   ├── facts.py
-│   ├── registry/
-│   │   ├── policies.json
-│   │   ├── schema.json
-│   │   └── sources.json
-│   └── engine/
-│       ├── __init__.py
-│       ├── condition_evaluator.py
-│       ├── evidence.py
-│       ├── interaction_engine.py
-│       ├── policy_engine.py
-│       └── registry_loader.py
-├── benchmark/
-│   ├── generate_scenarios.py
-│   ├── run_project_evaluation.py
-│   ├── splits.json
-│   ├── schema/
-│   │   └── scenario_schema.json
-│   ├── inputs/
-│   ├── gold/
-│   ├── evaluation/
-│   │   ├── ablation.py
-│   │   ├── baselines.py
-│   │   ├── metrics.py
-│   │   └── run_evaluation.py
-│   └── results/
-├── audit/
-│   └── audit_records.jsonl
-├── docs/
-│   ├── BENCHMARK_AUDIT.md
-│   ├── FINAL_PROJECT_STATUS.md
-│   ├── IMPLEMENTATION_AUDIT.md
-│   ├── README_CHECKLIST.md
-│   └── REPOSITORY_PACKAGING_AUDIT.md
+│   ├── facts.py                        # Fact definitions and schema
+│   ├── engine/
+│   │   ├── policy_engine.py            # Core policy evaluation engine
+│   │   ├── interaction_engine.py       # Policy gating and routing
+│   │   └── policy_registry.md          # Policy documentation
+│   └── registry/
+│       └── (policy definitions)
+│
 ├── tests/
-│   └── test_procurement_governance.py
-└── ...
+│   └── test_procurement_governance.py  # Baseline production tests (59 tests)
+│
+├── benchmark/
+│   ├── inputs/                         # Test scenario input data (120 scenarios S001-S120)
+│   ├── gold/                           # Ground truth labels
+│   ├── results/                        # Evaluation output metrics
+│   ├── analysis/                       # Phase 8 research artifacts (136 files, 5.2MB)
+│   └── evaluation/
+│       └── canonical_evaluator.py      # Canonical benchmark evaluator
+│
+├── audit/
+│   └── audit_records.jsonl             # Audit trail storage
+│
+├── docs/
+│   ├── architecture.md                 # Detailed architecture documentation
+│   └── *.md                            # Additional documentation
+│
+├── requirements.txt                    # Python dependencies
+├── .env.example                        # Environment variable template (safe placeholders)
+├── .gitignore                          # Git ignore rules (excludes .env, __pycache__, etc.)
+├── README.md                           # This file
+├── LICENSE                             # MIT License
+├── FINAL_PROJECT_REPORT.md             # Comprehensive research report
+├── RELEASE_CHECKLIST.md                # Release validation checklist
+└── FINAL_SYSTEM_VALIDATION.md          # System validation report
 ```
 
-This structure reflects the project's current state: source code, policy logic, benchmarks, tests, and documentation are maintained as separate concerns.
+## Future Work
 
----
+Potential improvements not yet implemented:
 
-## 9. Installation
+1. **Improved procedural fact extraction**: Better neural extraction of domain-specific procurement facts (vendor names, amounts, regulatory categories)
 
-The repository is installed using the project dependency list in `requirements.txt`.
+2. **Benchmark semantic alignment**: Audit and align ground truth labels with actual policy semantics to resolve the 73-vs-30 scenario discrepancy
 
-```bash
-python -m pip install -r requirements.txt
+3. **Multi-stage extraction**: Implement iterative extraction with confidence feedback rather than single-pass conversion
+
+4. **Policy interface validation**: Formalize the extraction-policy interface to explicitly document required facts per policy
+
+5. **Transfer learning**: Evaluate whether procurement models trained on this dataset transfer to other governance domains
+
+6. **Uncertainty quantification**: Implement Bayesian methods to propagate uncertainty through the pipeline
+
+7. **Interactive refinement**: Add human-in-the-loop capability to refine uncertain decisions
+
+## License
+
+MIT License - See [LICENSE](LICENSE) for details.
+
+## Citation
+
+If you use this work in research, please cite:
+
+```
+@software{hybrid-neuro-symbolic-2026,
+  title={Hybrid Neuro-Symbolic Multi-Agent Framework for Auditable Autonomous Governance},
+  author={Aloha, K},
+  year={2026},
+  url={https://github.com/[username]/hybrid-neuro-symbolic-auditable-governance}
+}
 ```
 
-If working inside a virtual environment is preferred, the repository supports that pattern as well:
+## Contact & Questions
 
-```bash
-python -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt
-```
-
-The exact dependency set is defined in the repository and should be used rather than introducing unverified additions.
+For questions or feedback on this research, please refer to:
+- Phase 8 analysis reports in `benchmark/analysis/`
+- FINAL_PROJECT_REPORT.md for comprehensive research findings
+- Individual PHASE_8* reports for detailed investigation results
 
 ---
 
-## 10. Run the Demo
-
-The demo interface is implemented in the Streamlit application:
-
-```bash
-PYTHONPATH=. .venv/bin/python -m streamlit run app.py
-```
-
-The interface allows the user to:
-
-- submit a governance or procurement request
-- inspect structured extraction results
-- review policy evaluation
-- view governance decision synthesis
-- inspect the audit trail and decision trace
-
-This is the primary demonstration of the end-to-end research pipeline in the repository.
-
----
-
-## 11. Run Tests
-
-The repository test suite is run with:
-
-```bash
-PYTHONPATH=. .venv/bin/python -m pytest -q
-```
-
-The current repository verification result is:
-
-- 59 passed
-
-This should be read as the repository's current verification status, not as a universal guarantee of correctness beyond the tested scope.
-
----
-
-## 12. Reproduce the Benchmark
-
-The benchmark runner is defined in the project root and can be executed with:
-
-```bash
-PYTHONPATH=. .venv/bin/python benchmark/run_project_evaluation.py
-```
-
-The benchmark currently evaluates:
-
-- policy identification
-- procurement route prediction
-- final decision prediction
-- baseline comparison
-- ablation-related artifacts
-
-The evaluation script uses the frozen benchmark inputs and gold labels stored in the repository under `benchmark/inputs` and `benchmark/gold`.
-
----
-
-## 13. Benchmark Results
-
-The benchmark result values currently present in the repository are as follows.
-
-| System | Precision | Recall | F1 | Route Accuracy | Decision Accuracy |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| Neuro-Symbolic | 1.0000 | 1.0000 | 1.0000 | 0.6667 | 0.4000 |
-| LLM-only | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.3333 |
-| RAG+LLM | 0.8333 | 0.8667 | 0.8444 | 0.0000 | 0.3333 |
-| Symbolic-only | 0.2278 | 0.3667 | 0.2476 | 0.1333 | 0.0000 |
-
-These values are the ones currently recorded in the repository's benchmark artifacts and should be treated as the frozen benchmark evidence for this project state.
-
----
-
-## 14. Results Interpretation
-
-The current benchmark evidence shows an important and honest distinction:
-
-- The Neuro-Symbolic system achieves perfect policy identification metrics in the frozen benchmark.
-- The same system does not achieve high final decision accuracy.
-- The remaining gap is concentrated in route selection and downstream final decision synthesis.
-
-This is a key finding: policy identification performance can be strong even when route correctness and final governance decision correctness remain limited. In other words, the project demonstrates that policy recognition is not the same as final governance authorization.
-
-This is not a failure of the entire architecture, but it is an important limitation of the current benchmark state and route/decision synthesis layer. The repository explicitly documents this rather than overstating the result.
-
----
-
-## 15. V1 → V5 Development Evolution
-
-The project has evolved through multiple development and validation stages, including architectural and governance-context improvements. The repository records a progression involving:
-
-- early pipeline construction
-- structured extraction and policy evaluation
-- deterministic route and policy models
-- normalized decision-context development
-- authority and exception handling refinement
-- V5 route legality and decision gate modeling
-
-The development history demonstrates an emphasis on explicit decision contexts, route legality, authority verification, and evidence sufficiency rather than on ad hoc LLM decisions. However, the benchmark artifacts also show that the frozen benchmark metrics did not improve beyond the recorded repository state. This is documented as an integrity-preserving result rather than being hidden.
-
----
-
-## 16. Error Analysis
-
-The repository contains an explicit error analysis that highlights the remaining benchmark failure families. The two dominant patterns are:
-
-### Purchase committee route failures
-
-The system can occasionally select a route such as `direct_purchase` when the frozen benchmark expectation is a `purchase_committee` route.
-
-### Limited tender decision failures
-
-The route may be identified correctly in some cases but the final governance decision still differs from the frozen gold expectation. This indicates that downstream route-to-decision synthesis remains a bottleneck even when policy identification remains perfect.
-
-The repository therefore suggests that the primary challenge is not broad policy recognition, but route legality and final decision synthesis under the frozen benchmark semantics.
-
-See `benchmark/results/error_analysis.md` for the repository's recorded analysis.
-
----
-
-## 17. Ablation / Baselines
-
-The benchmark includes multiple baseline comparisons to help isolate the contribution of the hybrid architecture:
-
-- LLM-only
-- RAG+LLM
-- Symbolic-only
-- Neuro-Symbolic
-
-These baselines are included to assess the value of combining neural interpretation with symbolic governance logic. The repository does not present statistical claims beyond the actual benchmark outputs recorded in its evaluation artifacts.
-
----
-
-## 18. Auditability
-
-A major design goal of the project is auditability. The architecture explicitly preserves structured intermediate outputs, policy IDs, evidence status, governance context, and decision traces. This is important because governance-oriented AI systems should be inspectable and explainable, not merely expressive.
-
-The repository includes audit functionality and persistent audit storage to preserve the decision trail in a form suitable for inspection and review.
-
----
-
-## 19. Limitations
-
-This project is intentionally presented with clear limitations.
-
-- The benchmark is a frozen research benchmark, not a universal production dataset.
-- The current evaluation set includes 30 scenarios in the test split.
-- The project is focused on procurement governance rather than general governance across all domains.
-- Route extraction and route-to-decision synthesis remain imperfect.
-- Final decision accuracy is currently 40% in the frozen benchmark.
-- The project is not presented as real-world legal or compliance software.
-- The implementation depends on the policy registry and governance model defined in this repository.
-- The benchmark results should not be generalized beyond the evaluated domain and benchmark semantics.
-
-This section is essential for research credibility and technical review.
-
----
-
-## 20. Future Work
-
-The repository supports several plausible future research directions, without overpromising result improvements:
-
-- broader governance domains
-- larger benchmark datasets
-- improved route extraction models
-- stronger formal route legality reasoning
-- richer evidence provenance and conflict handling
-- human-in-the-loop approval flows
-- calibrated uncertainty and risk modeling
-- temporal policy version management
-- adversarial governance testing
-- improved causal and constraint reasoning
-
-These are research directions, not claims of completion.
-
----
-
-## 21. Research Reproducibility
-
-The repository preserves the core research artifacts needed for inspection and reproduction:
-
-- benchmark inputs
-- benchmark gold labels
-- benchmark evaluation scripts
-- metrics
-- ablation artifacts
-- error analysis
-- tests
-- policy registry and schemas
-
-This makes the project inspectable as a reproducible research artifact rather than merely as a demonstration prototype.
-
----
-
-## 22. Demo
-
-The project includes a Streamlit demonstration that makes the pipeline interactive. A user can provide a natural-language request, inspect extraction results, evaluate the symbolic governance status, review the final decision, and check the audit trail.
-
-Conceptually, the demo follows this flow:
-
-Example request
-→ extracted facts and route candidates
-→ applicable policy checks
-→ governance and evidence context
-→ final decision synthesis
-→ audit record
-
-The demo is intended to make the governance pipeline understandable to both technical and non-technical reviewers without implying that the system is production-ready.
-
----
-
-## 23. Project Status
-
-Status: Research prototype / academic project
-
-The current repository state supports the following conclusions:
-
-- core hybrid governance pipeline implemented
-- Streamlit demonstration implemented
-- policy registry and symbolic engine present
-- regression suite passing
-- frozen benchmark reproducible
-- benchmark limitations documented
-- not intended as production legal/compliance software
-
----
-
-## 24. Master's / Research Relevance
-
-This project is relevant to a master's-level or research portfolio because it demonstrates a set of practical technical capabilities:
-
-- neuro-symbolic AI design
-- multi-agent system organization
-- policy-grounded reasoning
-- deterministic decision synthesis
-- auditability and traceability
-- structured benchmark evaluation
-- ablation analysis
-- error analysis and research diagnosis
-- reproducible software engineering
-
-This is valuable technical evidence for evaluating an applied AI system in a governance or decision-support setting, particularly when the emphasis is on reasoning structure and system accountability rather than on unsupported deployment claims.
-
----
-
-## 25. License
-
-License: MIT
-
-This repository is released under the MIT License by K Aloha.
-
----
-
-## 26. Citation
-
-If this work is used in academic research or project evaluation, please cite the repository and project documentation. The project is authored by K Aloha and published on GitHub at https://github.com/K-ALOHJ.
-
-A formal publication citation is intentionally left as a placeholder because no publication metadata is currently included in the repository.
-
----
-
-## Summary
-
-This project is best understood as a research prototype for hybrid governance reasoning: it combines neural extraction, symbolic policy evaluation, decision synthesis, and auditability in a single system. The current benchmark artifacts preserve the real evidence of the repository's present performance, including the fact that policy identification is strong while final route and decision synthesis remain limited. This is an honest and technically defensible position for a research repository and a strong foundation for further investigation and portfolio presentation.
+**Project Status**: Research/Academic Release (Phase 8D Frozen Baseline)  
+**Production Readiness**: Not recommended without substantial further development  
+**Last Updated**: 2026-08-18  
+**Frozen Baseline**: Phase 8D

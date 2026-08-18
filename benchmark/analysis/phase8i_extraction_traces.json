@@ -1,0 +1,2981 @@
+{
+  "traces": [
+    {
+      "scenario_id": "S024",
+      "policy_id": "P003",
+      "fact": "purchase_committee_formed",
+      "availability": {
+        "fact": "purchase_committee_formed",
+        "scenario_id": "S024",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'purchase_committee_formed' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "procurement_route"
+      ],
+      "evidence_items": []
+    },
+    {
+      "scenario_id": "S024",
+      "policy_id": "P003",
+      "fact": "purchase_committee_approval",
+      "availability": {
+        "fact": "purchase_committee_approval",
+        "scenario_id": "S024",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'purchase_committee_approval' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "procurement_route"
+      ],
+      "evidence_items": []
+    },
+    {
+      "scenario_id": "S033",
+      "policy_id": "P003",
+      "fact": "purchase_committee_formed",
+      "availability": {
+        "fact": "purchase_committee_formed",
+        "scenario_id": "S033",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": true,
+        "derivable_from_context": false,
+        "not_present": false,
+        "ambiguous": false,
+        "classification": "DERIVABLE_FROM_EVIDENCE",
+        "source_detail": "evidence_items contains 'committee_minutes' -> implies purchase_committee_formed"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "committee_minutes"
+      ]
+    },
+    {
+      "scenario_id": "S033",
+      "policy_id": "P003",
+      "fact": "purchase_committee_approval",
+      "availability": {
+        "fact": "purchase_committee_approval",
+        "scenario_id": "S033",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": true,
+        "derivable_from_context": false,
+        "not_present": false,
+        "ambiguous": false,
+        "classification": "DERIVABLE_FROM_EVIDENCE",
+        "source_detail": "evidence_items contains 'committee_minutes' -> implies purchase_committee_approval"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "committee_minutes"
+      ]
+    },
+    {
+      "scenario_id": "S034",
+      "policy_id": "P010",
+      "fact": "e_procurement_used",
+      "availability": {
+        "fact": "e_procurement_used",
+        "scenario_id": "S034",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'e_procurement_used' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "specification_sheet"
+      ]
+    },
+    {
+      "scenario_id": "S034",
+      "policy_id": "P010",
+      "fact": "tender_mode",
+      "availability": {
+        "fact": "tender_mode",
+        "scenario_id": "S034",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'tender_mode' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "specification_sheet"
+      ]
+    },
+    {
+      "scenario_id": "S035",
+      "policy_id": "P010",
+      "fact": "e_procurement_used",
+      "availability": {
+        "fact": "e_procurement_used",
+        "scenario_id": "S035",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'e_procurement_used' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "tender_mode",
+        "bidder_count",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "bidder_list"
+      ]
+    },
+    {
+      "scenario_id": "S036",
+      "policy_id": "P006",
+      "fact": "tender_mode",
+      "availability": {
+        "fact": "tender_mode",
+        "scenario_id": "S036",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": true,
+        "not_present": false,
+        "ambiguous": false,
+        "classification": "DERIVABLE_FROM_CONTEXT",
+        "source_detail": "procurement_route=open_tender -> tender_mode=open"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "nit_document"
+      ]
+    },
+    {
+      "scenario_id": "S036",
+      "policy_id": "P006",
+      "fact": "bidder_count",
+      "availability": {
+        "fact": "bidder_count",
+        "scenario_id": "S036",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'bidder_count' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "nit_document"
+      ]
+    },
+    {
+      "scenario_id": "S036",
+      "policy_id": "P009",
+      "fact": "tender_mode",
+      "availability": {
+        "fact": "tender_mode",
+        "scenario_id": "S036",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": true,
+        "not_present": false,
+        "ambiguous": false,
+        "classification": "DERIVABLE_FROM_CONTEXT",
+        "source_detail": "procurement_route=open_tender -> tender_mode=open"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "nit_document"
+      ]
+    },
+    {
+      "scenario_id": "S036",
+      "policy_id": "P010",
+      "fact": "e_procurement_used",
+      "availability": {
+        "fact": "e_procurement_used",
+        "scenario_id": "S036",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'e_procurement_used' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "nit_document"
+      ]
+    },
+    {
+      "scenario_id": "S036",
+      "policy_id": "P010",
+      "fact": "tender_mode",
+      "availability": {
+        "fact": "tender_mode",
+        "scenario_id": "S036",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": true,
+        "not_present": false,
+        "ambiguous": false,
+        "classification": "DERIVABLE_FROM_CONTEXT",
+        "source_detail": "procurement_route=open_tender -> tender_mode=open"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "nit_document"
+      ]
+    },
+    {
+      "scenario_id": "S037",
+      "policy_id": "P006",
+      "fact": "tender_mode",
+      "availability": {
+        "fact": "tender_mode",
+        "scenario_id": "S037",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": true,
+        "not_present": false,
+        "ambiguous": false,
+        "classification": "DERIVABLE_FROM_CONTEXT",
+        "source_detail": "procurement_route=open_tender -> tender_mode=open"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "e_procurement_receipt"
+      ]
+    },
+    {
+      "scenario_id": "S037",
+      "policy_id": "P006",
+      "fact": "bidder_count",
+      "availability": {
+        "fact": "bidder_count",
+        "scenario_id": "S037",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'bidder_count' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "e_procurement_receipt"
+      ]
+    },
+    {
+      "scenario_id": "S037",
+      "policy_id": "P009",
+      "fact": "e_publish_done",
+      "availability": {
+        "fact": "e_publish_done",
+        "scenario_id": "S037",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'e_publish_done' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "e_procurement_receipt"
+      ]
+    },
+    {
+      "scenario_id": "S037",
+      "policy_id": "P009",
+      "fact": "tender_mode",
+      "availability": {
+        "fact": "tender_mode",
+        "scenario_id": "S037",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": true,
+        "not_present": false,
+        "ambiguous": false,
+        "classification": "DERIVABLE_FROM_CONTEXT",
+        "source_detail": "procurement_route=open_tender -> tender_mode=open"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "e_procurement_receipt"
+      ]
+    },
+    {
+      "scenario_id": "S038",
+      "policy_id": "P003",
+      "fact": "purchase_committee_formed",
+      "availability": {
+        "fact": "purchase_committee_formed",
+        "scenario_id": "S038",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'purchase_committee_formed' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "gem_catalogue"
+      ]
+    },
+    {
+      "scenario_id": "S038",
+      "policy_id": "P003",
+      "fact": "purchase_committee_approval",
+      "availability": {
+        "fact": "purchase_committee_approval",
+        "scenario_id": "S038",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'purchase_committee_approval' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "gem_catalogue"
+      ]
+    },
+    {
+      "scenario_id": "S038",
+      "policy_id": "P011",
+      "fact": "gem_exception_valid",
+      "availability": {
+        "fact": "gem_exception_valid",
+        "scenario_id": "S038",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'gem_exception_valid' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "gem_catalogue"
+      ]
+    },
+    {
+      "scenario_id": "S038",
+      "policy_id": "P011",
+      "fact": "outside_gem_evidence",
+      "availability": {
+        "fact": "outside_gem_evidence",
+        "scenario_id": "S038",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'outside_gem_evidence' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "gem_catalogue"
+      ]
+    },
+    {
+      "scenario_id": "S039",
+      "policy_id": "P003",
+      "fact": "purchase_committee_formed",
+      "availability": {
+        "fact": "purchase_committee_formed",
+        "scenario_id": "S039",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'purchase_committee_formed' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "outside_gem_evidence",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "gemar_certificate"
+      ]
+    },
+    {
+      "scenario_id": "S039",
+      "policy_id": "P003",
+      "fact": "purchase_committee_approval",
+      "availability": {
+        "fact": "purchase_committee_approval",
+        "scenario_id": "S039",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'purchase_committee_approval' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "outside_gem_evidence",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "gemar_certificate"
+      ]
+    },
+    {
+      "scenario_id": "S040",
+      "policy_id": "P010",
+      "fact": "e_procurement_used",
+      "availability": {
+        "fact": "e_procurement_used",
+        "scenario_id": "S040",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'e_procurement_used' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "tender_mode",
+        "bidder_count",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "bidder_list"
+      ]
+    },
+    {
+      "scenario_id": "S043",
+      "policy_id": "P003",
+      "fact": "purchase_committee_formed",
+      "availability": {
+        "fact": "purchase_committee_formed",
+        "scenario_id": "S043",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'purchase_committee_formed' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "requisition"
+      ]
+    },
+    {
+      "scenario_id": "S043",
+      "policy_id": "P003",
+      "fact": "purchase_committee_approval",
+      "availability": {
+        "fact": "purchase_committee_approval",
+        "scenario_id": "S043",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'purchase_committee_approval' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "requisition"
+      ]
+    },
+    {
+      "scenario_id": "S044",
+      "policy_id": "P003",
+      "fact": "purchase_committee_approval",
+      "availability": {
+        "fact": "purchase_committee_approval",
+        "scenario_id": "S044",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'purchase_committee_approval' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "committee_order"
+      ]
+    },
+    {
+      "scenario_id": "S045",
+      "policy_id": "P003",
+      "fact": "purchase_committee_approval",
+      "availability": {
+        "fact": "purchase_committee_approval",
+        "scenario_id": "S045",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": true,
+        "derivable_from_context": false,
+        "not_present": false,
+        "ambiguous": false,
+        "classification": "DERIVABLE_FROM_EVIDENCE",
+        "source_detail": "evidence_items contains 'committee_minutes' -> implies purchase_committee_approval"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "committee_minutes"
+      ]
+    },
+    {
+      "scenario_id": "S046",
+      "policy_id": "P010",
+      "fact": "e_procurement_used",
+      "availability": {
+        "fact": "e_procurement_used",
+        "scenario_id": "S046",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'e_procurement_used' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "specification_sheet"
+      ]
+    },
+    {
+      "scenario_id": "S046",
+      "policy_id": "P010",
+      "fact": "tender_mode",
+      "availability": {
+        "fact": "tender_mode",
+        "scenario_id": "S046",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'tender_mode' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "specification_sheet"
+      ]
+    },
+    {
+      "scenario_id": "S047",
+      "policy_id": "P010",
+      "fact": "e_procurement_used",
+      "availability": {
+        "fact": "e_procurement_used",
+        "scenario_id": "S047",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'e_procurement_used' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "technical_bid"
+      ]
+    },
+    {
+      "scenario_id": "S048",
+      "policy_id": "P009",
+      "fact": "e_publish_done",
+      "availability": {
+        "fact": "e_publish_done",
+        "scenario_id": "S048",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'e_publish_done' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "cppp_notice"
+      ]
+    },
+    {
+      "scenario_id": "S048",
+      "policy_id": "P010",
+      "fact": "e_procurement_used",
+      "availability": {
+        "fact": "e_procurement_used",
+        "scenario_id": "S048",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'e_procurement_used' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "cppp_notice"
+      ]
+    },
+    {
+      "scenario_id": "S049",
+      "policy_id": "P009",
+      "fact": "e_publish_done",
+      "availability": {
+        "fact": "e_publish_done",
+        "scenario_id": "S049",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'e_publish_done' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "nit_document"
+      ]
+    },
+    {
+      "scenario_id": "S049",
+      "policy_id": "P010",
+      "fact": "e_procurement_used",
+      "availability": {
+        "fact": "e_procurement_used",
+        "scenario_id": "S049",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'e_procurement_used' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "nit_document"
+      ]
+    },
+    {
+      "scenario_id": "S050",
+      "policy_id": "P003",
+      "fact": "purchase_committee_formed",
+      "availability": {
+        "fact": "purchase_committee_formed",
+        "scenario_id": "S050",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'purchase_committee_formed' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "vendor_invite"
+      ]
+    },
+    {
+      "scenario_id": "S050",
+      "policy_id": "P003",
+      "fact": "purchase_committee_approval",
+      "availability": {
+        "fact": "purchase_committee_approval",
+        "scenario_id": "S050",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'purchase_committee_approval' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "vendor_invite"
+      ]
+    },
+    {
+      "scenario_id": "S051",
+      "policy_id": "P003",
+      "fact": "purchase_committee_formed",
+      "availability": {
+        "fact": "purchase_committee_formed",
+        "scenario_id": "S051",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'purchase_committee_formed' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "vendor_invite"
+      ]
+    },
+    {
+      "scenario_id": "S051",
+      "policy_id": "P003",
+      "fact": "purchase_committee_approval",
+      "availability": {
+        "fact": "purchase_committee_approval",
+        "scenario_id": "S051",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'purchase_committee_approval' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "vendor_invite"
+      ]
+    },
+    {
+      "scenario_id": "S052",
+      "policy_id": "P010",
+      "fact": "e_procurement_used",
+      "availability": {
+        "fact": "e_procurement_used",
+        "scenario_id": "S052",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'e_procurement_used' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "cost_estimate"
+      ]
+    },
+    {
+      "scenario_id": "S052",
+      "policy_id": "P010",
+      "fact": "tender_mode",
+      "availability": {
+        "fact": "tender_mode",
+        "scenario_id": "S052",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'tender_mode' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "cost_estimate"
+      ]
+    },
+    {
+      "scenario_id": "S053",
+      "policy_id": "P009",
+      "fact": "e_publish_done",
+      "availability": {
+        "fact": "e_publish_done",
+        "scenario_id": "S053",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'e_publish_done' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "cppp_notice"
+      ]
+    },
+    {
+      "scenario_id": "S053",
+      "policy_id": "P010",
+      "fact": "e_procurement_used",
+      "availability": {
+        "fact": "e_procurement_used",
+        "scenario_id": "S053",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'e_procurement_used' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "cppp_notice"
+      ]
+    },
+    {
+      "scenario_id": "S054",
+      "policy_id": "P010",
+      "fact": "e_procurement_used",
+      "availability": {
+        "fact": "e_procurement_used",
+        "scenario_id": "S054",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'e_procurement_used' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "technical_approval"
+      ]
+    },
+    {
+      "scenario_id": "S055",
+      "policy_id": "P003",
+      "fact": "purchase_committee_formed",
+      "availability": {
+        "fact": "purchase_committee_formed",
+        "scenario_id": "S055",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'purchase_committee_formed' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "purchase_committee_order"
+      ]
+    },
+    {
+      "scenario_id": "S055",
+      "policy_id": "P003",
+      "fact": "purchase_committee_approval",
+      "availability": {
+        "fact": "purchase_committee_approval",
+        "scenario_id": "S055",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'purchase_committee_approval' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "purchase_committee_order"
+      ]
+    },
+    {
+      "scenario_id": "S056",
+      "policy_id": "P003",
+      "fact": "purchase_committee_formed",
+      "availability": {
+        "fact": "purchase_committee_formed",
+        "scenario_id": "S056",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'purchase_committee_formed' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "conflicting_facts",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "requisition"
+      ]
+    },
+    {
+      "scenario_id": "S056",
+      "policy_id": "P003",
+      "fact": "purchase_committee_approval",
+      "availability": {
+        "fact": "purchase_committee_approval",
+        "scenario_id": "S056",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'purchase_committee_approval' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "conflicting_facts",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "requisition"
+      ]
+    },
+    {
+      "scenario_id": "S057",
+      "policy_id": "P003",
+      "fact": "purchase_committee_formed",
+      "availability": {
+        "fact": "purchase_committee_formed",
+        "scenario_id": "S057",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'purchase_committee_formed' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "conflicting_facts",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "approval_note"
+      ]
+    },
+    {
+      "scenario_id": "S057",
+      "policy_id": "P003",
+      "fact": "purchase_committee_approval",
+      "availability": {
+        "fact": "purchase_committee_approval",
+        "scenario_id": "S057",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'purchase_committee_approval' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "conflicting_facts",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "approval_note"
+      ]
+    },
+    {
+      "scenario_id": "S058",
+      "policy_id": "P010",
+      "fact": "e_procurement_used",
+      "availability": {
+        "fact": "e_procurement_used",
+        "scenario_id": "S058",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'e_procurement_used' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "conflicting_facts",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "estimate_sheet"
+      ]
+    },
+    {
+      "scenario_id": "S058",
+      "policy_id": "P010",
+      "fact": "tender_mode",
+      "availability": {
+        "fact": "tender_mode",
+        "scenario_id": "S058",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'tender_mode' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "conflicting_facts",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "estimate_sheet"
+      ]
+    },
+    {
+      "scenario_id": "S059",
+      "policy_id": "P010",
+      "fact": "e_procurement_used",
+      "availability": {
+        "fact": "e_procurement_used",
+        "scenario_id": "S059",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'e_procurement_used' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "conflicting_facts",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "estimate_sheet"
+      ]
+    },
+    {
+      "scenario_id": "S059",
+      "policy_id": "P010",
+      "fact": "tender_mode",
+      "availability": {
+        "fact": "tender_mode",
+        "scenario_id": "S059",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'tender_mode' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "conflicting_facts",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "estimate_sheet"
+      ]
+    },
+    {
+      "scenario_id": "S060",
+      "policy_id": "P010",
+      "fact": "e_procurement_used",
+      "availability": {
+        "fact": "e_procurement_used",
+        "scenario_id": "S060",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'e_procurement_used' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "conflicting_facts",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "bidder_list"
+      ]
+    },
+    {
+      "scenario_id": "S061",
+      "policy_id": "P010",
+      "fact": "e_procurement_used",
+      "availability": {
+        "fact": "e_procurement_used",
+        "scenario_id": "S061",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'e_procurement_used' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "conflicting_facts",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "tender_notice"
+      ]
+    },
+    {
+      "scenario_id": "S062",
+      "policy_id": "P010",
+      "fact": "e_procurement_used",
+      "availability": {
+        "fact": "e_procurement_used",
+        "scenario_id": "S062",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'e_procurement_used' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "conflicting_facts",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "geM_listing"
+      ]
+    },
+    {
+      "scenario_id": "S062",
+      "policy_id": "P010",
+      "fact": "tender_mode",
+      "availability": {
+        "fact": "tender_mode",
+        "scenario_id": "S062",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'tender_mode' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "conflicting_facts",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "geM_listing"
+      ]
+    },
+    {
+      "scenario_id": "S062",
+      "policy_id": "P011",
+      "fact": "gem_exception_valid",
+      "availability": {
+        "fact": "gem_exception_valid",
+        "scenario_id": "S062",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'gem_exception_valid' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "conflicting_facts",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "geM_listing"
+      ]
+    },
+    {
+      "scenario_id": "S062",
+      "policy_id": "P011",
+      "fact": "outside_gem_evidence",
+      "availability": {
+        "fact": "outside_gem_evidence",
+        "scenario_id": "S062",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'outside_gem_evidence' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "conflicting_facts",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "geM_listing"
+      ]
+    },
+    {
+      "scenario_id": "S063",
+      "policy_id": "P010",
+      "fact": "e_procurement_used",
+      "availability": {
+        "fact": "e_procurement_used",
+        "scenario_id": "S063",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'e_procurement_used' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "conflicting_facts",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "technical_spec"
+      ]
+    },
+    {
+      "scenario_id": "S063",
+      "policy_id": "P010",
+      "fact": "tender_mode",
+      "availability": {
+        "fact": "tender_mode",
+        "scenario_id": "S063",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'tender_mode' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "conflicting_facts",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "technical_spec"
+      ]
+    },
+    {
+      "scenario_id": "S064",
+      "policy_id": "P003",
+      "fact": "purchase_committee_formed",
+      "availability": {
+        "fact": "purchase_committee_formed",
+        "scenario_id": "S064",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'purchase_committee_formed' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "conflicting_facts",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "purchase_order"
+      ]
+    },
+    {
+      "scenario_id": "S064",
+      "policy_id": "P003",
+      "fact": "purchase_committee_approval",
+      "availability": {
+        "fact": "purchase_committee_approval",
+        "scenario_id": "S064",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'purchase_committee_approval' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "conflicting_facts",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "purchase_order"
+      ]
+    },
+    {
+      "scenario_id": "S065",
+      "policy_id": "P010",
+      "fact": "e_procurement_used",
+      "availability": {
+        "fact": "e_procurement_used",
+        "scenario_id": "S065",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'e_procurement_used' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "conflicting_facts",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "bidder_invitation"
+      ]
+    },
+    {
+      "scenario_id": "S066",
+      "policy_id": "P003",
+      "fact": "purchase_committee_approval",
+      "availability": {
+        "fact": "purchase_committee_approval",
+        "scenario_id": "S066",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'purchase_committee_approval' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "procurement_route",
+        "route_conflict",
+        "structured_vs_text_conflict"
+      ],
+      "evidence_items": []
+    },
+    {
+      "scenario_id": "S067",
+      "policy_id": "P010",
+      "fact": "e_procurement_used",
+      "availability": {
+        "fact": "e_procurement_used",
+        "scenario_id": "S067",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'e_procurement_used' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "procurement_route",
+        "related_procurement_present",
+        "splitting_intent_indicator",
+        "route_conflict",
+        "structured_vs_text_conflict"
+      ],
+      "evidence_items": []
+    },
+    {
+      "scenario_id": "S067",
+      "policy_id": "P010",
+      "fact": "tender_mode",
+      "availability": {
+        "fact": "tender_mode",
+        "scenario_id": "S067",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'tender_mode' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "procurement_route",
+        "related_procurement_present",
+        "splitting_intent_indicator",
+        "route_conflict",
+        "structured_vs_text_conflict"
+      ],
+      "evidence_items": []
+    },
+    {
+      "scenario_id": "S068",
+      "policy_id": "P010",
+      "fact": "e_procurement_used",
+      "availability": {
+        "fact": "e_procurement_used",
+        "scenario_id": "S068",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'e_procurement_used' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "quote"
+      ]
+    },
+    {
+      "scenario_id": "S068",
+      "policy_id": "P010",
+      "fact": "tender_mode",
+      "availability": {
+        "fact": "tender_mode",
+        "scenario_id": "S068",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'tender_mode' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "quote"
+      ]
+    },
+    {
+      "scenario_id": "S070",
+      "policy_id": "P003",
+      "fact": "purchase_committee_formed",
+      "availability": {
+        "fact": "purchase_committee_formed",
+        "scenario_id": "S070",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'purchase_committee_formed' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "procurement_route",
+        "outside_gem_evidence",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "gem_listing"
+      ]
+    },
+    {
+      "scenario_id": "S070",
+      "policy_id": "P003",
+      "fact": "purchase_committee_approval",
+      "availability": {
+        "fact": "purchase_committee_approval",
+        "scenario_id": "S070",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'purchase_committee_approval' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "procurement_route",
+        "outside_gem_evidence",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "gem_listing"
+      ]
+    },
+    {
+      "scenario_id": "S071",
+      "policy_id": "P010",
+      "fact": "e_procurement_used",
+      "availability": {
+        "fact": "e_procurement_used",
+        "scenario_id": "S071",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'e_procurement_used' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "comparative_statement"
+      ]
+    },
+    {
+      "scenario_id": "S072",
+      "policy_id": "P010",
+      "fact": "e_procurement_used",
+      "availability": {
+        "fact": "e_procurement_used",
+        "scenario_id": "S072",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'e_procurement_used' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "technical_spec"
+      ]
+    },
+    {
+      "scenario_id": "S072",
+      "policy_id": "P010",
+      "fact": "tender_mode",
+      "availability": {
+        "fact": "tender_mode",
+        "scenario_id": "S072",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'tender_mode' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "technical_spec"
+      ]
+    },
+    {
+      "scenario_id": "S073",
+      "policy_id": "P010",
+      "fact": "e_procurement_used",
+      "availability": {
+        "fact": "e_procurement_used",
+        "scenario_id": "S073",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'e_procurement_used' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "bidder_list"
+      ]
+    },
+    {
+      "scenario_id": "S074",
+      "policy_id": "P003",
+      "fact": "purchase_committee_formed",
+      "availability": {
+        "fact": "purchase_committee_formed",
+        "scenario_id": "S074",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'purchase_committee_formed' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "gem_listing"
+      ]
+    },
+    {
+      "scenario_id": "S074",
+      "policy_id": "P003",
+      "fact": "purchase_committee_approval",
+      "availability": {
+        "fact": "purchase_committee_approval",
+        "scenario_id": "S074",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'purchase_committee_approval' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "gem_listing"
+      ]
+    },
+    {
+      "scenario_id": "S075",
+      "policy_id": "P010",
+      "fact": "e_procurement_used",
+      "availability": {
+        "fact": "e_procurement_used",
+        "scenario_id": "S075",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'e_procurement_used' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "committee_order"
+      ]
+    },
+    {
+      "scenario_id": "S075",
+      "policy_id": "P010",
+      "fact": "tender_mode",
+      "availability": {
+        "fact": "tender_mode",
+        "scenario_id": "S075",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'tender_mode' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "committee_order"
+      ]
+    },
+    {
+      "scenario_id": "S076",
+      "policy_id": "P010",
+      "fact": "e_procurement_used",
+      "availability": {
+        "fact": "e_procurement_used",
+        "scenario_id": "S076",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'e_procurement_used' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "related_procurement_present",
+        "effective_combined_value",
+        "splitting_intent_indicator",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "procurement_history"
+      ]
+    },
+    {
+      "scenario_id": "S076",
+      "policy_id": "P010",
+      "fact": "tender_mode",
+      "availability": {
+        "fact": "tender_mode",
+        "scenario_id": "S076",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'tender_mode' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "related_procurement_present",
+        "effective_combined_value",
+        "splitting_intent_indicator",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "procurement_history"
+      ]
+    },
+    {
+      "scenario_id": "S077",
+      "policy_id": "P009",
+      "fact": "e_publish_done",
+      "availability": {
+        "fact": "e_publish_done",
+        "scenario_id": "S077",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'e_publish_done' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "tender_mode",
+        "bidder_count",
+        "related_procurement_present",
+        "effective_combined_value",
+        "splitting_intent_indicator",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "procurement_history"
+      ]
+    },
+    {
+      "scenario_id": "S077",
+      "policy_id": "P010",
+      "fact": "e_procurement_used",
+      "availability": {
+        "fact": "e_procurement_used",
+        "scenario_id": "S077",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'e_procurement_used' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "tender_mode",
+        "bidder_count",
+        "related_procurement_present",
+        "effective_combined_value",
+        "splitting_intent_indicator",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "procurement_history"
+      ]
+    },
+    {
+      "scenario_id": "S078",
+      "policy_id": "P010",
+      "fact": "e_procurement_used",
+      "availability": {
+        "fact": "e_procurement_used",
+        "scenario_id": "S078",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'e_procurement_used' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "tender_mode",
+        "bidder_count",
+        "related_procurement_present",
+        "effective_combined_value",
+        "splitting_intent_indicator",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "procurement_history"
+      ]
+    },
+    {
+      "scenario_id": "S079",
+      "policy_id": "P010",
+      "fact": "e_procurement_used",
+      "availability": {
+        "fact": "e_procurement_used",
+        "scenario_id": "S079",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'e_procurement_used' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "outside_gem_evidence",
+        "related_procurement_present",
+        "effective_combined_value",
+        "splitting_intent_indicator",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "gem_listing"
+      ]
+    },
+    {
+      "scenario_id": "S079",
+      "policy_id": "P010",
+      "fact": "tender_mode",
+      "availability": {
+        "fact": "tender_mode",
+        "scenario_id": "S079",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'tender_mode' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "outside_gem_evidence",
+        "related_procurement_present",
+        "effective_combined_value",
+        "splitting_intent_indicator",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "gem_listing"
+      ]
+    },
+    {
+      "scenario_id": "S080",
+      "policy_id": "P009",
+      "fact": "e_publish_done",
+      "availability": {
+        "fact": "e_publish_done",
+        "scenario_id": "S080",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'e_publish_done' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "tender_mode",
+        "bidder_count",
+        "related_procurement_present",
+        "effective_combined_value",
+        "splitting_intent_indicator",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "cppp_notice"
+      ]
+    },
+    {
+      "scenario_id": "S080",
+      "policy_id": "P010",
+      "fact": "e_procurement_used",
+      "availability": {
+        "fact": "e_procurement_used",
+        "scenario_id": "S080",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'e_procurement_used' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "tender_mode",
+        "bidder_count",
+        "related_procurement_present",
+        "effective_combined_value",
+        "splitting_intent_indicator",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "cppp_notice"
+      ]
+    },
+    {
+      "scenario_id": "S081",
+      "policy_id": "P010",
+      "fact": "e_procurement_used",
+      "availability": {
+        "fact": "e_procurement_used",
+        "scenario_id": "S081",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'e_procurement_used' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "related_procurement_present",
+        "effective_combined_value",
+        "splitting_intent_indicator",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "scope_sheet"
+      ]
+    },
+    {
+      "scenario_id": "S081",
+      "policy_id": "P010",
+      "fact": "tender_mode",
+      "availability": {
+        "fact": "tender_mode",
+        "scenario_id": "S081",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'tender_mode' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "related_procurement_present",
+        "effective_combined_value",
+        "splitting_intent_indicator",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "scope_sheet"
+      ]
+    },
+    {
+      "scenario_id": "S082",
+      "policy_id": "P010",
+      "fact": "e_procurement_used",
+      "availability": {
+        "fact": "e_procurement_used",
+        "scenario_id": "S082",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'e_procurement_used' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "related_procurement_present",
+        "effective_combined_value",
+        "splitting_intent_indicator",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "procurement_history"
+      ]
+    },
+    {
+      "scenario_id": "S082",
+      "policy_id": "P010",
+      "fact": "tender_mode",
+      "availability": {
+        "fact": "tender_mode",
+        "scenario_id": "S082",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'tender_mode' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "related_procurement_present",
+        "effective_combined_value",
+        "splitting_intent_indicator",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "procurement_history"
+      ]
+    },
+    {
+      "scenario_id": "S083",
+      "policy_id": "P010",
+      "fact": "e_procurement_used",
+      "availability": {
+        "fact": "e_procurement_used",
+        "scenario_id": "S083",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'e_procurement_used' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "related_procurement_present",
+        "effective_combined_value",
+        "splitting_intent_indicator",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "procurement_history"
+      ]
+    },
+    {
+      "scenario_id": "S084",
+      "policy_id": "P010",
+      "fact": "e_procurement_used",
+      "availability": {
+        "fact": "e_procurement_used",
+        "scenario_id": "S084",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'e_procurement_used' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "tender_mode",
+        "bidder_count",
+        "related_procurement_present",
+        "effective_combined_value",
+        "splitting_intent_indicator",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "procurement_history"
+      ]
+    },
+    {
+      "scenario_id": "S085",
+      "policy_id": "P003",
+      "fact": "purchase_committee_formed",
+      "availability": {
+        "fact": "purchase_committee_formed",
+        "scenario_id": "S085",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'purchase_committee_formed' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "outside_gem_evidence",
+        "related_procurement_present",
+        "effective_combined_value",
+        "splitting_intent_indicator",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "gem_listing"
+      ]
+    },
+    {
+      "scenario_id": "S085",
+      "policy_id": "P003",
+      "fact": "purchase_committee_approval",
+      "availability": {
+        "fact": "purchase_committee_approval",
+        "scenario_id": "S085",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'purchase_committee_approval' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "outside_gem_evidence",
+        "related_procurement_present",
+        "effective_combined_value",
+        "splitting_intent_indicator",
+        "route_conflict",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "gem_listing"
+      ]
+    },
+    {
+      "scenario_id": "S086",
+      "policy_id": "P003",
+      "fact": "purchase_committee_formed",
+      "availability": {
+        "fact": "purchase_committee_formed",
+        "scenario_id": "S086",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'purchase_committee_formed' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "conflicting_facts",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "requisition_note"
+      ]
+    },
+    {
+      "scenario_id": "S086",
+      "policy_id": "P003",
+      "fact": "purchase_committee_approval",
+      "availability": {
+        "fact": "purchase_committee_approval",
+        "scenario_id": "S086",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'purchase_committee_approval' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "conflicting_facts",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "requisition_note"
+      ]
+    },
+    {
+      "scenario_id": "S087",
+      "policy_id": "P003",
+      "fact": "purchase_committee_formed",
+      "availability": {
+        "fact": "purchase_committee_formed",
+        "scenario_id": "S087",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'purchase_committee_formed' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "conflicting_facts",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "approval_note"
+      ]
+    },
+    {
+      "scenario_id": "S087",
+      "policy_id": "P003",
+      "fact": "purchase_committee_approval",
+      "availability": {
+        "fact": "purchase_committee_approval",
+        "scenario_id": "S087",
+        "explicit_in_context": false,
+        "explicit_in_evidence": false,
+        "derivable_from_evidence": false,
+        "derivable_from_context": false,
+        "not_present": true,
+        "ambiguous": false,
+        "classification": "NOT_PRESENT",
+        "source_detail": "Fact 'purchase_committee_approval' not found in context, evidence, or request_text"
+      },
+      "context_keys": [
+        "amount",
+        "department",
+        "gem_availability",
+        "procurement_route",
+        "route_conflict",
+        "conflicting_facts",
+        "structured_vs_text_conflict",
+        "evidence_items"
+      ],
+      "evidence_items": [
+        "approval_note"
+      ]
+    }
+  ],
+  "total_traces": 134
+}

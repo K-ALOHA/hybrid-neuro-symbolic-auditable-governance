@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "frozen_scenarios": 30,
+  "new_scenarios": 70,
+  "total_scenarios": 100,
+  "integrity_checks": {
+    "s001_s030_byte_identical_to_head": "PASS",
+    "s031_s100_exactly_70_new_scenarios": "PASS",
+    "exactly_100_active_test_scenarios": "PASS",
+    "s101_s120_excluded": "PASS",
+    "no_answer_leakage": "PASS",
+    "no_gold_leakage": "PASS",
+    "no_generic_placeholder_scenarios": "PASS",
+    "realistic_scenario_language": "PASS",
+    "policy_derived_gold": "PASS",
+    "gold_provenance_present": "PASS",
+    "valid_schemas": "PASS",
+    "no_duplicate_ids": "PASS",
+    "adequate_threshold_coverage": "PASS",
+    "adequate_policy_coverage": "PASS",
+    "adequate_evidence_coverage": "PASS",
+    "adequate_adversarial_coverage": "PASS",
+    "production_code_unchanged": "PASS",
+    "policies_json_unchanged": "PASS"
+  }
+}

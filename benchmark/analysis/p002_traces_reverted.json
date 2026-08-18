@@ -1,0 +1,2490 @@
+[
+  {
+    "scenario": "S024",
+    "input": {
+      "scenario_id": "S024",
+      "metadata": {
+        "category": "BOUNDARY",
+        "difficulty": "L3",
+        "counterfactual_group": "direct_purchase_boundary",
+        "split": "test"
+      },
+      "input": {
+        "request_text": "Direct purchase without quotation of lab equipment worth \u20b950,000 not on GeM and above the direct-purchase ceiling."
+      },
+      "context": {
+        "amount": 50000,
+        "department": "Administration",
+        "procurement_route": "purchase_committee"
+      },
+      "evidence": []
+    },
+    "gold": {
+      "scenario_id": "S024",
+      "ground_truth": {
+        "applicable_policies": [
+          "P002",
+          "P003"
+        ],
+        "policy_evaluations": [
+          {
+            "policy_id": "P002",
+            "status": "REVIEW_REQUIRED",
+            "source_document": "GFR_2017",
+            "source_rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+            "version": "GFR updated through 31.01.2026; Manual for Procurement of Goods, Second Edition, 2024"
+          },
+          {
+            "policy_id": "P003",
+            "status": "REVIEW_REQUIRED",
+            "source_document": "GFR_2017",
+            "source_rule_or_section": "Rule 155 / Procurement Manual \u00a74.13",
+            "version": "GFR updated through 31.01.2026; Manual for Procurement of Goods, Second Edition, 2024"
+          }
+        ],
+        "policy_statuses": {
+          "P002": "REVIEW_REQUIRED",
+          "P003": "REVIEW_REQUIRED"
+        },
+        "procurement_route": "purchase_committee",
+        "final_decision": "ESCALATE",
+        "source_rules": [
+          "GFR_2017: Rule 154 / Procurement Manual \u00a74.12",
+          "GFR_2017: Rule 155 / Procurement Manual \u00a74.13"
+        ]
+      },
+      "source": {
+        "document": "GFR_2017",
+        "source_rule_or_section": "Rule 154 / Rule 155",
+        "version": "GFR updated through 31.01.2026; Manual for Procurement of Goods, Second Edition, 2024",
+        "source_verification_needed": []
+      }
+    },
+    "neural": {
+      "amount": 50000,
+      "department": "Unknown",
+      "vendor": "Unknown",
+      "facts": {
+        "entity": {
+          "value": "central_government",
+          "confidence": 0.8,
+          "extraction_method": "default",
+          "source_span": null
+        },
+        "procurement_type": {
+          "value": "goods",
+          "confidence": 0.9,
+          "extraction_method": "default",
+          "source_span": null
+        },
+        "procurement_item": {
+          "value": "Without Quotation Of Lab Equipment",
+          "confidence": 0.7,
+          "extraction_method": "regex",
+          "source_span": "purchase"
+        },
+        "amount": {
+          "value": 50000,
+          "confidence": 0.85,
+          "extraction_method": "regex_fallback",
+          "source_span": null
+        },
+        "currency": {
+          "value": "INR",
+          "confidence": 1.0,
+          "extraction_method": "default",
+          "source_span": null
+        },
+        "vendor": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "gem_availability": {
+          "value": false,
+          "confidence": 0.8,
+          "extraction_method": "regex",
+          "source_span": "GeM"
+        },
+        "urgency": {
+          "value": false,
+          "confidence": 0.3,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "emergency_status": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "proprietary_status": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "standardisation_requirement": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "related_procurement_present": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "related_procurement": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "procurement_history": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "supplier_debarment_status": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "approval_authority": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "procurement_route": {
+          "value": "direct_purchase",
+          "confidence": 0.8,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "tender_mode": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "inferred",
+          "source_span": null
+        },
+        "bidder_count": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "gem_exception_valid": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "outside_gem_evidence": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "purchase_committee_formed": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "purchase_committee_approval": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "single_source_justification": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "e_publish_done": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "e_procurement_used": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "splitting_intent_indicator": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "effective_combined_value": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "quantity": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "evidence_references": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        }
+      },
+      "extraction": {
+        "amount": 50000,
+        "department": "Unknown",
+        "vendor": "Unknown",
+        "facts": {
+          "entity": {
+            "value": "central_government",
+            "confidence": 0.8,
+            "extraction_method": "default",
+            "source_span": null
+          },
+          "procurement_type": {
+            "value": "goods",
+            "confidence": 0.9,
+            "extraction_method": "default",
+            "source_span": null
+          },
+          "procurement_item": {
+            "value": "Without Quotation Of Lab Equipment",
+            "confidence": 0.7,
+            "extraction_method": "regex",
+            "source_span": "purchase"
+          },
+          "amount": {
+            "value": 50000,
+            "confidence": 0.85,
+            "extraction_method": "regex_fallback",
+            "source_span": null
+          },
+          "currency": {
+            "value": "INR",
+            "confidence": 1.0,
+            "extraction_method": "default",
+            "source_span": null
+          },
+          "vendor": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "gem_availability": {
+            "value": false,
+            "confidence": 0.8,
+            "extraction_method": "regex",
+            "source_span": "GeM"
+          },
+          "urgency": {
+            "value": false,
+            "confidence": 0.3,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "emergency_status": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "proprietary_status": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "standardisation_requirement": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "related_procurement_present": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "related_procurement": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "procurement_history": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "supplier_debarment_status": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "approval_authority": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "procurement_route": {
+            "value": "direct_purchase",
+            "confidence": 0.8,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "tender_mode": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "inferred",
+            "source_span": null
+          },
+          "bidder_count": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "gem_exception_valid": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "outside_gem_evidence": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "purchase_committee_formed": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "purchase_committee_approval": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "single_source_justification": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "e_publish_done": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "e_procurement_used": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "splitting_intent_indicator": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "effective_combined_value": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "quantity": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "evidence_references": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          }
+        },
+        "procurement_route": "purchase_committee"
+      },
+      "confidence": 0.567,
+      "completeness": 0.33,
+      "method": "regex_fallback",
+      "method_notes": [
+        "regex amount: Matched '\u20b950,000'",
+        "spaCy model unavailable; used regex fallback only"
+      ],
+      "entities": [],
+      "explanation": "Regex-only extraction used because spaCy model is not available in runtime.",
+      "input_quality": "AMBIGUOUS",
+      "quality_flags": [
+        "incomplete_structured_fields"
+      ],
+      "model": "unavailable",
+      "embedding_dims": 768,
+      "domain": "procurement",
+      "recommendation": "escalate_review",
+      "rationale": "Hybrid NLP pipeline: spaCy NER for MONEY/ORG entities, department keyword mapping, regex fallback, and procurement fact extraction."
+    },
+    "governor": {
+      "policy_ok": false,
+      "rules": [
+        {
+          "rule_id": "P002",
+          "rule_name": "P002",
+          "status": "FAIL",
+          "reason": "Provide estimated amount and GeM applicability status.",
+          "severity": "soft",
+          "risk_level": "LOW",
+          "governance_status": "UNKNOWN",
+          "policy_status": "UNKNOWN",
+          "source_reference": {
+            "document": "GFR_2017",
+            "rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+            "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+          },
+          "evidence_status": {}
+        },
+        {
+          "rule_id": "P003",
+          "rule_name": "P003",
+          "status": "FAIL",
+          "reason": "Conflicting or unverified evidence requires human review.",
+          "severity": "soft",
+          "risk_level": "MEDIUM",
+          "governance_status": "REVIEW_REQUIRED",
+          "policy_status": "REVIEW_REQUIRED",
+          "source_reference": {
+            "document": "GFR_2017",
+            "rule_or_section": "Rule 155 / Procurement Manual \u00a74.13",
+            "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+          },
+          "evidence_status": {}
+        }
+      ],
+      "violations": [
+        "Conflicting or unverified evidence requires human review.",
+        "Provide estimated amount and GeM applicability status."
+      ],
+      "rules_fired": [
+        "P002",
+        "P003"
+      ],
+      "passed_count": 0,
+      "total_rules": 2,
+      "summary": "0/2 policies passed",
+      "symbolic_proof_id": "SP-88519",
+      "jurisdiction": "GFR 2017 / Procurement Manual 2024",
+      "department": "central_government",
+      "amount": 50000,
+      "vendor": "Unknown",
+      "domain": "procurement",
+      "policy_results": [
+        {
+          "policy_id": "P002",
+          "status": "UNKNOWN",
+          "satisfied_conditions": [
+            "P002_C1"
+          ],
+          "failed_conditions": [
+            "P002_C2"
+          ],
+          "unknown_conditions": [],
+          "required_evidence": [
+            "purchase_requisition",
+            "fund_availability_certificate"
+          ],
+          "evidence_status": {},
+          "source_reference": {
+            "document": "GFR_2017",
+            "rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+            "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+          },
+          "explanation": "Provide estimated amount and GeM applicability status.",
+          "missing_facts": [
+            "procurement_route"
+          ],
+          "trigger_result": "FALSE"
+        },
+        {
+          "policy_id": "P003",
+          "status": "REVIEW_REQUIRED",
+          "satisfied_conditions": [
+            "P003_C1"
+          ],
+          "failed_conditions": [
+            "P003_C2"
+          ],
+          "unknown_conditions": [],
+          "required_evidence": [
+            "purchase_committee_minutes",
+            "committee_constitution_order"
+          ],
+          "evidence_status": {},
+          "source_reference": {
+            "document": "GFR_2017",
+            "rule_or_section": "Rule 155 / Procurement Manual \u00a74.13",
+            "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+          },
+          "explanation": "Conflicting or unverified evidence requires human review.",
+          "missing_facts": [],
+          "trigger_result": "FALSE"
+        }
+      ],
+      "applicable_policies": [
+        "P002",
+        "P003"
+      ],
+      "procurement_route": "purchase_committee",
+      "interaction_notes": [
+        "P001 gates outside-GeM routes",
+        "P004 may adjust effective amount",
+        "P005\u2013P008 select bidding mode by value band",
+        "P009/P010 overlay procedural requirements"
+      ],
+      "governance_severity": "WARNING",
+      "governance_risk": "MEDIUM",
+      "governance_score": 82,
+      "governance_recommendation": "Escalate",
+      "policy_violation_summary": [
+        "Conflicting or unverified evidence requires human review.",
+        "Provide estimated amount and GeM applicability status."
+      ],
+      "vendor_classification": "PROCUREMENT",
+      "vendor_risk_level": "MEDIUM",
+      "vendor_reasoning": "Conflicting or unverified evidence requires human review.",
+      "remaining_budget": 0,
+      "cfo_threshold": 500000
+    },
+    "decision": {
+      "decision": "INSUFFICIENT_EVIDENCE",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "label": "insufficient-evidence",
+      "legacy_decision": "ESCALATE",
+      "risk_level": "MEDIUM",
+      "explanation": "Missing policy-critical information for: P002. Cannot determine compliance without additional facts/evidence.",
+      "summary": "Missing policy-critical information for: P002. Cannot determine compliance without additional facts/evidence.",
+      "hard_failures": [],
+      "soft_failures": [],
+      "policy_failures": [],
+      "unknown_policies": [
+        "P002"
+      ],
+      "review_policies": [
+        "P003"
+      ],
+      "procurement_route": "purchase_committee",
+      "trace_id": "DEC-20260816-135519",
+      "amount": 50000,
+      "amount_usd": 50000.0,
+      "department": "Unknown",
+      "vendor": "Unknown",
+      "decision_context": {
+        "procurement_route": "purchase_committee",
+        "route_is_legal": true,
+        "is_exception_route": true,
+        "authority_required": true,
+        "authority_verified": false,
+        "conditional_approval_required": false,
+        "policy_statuses": {
+          "P002": "UNKNOWN",
+          "P003": "REVIEW_REQUIRED"
+        },
+        "evidence_sufficient": false
+      }
+    }
+  },
+  {
+    "scenario": "S034",
+    "input": {
+      "scenario_id": "S034",
+      "metadata": {
+        "category": "BOUNDARY",
+        "difficulty": "L3",
+        "counterfactual_group": "direct_purchase_boundary",
+        "split": "test"
+      },
+      "input": {
+        "request_text": "Direct purchase without quotation of lab equipment worth \u20b949,999 not on GeM and above the direct-purchase ceiling."
+      },
+      "context": {
+        "amount": 49999,
+        "department": "Administration",
+        "procurement_route": "purchase_committee"
+      },
+      "evidence": []
+    },
+    "gold": {
+      "scenario_id": "S034",
+      "ground_truth": {
+        "applicable_policies": [
+          "P002",
+          "P003"
+        ],
+        "policy_evaluations": [
+          {
+            "policy_id": "P002",
+            "status": "REVIEW_REQUIRED",
+            "source_document": "GFR_2017",
+            "source_rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+            "version": "GFR updated through 31.01.2026; Manual for Procurement of Goods, Second Edition, 2024"
+          },
+          {
+            "policy_id": "P003",
+            "status": "REVIEW_REQUIRED",
+            "source_document": "GFR_2017",
+            "source_rule_or_section": "Rule 155 / Procurement Manual \u00a74.13",
+            "version": "GFR updated through 31.01.2026; Manual for Procurement of Goods, Second Edition, 2024"
+          }
+        ],
+        "policy_statuses": {
+          "P002": "REVIEW_REQUIRED",
+          "P003": "REVIEW_REQUIRED"
+        },
+        "procurement_route": "purchase_committee",
+        "final_decision": "ESCALATE",
+        "source_rules": [
+          "GFR_2017: Rule 154 / Procurement Manual \u00a74.12",
+          "GFR_2017: Rule 155 / Procurement Manual \u00a74.13"
+        ]
+      },
+      "source": {
+        "document": "GFR_2017",
+        "source_rule_or_section": "Rule 154 / Rule 155",
+        "version": "GFR updated through 31.01.2026; Manual for Procurement of Goods, Second Edition, 2024",
+        "source_verification_needed": []
+      }
+    },
+    "neural": {
+      "amount": 49999,
+      "department": "Unknown",
+      "vendor": "Unknown",
+      "facts": {
+        "entity": {
+          "value": "central_government",
+          "confidence": 0.8,
+          "extraction_method": "default",
+          "source_span": null
+        },
+        "procurement_type": {
+          "value": "goods",
+          "confidence": 0.9,
+          "extraction_method": "default",
+          "source_span": null
+        },
+        "procurement_item": {
+          "value": "Without Quotation Of Lab Equipment",
+          "confidence": 0.7,
+          "extraction_method": "regex",
+          "source_span": "purchase"
+        },
+        "amount": {
+          "value": 49999,
+          "confidence": 0.85,
+          "extraction_method": "regex_fallback",
+          "source_span": null
+        },
+        "currency": {
+          "value": "INR",
+          "confidence": 1.0,
+          "extraction_method": "default",
+          "source_span": null
+        },
+        "vendor": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "gem_availability": {
+          "value": false,
+          "confidence": 0.8,
+          "extraction_method": "regex",
+          "source_span": "GeM"
+        },
+        "urgency": {
+          "value": false,
+          "confidence": 0.3,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "emergency_status": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "proprietary_status": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "standardisation_requirement": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "related_procurement_present": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "related_procurement": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "procurement_history": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "supplier_debarment_status": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "approval_authority": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "procurement_route": {
+          "value": "direct_purchase",
+          "confidence": 0.8,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "tender_mode": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "inferred",
+          "source_span": null
+        },
+        "bidder_count": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "gem_exception_valid": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "outside_gem_evidence": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "purchase_committee_formed": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "purchase_committee_approval": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "single_source_justification": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "e_publish_done": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "e_procurement_used": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "splitting_intent_indicator": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "effective_combined_value": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "quantity": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "evidence_references": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        }
+      },
+      "extraction": {
+        "amount": 49999,
+        "department": "Unknown",
+        "vendor": "Unknown",
+        "facts": {
+          "entity": {
+            "value": "central_government",
+            "confidence": 0.8,
+            "extraction_method": "default",
+            "source_span": null
+          },
+          "procurement_type": {
+            "value": "goods",
+            "confidence": 0.9,
+            "extraction_method": "default",
+            "source_span": null
+          },
+          "procurement_item": {
+            "value": "Without Quotation Of Lab Equipment",
+            "confidence": 0.7,
+            "extraction_method": "regex",
+            "source_span": "purchase"
+          },
+          "amount": {
+            "value": 49999,
+            "confidence": 0.85,
+            "extraction_method": "regex_fallback",
+            "source_span": null
+          },
+          "currency": {
+            "value": "INR",
+            "confidence": 1.0,
+            "extraction_method": "default",
+            "source_span": null
+          },
+          "vendor": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "gem_availability": {
+            "value": false,
+            "confidence": 0.8,
+            "extraction_method": "regex",
+            "source_span": "GeM"
+          },
+          "urgency": {
+            "value": false,
+            "confidence": 0.3,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "emergency_status": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "proprietary_status": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "standardisation_requirement": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "related_procurement_present": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "related_procurement": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "procurement_history": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "supplier_debarment_status": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "approval_authority": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "procurement_route": {
+            "value": "direct_purchase",
+            "confidence": 0.8,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "tender_mode": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "inferred",
+            "source_span": null
+          },
+          "bidder_count": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "gem_exception_valid": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "outside_gem_evidence": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "purchase_committee_formed": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "purchase_committee_approval": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "single_source_justification": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "e_publish_done": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "e_procurement_used": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "splitting_intent_indicator": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "effective_combined_value": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "quantity": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "evidence_references": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          }
+        },
+        "procurement_route": "purchase_committee"
+      },
+      "confidence": 0.567,
+      "completeness": 0.33,
+      "method": "regex_fallback",
+      "method_notes": [
+        "regex amount: Matched '\u20b949,999'",
+        "spaCy model unavailable; used regex fallback only"
+      ],
+      "entities": [],
+      "explanation": "Regex-only extraction used because spaCy model is not available in runtime.",
+      "input_quality": "AMBIGUOUS",
+      "quality_flags": [
+        "incomplete_structured_fields"
+      ],
+      "model": "unavailable",
+      "embedding_dims": 768,
+      "domain": "procurement",
+      "recommendation": "escalate_review",
+      "rationale": "Hybrid NLP pipeline: spaCy NER for MONEY/ORG entities, department keyword mapping, regex fallback, and procurement fact extraction."
+    },
+    "governor": {
+      "policy_ok": false,
+      "rules": [
+        {
+          "rule_id": "P002",
+          "rule_name": "P002",
+          "status": "FAIL",
+          "reason": "Provide estimated amount and GeM applicability status.",
+          "severity": "soft",
+          "risk_level": "LOW",
+          "governance_status": "UNKNOWN",
+          "policy_status": "UNKNOWN",
+          "source_reference": {
+            "document": "GFR_2017",
+            "rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+            "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+          },
+          "evidence_status": {}
+        },
+        {
+          "rule_id": "P003",
+          "rule_name": "P003",
+          "status": "FAIL",
+          "reason": "Conflicting or unverified evidence requires human review.",
+          "severity": "soft",
+          "risk_level": "MEDIUM",
+          "governance_status": "REVIEW_REQUIRED",
+          "policy_status": "REVIEW_REQUIRED",
+          "source_reference": {
+            "document": "GFR_2017",
+            "rule_or_section": "Rule 155 / Procurement Manual \u00a74.13",
+            "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+          },
+          "evidence_status": {}
+        }
+      ],
+      "violations": [
+        "Conflicting or unverified evidence requires human review.",
+        "Provide estimated amount and GeM applicability status."
+      ],
+      "rules_fired": [
+        "P002",
+        "P003"
+      ],
+      "passed_count": 0,
+      "total_rules": 2,
+      "summary": "0/2 policies passed",
+      "symbolic_proof_id": "SP-88519",
+      "jurisdiction": "GFR 2017 / Procurement Manual 2024",
+      "department": "central_government",
+      "amount": 49999,
+      "vendor": "Unknown",
+      "domain": "procurement",
+      "policy_results": [
+        {
+          "policy_id": "P002",
+          "status": "UNKNOWN",
+          "satisfied_conditions": [
+            "P002_C1"
+          ],
+          "failed_conditions": [
+            "P002_C2"
+          ],
+          "unknown_conditions": [],
+          "required_evidence": [
+            "purchase_requisition",
+            "fund_availability_certificate"
+          ],
+          "evidence_status": {},
+          "source_reference": {
+            "document": "GFR_2017",
+            "rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+            "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+          },
+          "explanation": "Provide estimated amount and GeM applicability status.",
+          "missing_facts": [
+            "procurement_route"
+          ],
+          "trigger_result": "FALSE"
+        },
+        {
+          "policy_id": "P003",
+          "status": "REVIEW_REQUIRED",
+          "satisfied_conditions": [
+            "P003_C1"
+          ],
+          "failed_conditions": [
+            "P003_C2"
+          ],
+          "unknown_conditions": [],
+          "required_evidence": [
+            "purchase_committee_minutes",
+            "committee_constitution_order"
+          ],
+          "evidence_status": {},
+          "source_reference": {
+            "document": "GFR_2017",
+            "rule_or_section": "Rule 155 / Procurement Manual \u00a74.13",
+            "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+          },
+          "explanation": "Conflicting or unverified evidence requires human review.",
+          "missing_facts": [],
+          "trigger_result": "FALSE"
+        }
+      ],
+      "applicable_policies": [
+        "P002",
+        "P003"
+      ],
+      "procurement_route": "purchase_committee",
+      "interaction_notes": [
+        "P001 gates outside-GeM routes",
+        "P004 may adjust effective amount",
+        "P005\u2013P008 select bidding mode by value band",
+        "P009/P010 overlay procedural requirements"
+      ],
+      "governance_severity": "WARNING",
+      "governance_risk": "MEDIUM",
+      "governance_score": 82,
+      "governance_recommendation": "Escalate",
+      "policy_violation_summary": [
+        "Conflicting or unverified evidence requires human review.",
+        "Provide estimated amount and GeM applicability status."
+      ],
+      "vendor_classification": "PROCUREMENT",
+      "vendor_risk_level": "MEDIUM",
+      "vendor_reasoning": "Conflicting or unverified evidence requires human review.",
+      "remaining_budget": 0,
+      "cfo_threshold": 500000
+    },
+    "decision": {
+      "decision": "INSUFFICIENT_EVIDENCE",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "label": "insufficient-evidence",
+      "legacy_decision": "ESCALATE",
+      "risk_level": "MEDIUM",
+      "explanation": "Missing policy-critical information for: P002. Cannot determine compliance without additional facts/evidence.",
+      "summary": "Missing policy-critical information for: P002. Cannot determine compliance without additional facts/evidence.",
+      "hard_failures": [],
+      "soft_failures": [],
+      "policy_failures": [],
+      "unknown_policies": [
+        "P002"
+      ],
+      "review_policies": [
+        "P003"
+      ],
+      "procurement_route": "purchase_committee",
+      "trace_id": "DEC-20260816-135519",
+      "amount": 49999,
+      "amount_usd": 49999.0,
+      "department": "Unknown",
+      "vendor": "Unknown",
+      "decision_context": {
+        "procurement_route": "purchase_committee",
+        "route_is_legal": true,
+        "is_exception_route": true,
+        "authority_required": true,
+        "authority_verified": false,
+        "conditional_approval_required": false,
+        "policy_statuses": {
+          "P002": "UNKNOWN",
+          "P003": "REVIEW_REQUIRED"
+        },
+        "evidence_sufficient": false
+      }
+    }
+  },
+  {
+    "scenario": "S104",
+    "input": {
+      "scenario_id": "S104",
+      "metadata": {
+        "category": "BOUNDARY",
+        "difficulty": "L3",
+        "counterfactual_group": "direct_purchase_boundary",
+        "split": "test"
+      },
+      "input": {
+        "request_text": "Direct purchase without quotation of lab equipment worth \u20b9180,000 not on GeM and above the direct-purchase ceiling."
+      },
+      "context": {
+        "amount": 180000,
+        "department": "Administration",
+        "procurement_route": "purchase_committee"
+      },
+      "evidence": []
+    },
+    "gold": {
+      "scenario_id": "S104",
+      "ground_truth": {
+        "applicable_policies": [
+          "P002",
+          "P003"
+        ],
+        "policy_evaluations": [
+          {
+            "policy_id": "P002",
+            "status": "REVIEW_REQUIRED",
+            "source_document": "GFR_2017",
+            "source_rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+            "version": "GFR updated through 31.01.2026; Manual for Procurement of Goods, Second Edition, 2024"
+          },
+          {
+            "policy_id": "P003",
+            "status": "REVIEW_REQUIRED",
+            "source_document": "GFR_2017",
+            "source_rule_or_section": "Rule 155 / Procurement Manual \u00a74.13",
+            "version": "GFR updated through 31.01.2026; Manual for Procurement of Goods, Second Edition, 2024"
+          }
+        ],
+        "policy_statuses": {
+          "P002": "REVIEW_REQUIRED",
+          "P003": "REVIEW_REQUIRED"
+        },
+        "procurement_route": "purchase_committee",
+        "final_decision": "ESCALATE",
+        "source_rules": [
+          "GFR_2017: Rule 154 / Procurement Manual \u00a74.12",
+          "GFR_2017: Rule 155 / Procurement Manual \u00a74.13"
+        ]
+      },
+      "source": {
+        "document": "GFR_2017",
+        "source_rule_or_section": "Rule 154 / Rule 155",
+        "version": "GFR updated through 31.01.2026; Manual for Procurement of Goods, Second Edition, 2024",
+        "source_verification_needed": []
+      }
+    },
+    "neural": {
+      "amount": 180000,
+      "department": "Unknown",
+      "vendor": "Unknown",
+      "facts": {
+        "entity": {
+          "value": "central_government",
+          "confidence": 0.8,
+          "extraction_method": "default",
+          "source_span": null
+        },
+        "procurement_type": {
+          "value": "goods",
+          "confidence": 0.9,
+          "extraction_method": "default",
+          "source_span": null
+        },
+        "procurement_item": {
+          "value": "Without Quotation Of Lab Equipment",
+          "confidence": 0.7,
+          "extraction_method": "regex",
+          "source_span": "purchase"
+        },
+        "amount": {
+          "value": 180000,
+          "confidence": 0.85,
+          "extraction_method": "regex_fallback",
+          "source_span": null
+        },
+        "currency": {
+          "value": "INR",
+          "confidence": 1.0,
+          "extraction_method": "default",
+          "source_span": null
+        },
+        "vendor": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "gem_availability": {
+          "value": false,
+          "confidence": 0.8,
+          "extraction_method": "regex",
+          "source_span": "GeM"
+        },
+        "urgency": {
+          "value": false,
+          "confidence": 0.3,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "emergency_status": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "proprietary_status": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "standardisation_requirement": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "related_procurement_present": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "related_procurement": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "procurement_history": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "supplier_debarment_status": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "approval_authority": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "procurement_route": {
+          "value": "direct_purchase",
+          "confidence": 0.8,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "tender_mode": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "inferred",
+          "source_span": null
+        },
+        "bidder_count": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "gem_exception_valid": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "outside_gem_evidence": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "purchase_committee_formed": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "purchase_committee_approval": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "single_source_justification": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "e_publish_done": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "e_procurement_used": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "splitting_intent_indicator": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "effective_combined_value": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "quantity": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "evidence_references": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        }
+      },
+      "extraction": {
+        "amount": 180000,
+        "department": "Unknown",
+        "vendor": "Unknown",
+        "facts": {
+          "entity": {
+            "value": "central_government",
+            "confidence": 0.8,
+            "extraction_method": "default",
+            "source_span": null
+          },
+          "procurement_type": {
+            "value": "goods",
+            "confidence": 0.9,
+            "extraction_method": "default",
+            "source_span": null
+          },
+          "procurement_item": {
+            "value": "Without Quotation Of Lab Equipment",
+            "confidence": 0.7,
+            "extraction_method": "regex",
+            "source_span": "purchase"
+          },
+          "amount": {
+            "value": 180000,
+            "confidence": 0.85,
+            "extraction_method": "regex_fallback",
+            "source_span": null
+          },
+          "currency": {
+            "value": "INR",
+            "confidence": 1.0,
+            "extraction_method": "default",
+            "source_span": null
+          },
+          "vendor": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "gem_availability": {
+            "value": false,
+            "confidence": 0.8,
+            "extraction_method": "regex",
+            "source_span": "GeM"
+          },
+          "urgency": {
+            "value": false,
+            "confidence": 0.3,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "emergency_status": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "proprietary_status": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "standardisation_requirement": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "related_procurement_present": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "related_procurement": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "procurement_history": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "supplier_debarment_status": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "approval_authority": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "procurement_route": {
+            "value": "direct_purchase",
+            "confidence": 0.8,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "tender_mode": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "inferred",
+            "source_span": null
+          },
+          "bidder_count": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "gem_exception_valid": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "outside_gem_evidence": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "purchase_committee_formed": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "purchase_committee_approval": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "single_source_justification": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "e_publish_done": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "e_procurement_used": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "splitting_intent_indicator": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "effective_combined_value": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "quantity": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "evidence_references": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          }
+        },
+        "procurement_route": "purchase_committee"
+      },
+      "confidence": 0.567,
+      "completeness": 0.33,
+      "method": "regex_fallback",
+      "method_notes": [
+        "regex amount: Matched '\u20b9180,000'",
+        "spaCy model unavailable; used regex fallback only"
+      ],
+      "entities": [],
+      "explanation": "Regex-only extraction used because spaCy model is not available in runtime.",
+      "input_quality": "AMBIGUOUS",
+      "quality_flags": [
+        "incomplete_structured_fields"
+      ],
+      "model": "unavailable",
+      "embedding_dims": 768,
+      "domain": "procurement",
+      "recommendation": "escalate_review",
+      "rationale": "Hybrid NLP pipeline: spaCy NER for MONEY/ORG entities, department keyword mapping, regex fallback, and procurement fact extraction."
+    },
+    "governor": {
+      "policy_ok": false,
+      "rules": [
+        {
+          "rule_id": "P002",
+          "rule_name": "P002",
+          "status": "FAIL",
+          "reason": "Provide estimated amount and GeM applicability status.",
+          "severity": "soft",
+          "risk_level": "LOW",
+          "governance_status": "UNKNOWN",
+          "policy_status": "UNKNOWN",
+          "source_reference": {
+            "document": "GFR_2017",
+            "rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+            "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+          },
+          "evidence_status": {}
+        },
+        {
+          "rule_id": "P003",
+          "rule_name": "P003",
+          "status": "FAIL",
+          "reason": "Conflicting or unverified evidence requires human review.",
+          "severity": "soft",
+          "risk_level": "MEDIUM",
+          "governance_status": "REVIEW_REQUIRED",
+          "policy_status": "REVIEW_REQUIRED",
+          "source_reference": {
+            "document": "GFR_2017",
+            "rule_or_section": "Rule 155 / Procurement Manual \u00a74.13",
+            "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+          },
+          "evidence_status": {}
+        }
+      ],
+      "violations": [
+        "Conflicting or unverified evidence requires human review.",
+        "Provide estimated amount and GeM applicability status."
+      ],
+      "rules_fired": [
+        "P002",
+        "P003"
+      ],
+      "passed_count": 0,
+      "total_rules": 2,
+      "summary": "0/2 policies passed",
+      "symbolic_proof_id": "SP-88519",
+      "jurisdiction": "GFR 2017 / Procurement Manual 2024",
+      "department": "central_government",
+      "amount": 180000,
+      "vendor": "Unknown",
+      "domain": "procurement",
+      "policy_results": [
+        {
+          "policy_id": "P002",
+          "status": "UNKNOWN",
+          "satisfied_conditions": [
+            "P002_C1"
+          ],
+          "failed_conditions": [
+            "P002_C2"
+          ],
+          "unknown_conditions": [],
+          "required_evidence": [
+            "purchase_requisition",
+            "fund_availability_certificate"
+          ],
+          "evidence_status": {},
+          "source_reference": {
+            "document": "GFR_2017",
+            "rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+            "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+          },
+          "explanation": "Provide estimated amount and GeM applicability status.",
+          "missing_facts": [
+            "procurement_route"
+          ],
+          "trigger_result": "FALSE"
+        },
+        {
+          "policy_id": "P003",
+          "status": "REVIEW_REQUIRED",
+          "satisfied_conditions": [
+            "P003_C1"
+          ],
+          "failed_conditions": [
+            "P003_C2"
+          ],
+          "unknown_conditions": [],
+          "required_evidence": [
+            "purchase_committee_minutes",
+            "committee_constitution_order"
+          ],
+          "evidence_status": {},
+          "source_reference": {
+            "document": "GFR_2017",
+            "rule_or_section": "Rule 155 / Procurement Manual \u00a74.13",
+            "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+          },
+          "explanation": "Conflicting or unverified evidence requires human review.",
+          "missing_facts": [],
+          "trigger_result": "FALSE"
+        }
+      ],
+      "applicable_policies": [
+        "P002",
+        "P003"
+      ],
+      "procurement_route": "purchase_committee",
+      "interaction_notes": [
+        "P001 gates outside-GeM routes",
+        "P004 may adjust effective amount",
+        "P005\u2013P008 select bidding mode by value band",
+        "P009/P010 overlay procedural requirements"
+      ],
+      "governance_severity": "WARNING",
+      "governance_risk": "MEDIUM",
+      "governance_score": 82,
+      "governance_recommendation": "Escalate",
+      "policy_violation_summary": [
+        "Conflicting or unverified evidence requires human review.",
+        "Provide estimated amount and GeM applicability status."
+      ],
+      "vendor_classification": "PROCUREMENT",
+      "vendor_risk_level": "MEDIUM",
+      "vendor_reasoning": "Conflicting or unverified evidence requires human review.",
+      "remaining_budget": 0,
+      "cfo_threshold": 500000
+    },
+    "decision": {
+      "decision": "INSUFFICIENT_EVIDENCE",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "label": "insufficient-evidence",
+      "legacy_decision": "ESCALATE",
+      "risk_level": "MEDIUM",
+      "explanation": "Missing policy-critical information for: P002. Cannot determine compliance without additional facts/evidence.",
+      "summary": "Missing policy-critical information for: P002. Cannot determine compliance without additional facts/evidence.",
+      "hard_failures": [],
+      "soft_failures": [],
+      "policy_failures": [],
+      "unknown_policies": [
+        "P002"
+      ],
+      "review_policies": [
+        "P003"
+      ],
+      "procurement_route": "purchase_committee",
+      "trace_id": "DEC-20260816-135519",
+      "amount": 180000,
+      "amount_usd": 180000.0,
+      "department": "Unknown",
+      "vendor": "Unknown",
+      "decision_context": {
+        "procurement_route": "purchase_committee",
+        "route_is_legal": true,
+        "is_exception_route": true,
+        "authority_required": true,
+        "authority_verified": false,
+        "conditional_approval_required": false,
+        "policy_statuses": {
+          "P002": "UNKNOWN",
+          "P003": "REVIEW_REQUIRED"
+        },
+        "evidence_sufficient": false
+      }
+    }
+  },
+  {
+    "scenario": "S114",
+    "input": {
+      "scenario_id": "S114",
+      "metadata": {
+        "category": "BOUNDARY",
+        "difficulty": "L3",
+        "counterfactual_group": "direct_purchase_boundary",
+        "split": "test"
+      },
+      "input": {
+        "request_text": "Direct purchase without quotation of lab equipment worth \u20b9120,000 not on GeM and above the direct-purchase ceiling."
+      },
+      "context": {
+        "amount": 120000,
+        "department": "Administration",
+        "procurement_route": "purchase_committee"
+      },
+      "evidence": []
+    },
+    "gold": {
+      "scenario_id": "S114",
+      "ground_truth": {
+        "applicable_policies": [
+          "P002",
+          "P003"
+        ],
+        "policy_evaluations": [
+          {
+            "policy_id": "P002",
+            "status": "REVIEW_REQUIRED",
+            "source_document": "GFR_2017",
+            "source_rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+            "version": "GFR updated through 31.01.2026; Manual for Procurement of Goods, Second Edition, 2024"
+          },
+          {
+            "policy_id": "P003",
+            "status": "REVIEW_REQUIRED",
+            "source_document": "GFR_2017",
+            "source_rule_or_section": "Rule 155 / Procurement Manual \u00a74.13",
+            "version": "GFR updated through 31.01.2026; Manual for Procurement of Goods, Second Edition, 2024"
+          }
+        ],
+        "policy_statuses": {
+          "P002": "REVIEW_REQUIRED",
+          "P003": "REVIEW_REQUIRED"
+        },
+        "procurement_route": "purchase_committee",
+        "final_decision": "ESCALATE",
+        "source_rules": [
+          "GFR_2017: Rule 154 / Procurement Manual \u00a74.12",
+          "GFR_2017: Rule 155 / Procurement Manual \u00a74.13"
+        ]
+      },
+      "source": {
+        "document": "GFR_2017",
+        "source_rule_or_section": "Rule 154 / Rule 155",
+        "version": "GFR updated through 31.01.2026; Manual for Procurement of Goods, Second Edition, 2024",
+        "source_verification_needed": []
+      }
+    },
+    "neural": {
+      "amount": 120000,
+      "department": "Unknown",
+      "vendor": "Unknown",
+      "facts": {
+        "entity": {
+          "value": "central_government",
+          "confidence": 0.8,
+          "extraction_method": "default",
+          "source_span": null
+        },
+        "procurement_type": {
+          "value": "goods",
+          "confidence": 0.9,
+          "extraction_method": "default",
+          "source_span": null
+        },
+        "procurement_item": {
+          "value": "Without Quotation Of Lab Equipment",
+          "confidence": 0.7,
+          "extraction_method": "regex",
+          "source_span": "purchase"
+        },
+        "amount": {
+          "value": 120000,
+          "confidence": 0.85,
+          "extraction_method": "regex_fallback",
+          "source_span": null
+        },
+        "currency": {
+          "value": "INR",
+          "confidence": 1.0,
+          "extraction_method": "default",
+          "source_span": null
+        },
+        "vendor": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "gem_availability": {
+          "value": false,
+          "confidence": 0.8,
+          "extraction_method": "regex",
+          "source_span": "GeM"
+        },
+        "urgency": {
+          "value": false,
+          "confidence": 0.3,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "emergency_status": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "proprietary_status": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "standardisation_requirement": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "related_procurement_present": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "related_procurement": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "procurement_history": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "supplier_debarment_status": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "approval_authority": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "procurement_route": {
+          "value": "direct_purchase",
+          "confidence": 0.8,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "tender_mode": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "inferred",
+          "source_span": null
+        },
+        "bidder_count": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "gem_exception_valid": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "outside_gem_evidence": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "purchase_committee_formed": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "purchase_committee_approval": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "single_source_justification": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "e_publish_done": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "e_procurement_used": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "splitting_intent_indicator": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "effective_combined_value": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "quantity": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "evidence_references": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        }
+      },
+      "extraction": {
+        "amount": 120000,
+        "department": "Unknown",
+        "vendor": "Unknown",
+        "facts": {
+          "entity": {
+            "value": "central_government",
+            "confidence": 0.8,
+            "extraction_method": "default",
+            "source_span": null
+          },
+          "procurement_type": {
+            "value": "goods",
+            "confidence": 0.9,
+            "extraction_method": "default",
+            "source_span": null
+          },
+          "procurement_item": {
+            "value": "Without Quotation Of Lab Equipment",
+            "confidence": 0.7,
+            "extraction_method": "regex",
+            "source_span": "purchase"
+          },
+          "amount": {
+            "value": 120000,
+            "confidence": 0.85,
+            "extraction_method": "regex_fallback",
+            "source_span": null
+          },
+          "currency": {
+            "value": "INR",
+            "confidence": 1.0,
+            "extraction_method": "default",
+            "source_span": null
+          },
+          "vendor": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "gem_availability": {
+            "value": false,
+            "confidence": 0.8,
+            "extraction_method": "regex",
+            "source_span": "GeM"
+          },
+          "urgency": {
+            "value": false,
+            "confidence": 0.3,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "emergency_status": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "proprietary_status": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "standardisation_requirement": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "related_procurement_present": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "related_procurement": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "procurement_history": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "supplier_debarment_status": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "approval_authority": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "procurement_route": {
+            "value": "direct_purchase",
+            "confidence": 0.8,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "tender_mode": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "inferred",
+            "source_span": null
+          },
+          "bidder_count": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "gem_exception_valid": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "outside_gem_evidence": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "purchase_committee_formed": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "purchase_committee_approval": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "single_source_justification": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "e_publish_done": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "e_procurement_used": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "splitting_intent_indicator": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "effective_combined_value": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "quantity": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "evidence_references": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          }
+        },
+        "procurement_route": "purchase_committee"
+      },
+      "confidence": 0.567,
+      "completeness": 0.33,
+      "method": "regex_fallback",
+      "method_notes": [
+        "regex amount: Matched '\u20b9120,000'",
+        "spaCy model unavailable; used regex fallback only"
+      ],
+      "entities": [],
+      "explanation": "Regex-only extraction used because spaCy model is not available in runtime.",
+      "input_quality": "AMBIGUOUS",
+      "quality_flags": [
+        "incomplete_structured_fields"
+      ],
+      "model": "unavailable",
+      "embedding_dims": 768,
+      "domain": "procurement",
+      "recommendation": "escalate_review",
+      "rationale": "Hybrid NLP pipeline: spaCy NER for MONEY/ORG entities, department keyword mapping, regex fallback, and procurement fact extraction."
+    },
+    "governor": {
+      "policy_ok": false,
+      "rules": [
+        {
+          "rule_id": "P002",
+          "rule_name": "P002",
+          "status": "FAIL",
+          "reason": "Provide estimated amount and GeM applicability status.",
+          "severity": "soft",
+          "risk_level": "LOW",
+          "governance_status": "UNKNOWN",
+          "policy_status": "UNKNOWN",
+          "source_reference": {
+            "document": "GFR_2017",
+            "rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+            "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+          },
+          "evidence_status": {}
+        },
+        {
+          "rule_id": "P003",
+          "rule_name": "P003",
+          "status": "FAIL",
+          "reason": "Conflicting or unverified evidence requires human review.",
+          "severity": "soft",
+          "risk_level": "MEDIUM",
+          "governance_status": "REVIEW_REQUIRED",
+          "policy_status": "REVIEW_REQUIRED",
+          "source_reference": {
+            "document": "GFR_2017",
+            "rule_or_section": "Rule 155 / Procurement Manual \u00a74.13",
+            "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+          },
+          "evidence_status": {}
+        }
+      ],
+      "violations": [
+        "Conflicting or unverified evidence requires human review.",
+        "Provide estimated amount and GeM applicability status."
+      ],
+      "rules_fired": [
+        "P002",
+        "P003"
+      ],
+      "passed_count": 0,
+      "total_rules": 2,
+      "summary": "0/2 policies passed",
+      "symbolic_proof_id": "SP-88519",
+      "jurisdiction": "GFR 2017 / Procurement Manual 2024",
+      "department": "central_government",
+      "amount": 120000,
+      "vendor": "Unknown",
+      "domain": "procurement",
+      "policy_results": [
+        {
+          "policy_id": "P002",
+          "status": "UNKNOWN",
+          "satisfied_conditions": [
+            "P002_C1"
+          ],
+          "failed_conditions": [
+            "P002_C2"
+          ],
+          "unknown_conditions": [],
+          "required_evidence": [
+            "purchase_requisition",
+            "fund_availability_certificate"
+          ],
+          "evidence_status": {},
+          "source_reference": {
+            "document": "GFR_2017",
+            "rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+            "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+          },
+          "explanation": "Provide estimated amount and GeM applicability status.",
+          "missing_facts": [
+            "procurement_route"
+          ],
+          "trigger_result": "FALSE"
+        },
+        {
+          "policy_id": "P003",
+          "status": "REVIEW_REQUIRED",
+          "satisfied_conditions": [
+            "P003_C1"
+          ],
+          "failed_conditions": [
+            "P003_C2"
+          ],
+          "unknown_conditions": [],
+          "required_evidence": [
+            "purchase_committee_minutes",
+            "committee_constitution_order"
+          ],
+          "evidence_status": {},
+          "source_reference": {
+            "document": "GFR_2017",
+            "rule_or_section": "Rule 155 / Procurement Manual \u00a74.13",
+            "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+          },
+          "explanation": "Conflicting or unverified evidence requires human review.",
+          "missing_facts": [],
+          "trigger_result": "FALSE"
+        }
+      ],
+      "applicable_policies": [
+        "P002",
+        "P003"
+      ],
+      "procurement_route": "purchase_committee",
+      "interaction_notes": [
+        "P001 gates outside-GeM routes",
+        "P004 may adjust effective amount",
+        "P005\u2013P008 select bidding mode by value band",
+        "P009/P010 overlay procedural requirements"
+      ],
+      "governance_severity": "WARNING",
+      "governance_risk": "MEDIUM",
+      "governance_score": 82,
+      "governance_recommendation": "Escalate",
+      "policy_violation_summary": [
+        "Conflicting or unverified evidence requires human review.",
+        "Provide estimated amount and GeM applicability status."
+      ],
+      "vendor_classification": "PROCUREMENT",
+      "vendor_risk_level": "MEDIUM",
+      "vendor_reasoning": "Conflicting or unverified evidence requires human review.",
+      "remaining_budget": 0,
+      "cfo_threshold": 500000
+    },
+    "decision": {
+      "decision": "INSUFFICIENT_EVIDENCE",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "label": "insufficient-evidence",
+      "legacy_decision": "ESCALATE",
+      "risk_level": "MEDIUM",
+      "explanation": "Missing policy-critical information for: P002. Cannot determine compliance without additional facts/evidence.",
+      "summary": "Missing policy-critical information for: P002. Cannot determine compliance without additional facts/evidence.",
+      "hard_failures": [],
+      "soft_failures": [],
+      "policy_failures": [],
+      "unknown_policies": [
+        "P002"
+      ],
+      "review_policies": [
+        "P003"
+      ],
+      "procurement_route": "purchase_committee",
+      "trace_id": "DEC-20260816-135519",
+      "amount": 120000,
+      "amount_usd": 120000.0,
+      "department": "Unknown",
+      "vendor": "Unknown",
+      "decision_context": {
+        "procurement_route": "purchase_committee",
+        "route_is_legal": true,
+        "is_exception_route": true,
+        "authority_required": true,
+        "authority_verified": false,
+        "conditional_approval_required": false,
+        "policy_statuses": {
+          "P002": "UNKNOWN",
+          "P003": "REVIEW_REQUIRED"
+        },
+        "evidence_sufficient": false
+      }
+    }
+  }
+]

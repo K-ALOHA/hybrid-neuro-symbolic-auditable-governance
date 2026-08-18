@@ -1,0 +1,16 @@
+{
+  "scenario_id": "S81",
+  "metadata": {
+    "category": "MULTI_POLICY",
+    "difficulty": "L2",
+    "split": "test"
+  },
+  "input": {
+    "request_text": "Multi-policy case: Rs. 600,000."
+  },
+  "context": {
+    "amount": 600000,
+    "department": "General"
+  },
+  "evidence": []
+}

@@ -1,0 +1,510 @@
+{
+  "candidates": [
+    "S049",
+    "S059",
+    "S069",
+    "S079",
+    "S089",
+    "S099",
+    "S109",
+    "S119"
+  ],
+  "results": [
+    {
+      "scenario_id": "S049",
+      "raw_input": "Limited tender for projectors worth \u20b9180,000 with 3 participating bidders.",
+      "gold_route": "limited_tender",
+      "gold_decision": "PROCEED",
+      "predicted_route": "limited_tender",
+      "predicted_decision": "ESCALATE",
+      "predicted_policy_results": [
+        {
+          "policy_id": "P007",
+          "status": "REVIEW_REQUIRED",
+          "satisfied_conditions": [
+            "P007_C2",
+            "P007_C3"
+          ],
+          "failed_conditions": [
+            "P007_C1"
+          ],
+          "unknown_conditions": [],
+          "required_evidence": [
+            "bidder_list",
+            "quotation_invitations",
+            "comparative_statement"
+          ],
+          "evidence_status": {},
+          "source_reference": {
+            "document": "GFR_2017",
+            "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+            "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+          },
+          "explanation": "Conflicting or unverified evidence requires human review.",
+          "missing_facts": [],
+          "trigger_result": "FALSE"
+        }
+      ],
+      "evidence_status_top": {
+        "P007": {}
+      },
+      "P007_required_evidence": [
+        "bidder_list",
+        "quotation_invitations",
+        "comparative_statement"
+      ],
+      "P007_status": "REVIEW_REQUIRED",
+      "P007_missing_facts": [],
+      "P007_evidence_status": {},
+      "neural_extraction": null,
+      "extracted_fields": {
+        "bidder_count": null,
+        "bidder_list": null,
+        "quotation_invitations": null,
+        "comparative_statement": null,
+        "tender_mode": null,
+        "bidder_count_in_text": 3,
+        "quotation_in_text": false,
+        "comparative_in_text": false
+      },
+      "evidence_claim_names": [
+        "P007"
+      ],
+      "first_loss_point": "A/B ambiguous: raw text contains bidder_count but no extracted nor evidence claim present"
+    },
+    {
+      "scenario_id": "S059",
+      "raw_input": "Limited tender for projectors worth \u20b9120,000 with 3 participating bidders.",
+      "gold_route": "limited_tender",
+      "gold_decision": "PROCEED",
+      "predicted_route": "limited_tender",
+      "predicted_decision": "ESCALATE",
+      "predicted_policy_results": [
+        {
+          "policy_id": "P007",
+          "status": "REVIEW_REQUIRED",
+          "satisfied_conditions": [
+            "P007_C2",
+            "P007_C3"
+          ],
+          "failed_conditions": [
+            "P007_C1"
+          ],
+          "unknown_conditions": [],
+          "required_evidence": [
+            "bidder_list",
+            "quotation_invitations",
+            "comparative_statement"
+          ],
+          "evidence_status": {},
+          "source_reference": {
+            "document": "GFR_2017",
+            "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+            "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+          },
+          "explanation": "Conflicting or unverified evidence requires human review.",
+          "missing_facts": [],
+          "trigger_result": "FALSE"
+        }
+      ],
+      "evidence_status_top": {
+        "P007": {}
+      },
+      "P007_required_evidence": [
+        "bidder_list",
+        "quotation_invitations",
+        "comparative_statement"
+      ],
+      "P007_status": "REVIEW_REQUIRED",
+      "P007_missing_facts": [],
+      "P007_evidence_status": {},
+      "neural_extraction": null,
+      "extracted_fields": {
+        "bidder_count": null,
+        "bidder_list": null,
+        "quotation_invitations": null,
+        "comparative_statement": null,
+        "tender_mode": null,
+        "bidder_count_in_text": 3,
+        "quotation_in_text": false,
+        "comparative_in_text": false
+      },
+      "evidence_claim_names": [
+        "P007"
+      ],
+      "first_loss_point": "A/B ambiguous: raw text contains bidder_count but no extracted nor evidence claim present"
+    },
+    {
+      "scenario_id": "S069",
+      "raw_input": "Limited tender for projectors worth \u20b950,001 with 3 participating bidders.",
+      "gold_route": "limited_tender",
+      "gold_decision": "PROCEED",
+      "predicted_route": "limited_tender",
+      "predicted_decision": "ESCALATE",
+      "predicted_policy_results": [
+        {
+          "policy_id": "P007",
+          "status": "REVIEW_REQUIRED",
+          "satisfied_conditions": [
+            "P007_C2",
+            "P007_C3"
+          ],
+          "failed_conditions": [
+            "P007_C1"
+          ],
+          "unknown_conditions": [],
+          "required_evidence": [
+            "bidder_list",
+            "quotation_invitations",
+            "comparative_statement"
+          ],
+          "evidence_status": {},
+          "source_reference": {
+            "document": "GFR_2017",
+            "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+            "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+          },
+          "explanation": "Conflicting or unverified evidence requires human review.",
+          "missing_facts": [],
+          "trigger_result": "FALSE"
+        }
+      ],
+      "evidence_status_top": {
+        "P007": {}
+      },
+      "P007_required_evidence": [
+        "bidder_list",
+        "quotation_invitations",
+        "comparative_statement"
+      ],
+      "P007_status": "REVIEW_REQUIRED",
+      "P007_missing_facts": [],
+      "P007_evidence_status": {},
+      "neural_extraction": null,
+      "extracted_fields": {
+        "bidder_count": null,
+        "bidder_list": null,
+        "quotation_invitations": null,
+        "comparative_statement": null,
+        "tender_mode": null,
+        "bidder_count_in_text": 3,
+        "quotation_in_text": false,
+        "comparative_in_text": false
+      },
+      "evidence_claim_names": [
+        "P007"
+      ],
+      "first_loss_point": "A/B ambiguous: raw text contains bidder_count but no extracted nor evidence claim present"
+    },
+    {
+      "scenario_id": "S079",
+      "raw_input": "Limited tender for projectors worth \u20b950,000 with 3 participating bidders.",
+      "gold_route": "limited_tender",
+      "gold_decision": "PROCEED",
+      "predicted_route": "limited_tender",
+      "predicted_decision": "ESCALATE",
+      "predicted_policy_results": [
+        {
+          "policy_id": "P007",
+          "status": "REVIEW_REQUIRED",
+          "satisfied_conditions": [
+            "P007_C2",
+            "P007_C3"
+          ],
+          "failed_conditions": [
+            "P007_C1"
+          ],
+          "unknown_conditions": [],
+          "required_evidence": [
+            "bidder_list",
+            "quotation_invitations",
+            "comparative_statement"
+          ],
+          "evidence_status": {},
+          "source_reference": {
+            "document": "GFR_2017",
+            "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+            "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+          },
+          "explanation": "Conflicting or unverified evidence requires human review.",
+          "missing_facts": [],
+          "trigger_result": "FALSE"
+        }
+      ],
+      "evidence_status_top": {
+        "P007": {}
+      },
+      "P007_required_evidence": [
+        "bidder_list",
+        "quotation_invitations",
+        "comparative_statement"
+      ],
+      "P007_status": "REVIEW_REQUIRED",
+      "P007_missing_facts": [],
+      "P007_evidence_status": {},
+      "neural_extraction": null,
+      "extracted_fields": {
+        "bidder_count": null,
+        "bidder_list": null,
+        "quotation_invitations": null,
+        "comparative_statement": null,
+        "tender_mode": null,
+        "bidder_count_in_text": 3,
+        "quotation_in_text": false,
+        "comparative_in_text": false
+      },
+      "evidence_claim_names": [
+        "P007"
+      ],
+      "first_loss_point": "A/B ambiguous: raw text contains bidder_count but no extracted nor evidence claim present"
+    },
+    {
+      "scenario_id": "S089",
+      "raw_input": "Limited tender for projectors worth \u20b949,999 with 3 participating bidders.",
+      "gold_route": "limited_tender",
+      "gold_decision": "PROCEED",
+      "predicted_route": "limited_tender",
+      "predicted_decision": "ESCALATE",
+      "predicted_policy_results": [
+        {
+          "policy_id": "P007",
+          "status": "REVIEW_REQUIRED",
+          "satisfied_conditions": [
+            "P007_C2",
+            "P007_C3"
+          ],
+          "failed_conditions": [
+            "P007_C1"
+          ],
+          "unknown_conditions": [],
+          "required_evidence": [
+            "bidder_list",
+            "quotation_invitations",
+            "comparative_statement"
+          ],
+          "evidence_status": {},
+          "source_reference": {
+            "document": "GFR_2017",
+            "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+            "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+          },
+          "explanation": "Conflicting or unverified evidence requires human review.",
+          "missing_facts": [],
+          "trigger_result": "FALSE"
+        }
+      ],
+      "evidence_status_top": {
+        "P007": {}
+      },
+      "P007_required_evidence": [
+        "bidder_list",
+        "quotation_invitations",
+        "comparative_statement"
+      ],
+      "P007_status": "REVIEW_REQUIRED",
+      "P007_missing_facts": [],
+      "P007_evidence_status": {},
+      "neural_extraction": null,
+      "extracted_fields": {
+        "bidder_count": null,
+        "bidder_list": null,
+        "quotation_invitations": null,
+        "comparative_statement": null,
+        "tender_mode": null,
+        "bidder_count_in_text": 3,
+        "quotation_in_text": false,
+        "comparative_in_text": false
+      },
+      "evidence_claim_names": [
+        "P007"
+      ],
+      "first_loss_point": "A/B ambiguous: raw text contains bidder_count but no extracted nor evidence claim present"
+    },
+    {
+      "scenario_id": "S099",
+      "raw_input": "Limited tender for projectors worth \u20b925,000 with 3 participating bidders.",
+      "gold_route": "limited_tender",
+      "gold_decision": "PROCEED",
+      "predicted_route": "limited_tender",
+      "predicted_decision": "ESCALATE",
+      "predicted_policy_results": [
+        {
+          "policy_id": "P007",
+          "status": "REVIEW_REQUIRED",
+          "satisfied_conditions": [
+            "P007_C2",
+            "P007_C3"
+          ],
+          "failed_conditions": [
+            "P007_C1"
+          ],
+          "unknown_conditions": [],
+          "required_evidence": [
+            "bidder_list",
+            "quotation_invitations",
+            "comparative_statement"
+          ],
+          "evidence_status": {},
+          "source_reference": {
+            "document": "GFR_2017",
+            "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+            "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+          },
+          "explanation": "Conflicting or unverified evidence requires human review.",
+          "missing_facts": [],
+          "trigger_result": "FALSE"
+        }
+      ],
+      "evidence_status_top": {
+        "P007": {}
+      },
+      "P007_required_evidence": [
+        "bidder_list",
+        "quotation_invitations",
+        "comparative_statement"
+      ],
+      "P007_status": "REVIEW_REQUIRED",
+      "P007_missing_facts": [],
+      "P007_evidence_status": {},
+      "neural_extraction": null,
+      "extracted_fields": {
+        "bidder_count": null,
+        "bidder_list": null,
+        "quotation_invitations": null,
+        "comparative_statement": null,
+        "tender_mode": null,
+        "bidder_count_in_text": 3,
+        "quotation_in_text": false,
+        "comparative_in_text": false
+      },
+      "evidence_claim_names": [
+        "P007"
+      ],
+      "first_loss_point": "A/B ambiguous: raw text contains bidder_count but no extracted nor evidence claim present"
+    },
+    {
+      "scenario_id": "S109",
+      "raw_input": "Limited tender for projectors worth \u20b915,000 with 3 participating bidders.",
+      "gold_route": "limited_tender",
+      "gold_decision": "PROCEED",
+      "predicted_route": "limited_tender",
+      "predicted_decision": "ESCALATE",
+      "predicted_policy_results": [
+        {
+          "policy_id": "P007",
+          "status": "REVIEW_REQUIRED",
+          "satisfied_conditions": [
+            "P007_C2",
+            "P007_C3"
+          ],
+          "failed_conditions": [
+            "P007_C1"
+          ],
+          "unknown_conditions": [],
+          "required_evidence": [
+            "bidder_list",
+            "quotation_invitations",
+            "comparative_statement"
+          ],
+          "evidence_status": {},
+          "source_reference": {
+            "document": "GFR_2017",
+            "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+            "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+          },
+          "explanation": "Conflicting or unverified evidence requires human review.",
+          "missing_facts": [],
+          "trigger_result": "FALSE"
+        }
+      ],
+      "evidence_status_top": {
+        "P007": {}
+      },
+      "P007_required_evidence": [
+        "bidder_list",
+        "quotation_invitations",
+        "comparative_statement"
+      ],
+      "P007_status": "REVIEW_REQUIRED",
+      "P007_missing_facts": [],
+      "P007_evidence_status": {},
+      "neural_extraction": null,
+      "extracted_fields": {
+        "bidder_count": null,
+        "bidder_list": null,
+        "quotation_invitations": null,
+        "comparative_statement": null,
+        "tender_mode": null,
+        "bidder_count_in_text": 3,
+        "quotation_in_text": false,
+        "comparative_in_text": false
+      },
+      "evidence_claim_names": [
+        "P007"
+      ],
+      "first_loss_point": "A/B ambiguous: raw text contains bidder_count but no extracted nor evidence claim present"
+    },
+    {
+      "scenario_id": "S119",
+      "raw_input": "Limited tender for projectors worth \u20b92,500,000 with 3 participating bidders.",
+      "gold_route": "limited_tender",
+      "gold_decision": "PROCEED",
+      "predicted_route": "limited_tender",
+      "predicted_decision": "ESCALATE",
+      "predicted_policy_results": [
+        {
+          "policy_id": "P007",
+          "status": "REVIEW_REQUIRED",
+          "satisfied_conditions": [
+            "P007_C2",
+            "P007_C3"
+          ],
+          "failed_conditions": [
+            "P007_C1"
+          ],
+          "unknown_conditions": [],
+          "required_evidence": [
+            "bidder_list",
+            "quotation_invitations",
+            "comparative_statement"
+          ],
+          "evidence_status": {},
+          "source_reference": {
+            "document": "GFR_2017",
+            "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+            "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+          },
+          "explanation": "Conflicting or unverified evidence requires human review.",
+          "missing_facts": [],
+          "trigger_result": "FALSE"
+        }
+      ],
+      "evidence_status_top": {
+        "P007": {}
+      },
+      "P007_required_evidence": [
+        "bidder_list",
+        "quotation_invitations",
+        "comparative_statement"
+      ],
+      "P007_status": "REVIEW_REQUIRED",
+      "P007_missing_facts": [],
+      "P007_evidence_status": {},
+      "neural_extraction": null,
+      "extracted_fields": {
+        "bidder_count": null,
+        "bidder_list": null,
+        "quotation_invitations": null,
+        "comparative_statement": null,
+        "tender_mode": null,
+        "bidder_count_in_text": 3,
+        "quotation_in_text": false,
+        "comparative_in_text": false
+      },
+      "evidence_claim_names": [
+        "P007"
+      ],
+      "first_loss_point": "A/B ambiguous: raw text contains bidder_count but no extracted nor evidence claim present"
+    }
+  ]
+}

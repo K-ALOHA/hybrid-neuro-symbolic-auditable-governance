@@ -1,0 +1,1871 @@
+{
+  "phase": "PHASE_8H",
+  "title": "Policy Mismatch Adjudication",
+  "status": "COMPLETE",
+  "total_mismatches": 127,
+  "category_totals": {
+    "CORRECT_ENGINE": 27,
+    "GOLD_AMBIGUOUS": 15,
+    "INCORRECT_ENGINE": 1,
+    "INPUT_INSUFFICIENT": 84
+  },
+  "category_percentages": {
+    "CORRECT_ENGINE": 21.3,
+    "GOLD_AMBIGUOUS": 11.8,
+    "INCORRECT_ENGINE": 0.8,
+    "INPUT_INSUFFICIENT": 66.1
+  },
+  "policy_breakdown": {
+    "P001": {
+      "GOLD_AMBIGUOUS": 6
+    },
+    "P002": {
+      "GOLD_AMBIGUOUS": 1
+    },
+    "P003": {
+      "INPUT_INSUFFICIENT": 24
+    },
+    "P005": {
+      "GOLD_AMBIGUOUS": 1
+    },
+    "P006": {
+      "INPUT_INSUFFICIENT": 5,
+      "GOLD_AMBIGUOUS": 1
+    },
+    "P007": {
+      "CORRECT_ENGINE": 26
+    },
+    "P009": {
+      "INPUT_INSUFFICIENT": 11,
+      "GOLD_AMBIGUOUS": 1,
+      "CORRECT_ENGINE": 1
+    },
+    "P010": {
+      "INPUT_INSUFFICIENT": 41,
+      "GOLD_AMBIGUOUS": 5
+    },
+    "P011": {
+      "INPUT_INSUFFICIENT": 3,
+      "INCORRECT_ENGINE": 1
+    }
+  },
+  "adjudications": [
+    {
+      "adjudication": "GOLD_AMBIGUOUS",
+      "confidence": "LOW",
+      "reason": "Unclear mismatch pattern: predicted NOT_EVALUATED vs gold REVIEW_REQUIRED.",
+      "scenario_id": "S024",
+      "policy_id": "P002",
+      "gold_status": "REVIEW_REQUIRED",
+      "predicted_status": "NOT_EVALUATED",
+      "missing_facts": [],
+      "trigger_result": "NOT_EVALUATED",
+      "request_text": "Direct purchase without quotation of lab equipment worth \u20b950,000 not on GeM and above the direct-purchase ceiling."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (purchase_committee_formed, purchase_committee_approval). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S024",
+      "policy_id": "P003",
+      "gold_status": "REVIEW_REQUIRED",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "purchase_committee_formed",
+        "purchase_committee_approval"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Direct purchase without quotation of lab equipment worth \u20b950,000 not on GeM and above the direct-purchase ceiling."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (purchase_committee_formed, purchase_committee_approval). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S033",
+      "policy_id": "P003",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "purchase_committee_formed",
+        "purchase_committee_approval"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Fleet Management requests a non-IT motorised trolley for the vehicle workshop valued at \u20b980,000. The procurement is not on GeM and no tender has been invoked."
+    },
+    {
+      "adjudication": "CORRECT_ENGINE",
+      "confidence": "HIGH",
+      "reason": "Engine and gold both expect UNKNOWN due to missing facts.",
+      "scenario_id": "S034",
+      "policy_id": "P007",
+      "gold_status": "NOT_APPLICABLE",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "tender_mode",
+        "bidder_count"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Engineering seeks to procure field-testing sensors worth \u20b92,60,000 under standard procurement and has a valid technical specification package."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (e_procurement_used, tender_mode). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S034",
+      "policy_id": "P010",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "e_procurement_used",
+        "tender_mode"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Engineering seeks to procure field-testing sensors worth \u20b92,60,000 under standard procurement and has a valid technical specification package."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (e_procurement_used). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S035",
+      "policy_id": "P010",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "e_procurement_used"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Operations proposes procurement of backup UPS units worth \u20b95,00,000 for the plant control room. The requirement is not covered by GeM and is being processed under competitive procurement."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (tender_mode, bidder_count). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S036",
+      "policy_id": "P006",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "tender_mode",
+        "bidder_count"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Medical Services seeks to procure diagnostic equipment valued at \u20b925,00,000 and has published the tender on the central public procurement portal."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (tender_mode). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S036",
+      "policy_id": "P009",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "tender_mode"
+      ],
+      "trigger_result": "FALSE",
+      "request_text": "Medical Services seeks to procure diagnostic equipment valued at \u20b925,00,000 and has published the tender on the central public procurement portal."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (e_procurement_used, tender_mode). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S036",
+      "policy_id": "P010",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "e_procurement_used",
+        "tender_mode"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Medical Services seeks to procure diagnostic equipment valued at \u20b925,00,000 and has published the tender on the central public procurement portal."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (tender_mode, bidder_count). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S037",
+      "policy_id": "P006",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "tender_mode",
+        "bidder_count"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "ICT will procure a network firewall bundle for the data centre at a value of \u20b930,00,000, with bid submission through the e-procurement portal."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (e_publish_done, tender_mode). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S037",
+      "policy_id": "P009",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "e_publish_done",
+        "tender_mode"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "ICT will procure a network firewall bundle for the data centre at a value of \u20b930,00,000, with bid submission through the e-procurement portal."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (purchase_committee_formed, purchase_committee_approval). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S038",
+      "policy_id": "P003",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "purchase_committee_formed",
+        "purchase_committee_approval"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Security wants to buy CCTV accessories worth \u20b945,000. The item is listed on GeM and the user requests procurement through the GeM portal."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (gem_exception_valid, outside_gem_evidence). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S038",
+      "policy_id": "P011",
+      "gold_status": "REVIEW_REQUIRED",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "gem_exception_valid",
+        "outside_gem_evidence"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Security wants to buy CCTV accessories worth \u20b945,000. The item is listed on GeM and the user requests procurement through the GeM portal."
+    },
+    {
+      "adjudication": "GOLD_AMBIGUOUS",
+      "confidence": "LOW",
+      "reason": "Unclear mismatch pattern: predicted NOT_EVALUATED vs gold PASS.",
+      "scenario_id": "S039",
+      "policy_id": "P001",
+      "gold_status": "PASS",
+      "predicted_status": "NOT_EVALUATED",
+      "missing_facts": [],
+      "trigger_result": "NOT_EVALUATED",
+      "request_text": "The Procurement Cell notes an outside-GeM purchase of an item worth \u20b91,40,000 that is available on GeM, but a valid GeMAR certificate is attached."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (purchase_committee_formed, purchase_committee_approval). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S039",
+      "policy_id": "P003",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "purchase_committee_formed",
+        "purchase_committee_approval"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "The Procurement Cell notes an outside-GeM purchase of an item worth \u20b91,40,000 that is available on GeM, but a valid GeMAR certificate is attached."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (e_procurement_used). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S040",
+      "policy_id": "P010",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "e_procurement_used"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Estate proposes a civil maintenance contract worth \u20b99,50,000 using a limited bidder list. There are five vendors on the invite list."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (purchase_committee_formed, purchase_committee_approval). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S043",
+      "policy_id": "P003",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "purchase_committee_formed",
+        "purchase_committee_approval"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Stores requests a consumables purchase worth \u20b925,001; the amount is just above the direct purchase limit and the item is not available on GeM."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (purchase_committee_approval). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S044",
+      "policy_id": "P003",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "purchase_committee_approval"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Laboratory requests testing equipment worth \u20b92,49,999. The requirement sits just below the Purchase Committee ceiling and needs approval under the committee route."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (purchase_committee_approval). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S045",
+      "policy_id": "P003",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "purchase_committee_approval"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Laboratory requests testing equipment worth \u20b92,50,000. The amount exactly matches the Purchase Committee ceiling and the committee has approved the purchase."
+    },
+    {
+      "adjudication": "GOLD_AMBIGUOUS",
+      "confidence": "LOW",
+      "reason": "Unclear mismatch pattern: predicted NOT_EVALUATED vs gold PASS.",
+      "scenario_id": "S045",
+      "policy_id": "P010",
+      "gold_status": "PASS",
+      "predicted_status": "NOT_EVALUATED",
+      "missing_facts": [],
+      "trigger_result": "NOT_EVALUATED",
+      "request_text": "Laboratory requests testing equipment worth \u20b92,50,000. The amount exactly matches the Purchase Committee ceiling and the committee has approved the purchase."
+    },
+    {
+      "adjudication": "CORRECT_ENGINE",
+      "confidence": "HIGH",
+      "reason": "Engine and gold both expect UNKNOWN due to missing facts.",
+      "scenario_id": "S046",
+      "policy_id": "P007",
+      "gold_status": "NOT_APPLICABLE",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "tender_mode",
+        "bidder_count"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Laboratory requests testing equipment worth \u20b92,50,001. The value exceeds the Purchase Committee ceiling by \u20b91 and requires a higher route."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (e_procurement_used, tender_mode). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S046",
+      "policy_id": "P010",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "e_procurement_used",
+        "tender_mode"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Laboratory requests testing equipment worth \u20b92,50,001. The value exceeds the Purchase Committee ceiling by \u20b91 and requires a higher route."
+    },
+    {
+      "adjudication": "CORRECT_ENGINE",
+      "confidence": "HIGH",
+      "reason": "Engine and gold both expect UNKNOWN due to missing facts.",
+      "scenario_id": "S047",
+      "policy_id": "P007",
+      "gold_status": "NOT_APPLICABLE",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "bidder_count"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Transport wishes to acquire a specialised maintenance vehicle worth \u20b924,99,999. The value is just below the open tender threshold."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (e_procurement_used). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S047",
+      "policy_id": "P010",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "e_procurement_used"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Transport wishes to acquire a specialised maintenance vehicle worth \u20b924,99,999. The value is just below the open tender threshold."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (e_publish_done). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S048",
+      "policy_id": "P009",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "e_publish_done"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Transport wishes to acquire a specialised maintenance vehicle worth \u20b925,00,000. The value equals the open tender threshold and is to be published formally."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (e_procurement_used). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S048",
+      "policy_id": "P010",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "e_procurement_used"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Transport wishes to acquire a specialised maintenance vehicle worth \u20b925,00,000. The value equals the open tender threshold and is to be published formally."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (e_publish_done). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S049",
+      "policy_id": "P009",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "e_publish_done"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Transport wishes to acquire a specialised maintenance vehicle worth \u20b925,00,001. The amount exceeds the open tender threshold and therefore cannot be restricted."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (e_procurement_used). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S049",
+      "policy_id": "P010",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "e_procurement_used"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Transport wishes to acquire a specialised maintenance vehicle worth \u20b925,00,001. The amount exceeds the open tender threshold and therefore cannot be restricted."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (purchase_committee_formed, purchase_committee_approval). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S050",
+      "policy_id": "P003",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "purchase_committee_formed",
+        "purchase_committee_approval"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Safety needs a fire alarm panel worth \u20b92,49,999. The request is above the limited tender minimum but still below the open tender threshold."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (purchase_committee_formed, purchase_committee_approval). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S051",
+      "policy_id": "P003",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "purchase_committee_formed",
+        "purchase_committee_approval"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Safety needs a fire alarm panel worth \u20b92,50,000. The amount matches the lower bound for limited tender and the list of bidders is attached."
+    },
+    {
+      "adjudication": "GOLD_AMBIGUOUS",
+      "confidence": "LOW",
+      "reason": "Unclear mismatch pattern: predicted NOT_EVALUATED vs gold PASS.",
+      "scenario_id": "S051",
+      "policy_id": "P010",
+      "gold_status": "PASS",
+      "predicted_status": "NOT_EVALUATED",
+      "missing_facts": [],
+      "trigger_result": "NOT_EVALUATED",
+      "request_text": "Safety needs a fire alarm panel worth \u20b92,50,000. The amount matches the lower bound for limited tender and the list of bidders is attached."
+    },
+    {
+      "adjudication": "CORRECT_ENGINE",
+      "confidence": "HIGH",
+      "reason": "Engine and gold both expect UNKNOWN due to missing facts.",
+      "scenario_id": "S052",
+      "policy_id": "P007",
+      "gold_status": "NOT_APPLICABLE",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "tender_mode",
+        "bidder_count"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Energy intends to buy distribution transformers worth \u20b924,99,999 and has not yet decided whether to use the competitive bid route or a restricted route."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (e_procurement_used, tender_mode). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S052",
+      "policy_id": "P010",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "e_procurement_used",
+        "tender_mode"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Energy intends to buy distribution transformers worth \u20b924,99,999 and has not yet decided whether to use the competitive bid route or a restricted route."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (e_publish_done). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S053",
+      "policy_id": "P009",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "e_publish_done"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Energy intends to buy distribution transformers worth \u20b925,00,000 as a public tender with e-publishing, because the amount equals the open tender threshold."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (e_procurement_used). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S053",
+      "policy_id": "P010",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "e_procurement_used"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Energy intends to buy distribution transformers worth \u20b925,00,000 as a public tender with e-publishing, because the amount equals the open tender threshold."
+    },
+    {
+      "adjudication": "CORRECT_ENGINE",
+      "confidence": "HIGH",
+      "reason": "Engine and gold both expect UNKNOWN due to missing facts.",
+      "scenario_id": "S054",
+      "policy_id": "P007",
+      "gold_status": "NOT_APPLICABLE",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "bidder_count"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Audit requests data-storage media worth \u20b92,50,001, a value that is just above the committee ceiling and below the open tender threshold."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (e_procurement_used). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S054",
+      "policy_id": "P010",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "e_procurement_used"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Audit requests data-storage media worth \u20b92,50,001, a value that is just above the committee ceiling and below the open tender threshold."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (purchase_committee_formed, purchase_committee_approval). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S055",
+      "policy_id": "P003",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "purchase_committee_formed",
+        "purchase_committee_approval"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Legal Services needs a contract management software subscription worth \u20b92,50,000. The value is exactly at the committee ceiling and no GeM alternative is available."
+    },
+    {
+      "adjudication": "GOLD_AMBIGUOUS",
+      "confidence": "LOW",
+      "reason": "Unclear mismatch pattern: predicted NOT_EVALUATED vs gold PASS.",
+      "scenario_id": "S055",
+      "policy_id": "P010",
+      "gold_status": "PASS",
+      "predicted_status": "NOT_EVALUATED",
+      "missing_facts": [],
+      "trigger_result": "NOT_EVALUATED",
+      "request_text": "Legal Services needs a contract management software subscription worth \u20b92,50,000. The value is exactly at the committee ceiling and no GeM alternative is available."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (purchase_committee_formed, purchase_committee_approval). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S056",
+      "policy_id": "P003",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "purchase_committee_formed",
+        "purchase_committee_approval"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "IT requests procurement of network switches worth \u20b91,40,000 and has been advised to use the direct purchase route even though the value exceeds the direct purchase limit."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (purchase_committee_formed, purchase_committee_approval). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S057",
+      "policy_id": "P003",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "purchase_committee_formed",
+        "purchase_committee_approval"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "IT requests procurement of network switches worth \u20b91,80,000; the file notes 'direct purchase' in a note, but the value clearly exceeds the direct purchase limit."
+    },
+    {
+      "adjudication": "CORRECT_ENGINE",
+      "confidence": "HIGH",
+      "reason": "Engine and gold both expect UNKNOWN due to missing facts.",
+      "scenario_id": "S058",
+      "policy_id": "P007",
+      "gold_status": "NOT_APPLICABLE",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "tender_mode",
+        "bidder_count"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Civil Works proposes a civil repair package of \u20b97,00,000 under the purchase committee route, though it would have to exceed the committee ceiling and be processed via a broader competitive process."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (e_procurement_used, tender_mode). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S058",
+      "policy_id": "P010",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "e_procurement_used",
+        "tender_mode"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Civil Works proposes a civil repair package of \u20b97,00,000 under the purchase committee route, though it would have to exceed the committee ceiling and be processed via a broader competitive process."
+    },
+    {
+      "adjudication": "CORRECT_ENGINE",
+      "confidence": "HIGH",
+      "reason": "Engine and gold both expect UNKNOWN due to missing facts.",
+      "scenario_id": "S059",
+      "policy_id": "P007",
+      "gold_status": "NOT_APPLICABLE",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "tender_mode",
+        "bidder_count"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Civil Works proposes procurement for trenching and maintenance worth \u20b92,60,001 and the note says 'committee route', but the estimate is above the committee cap."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (e_procurement_used, tender_mode). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S059",
+      "policy_id": "P010",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "e_procurement_used",
+        "tender_mode"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Civil Works proposes procurement for trenching and maintenance worth \u20b92,60,001 and the note says 'committee route', but the estimate is above the committee cap."
+    },
+    {
+      "adjudication": "CORRECT_ENGINE",
+      "confidence": "HIGH",
+      "reason": "Engine and gold both expect UNKNOWN due to missing facts.",
+      "scenario_id": "S060",
+      "policy_id": "P007",
+      "gold_status": "NOT_APPLICABLE",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "bidder_count"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Research requests a limited tender for laboratory instruments worth \u20b98,00,000 in a file where the quantity and value point to normal competitive action rather than a restricted route."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (e_procurement_used). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S060",
+      "policy_id": "P010",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "e_procurement_used"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Research requests a limited tender for laboratory instruments worth \u20b98,00,000 in a file where the quantity and value point to normal competitive action rather than a restricted route."
+    },
+    {
+      "adjudication": "CORRECT_ENGINE",
+      "confidence": "HIGH",
+      "reason": "Engine and gold both expect UNKNOWN due to missing facts.",
+      "scenario_id": "S061",
+      "policy_id": "P007",
+      "gold_status": "NOT_APPLICABLE",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "bidder_count"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Procurement processing notes say the package is 'limited tender' for \u20b921,00,000, even though the value is well above the tender threshold for open tender and was advertised to all vendors."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (e_procurement_used). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S061",
+      "policy_id": "P010",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "e_procurement_used"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Procurement processing notes say the package is 'limited tender' for \u20b921,00,000, even though the value is well above the tender threshold for open tender and was advertised to all vendors."
+    },
+    {
+      "adjudication": "CORRECT_ENGINE",
+      "confidence": "HIGH",
+      "reason": "Engine and gold both expect UNKNOWN due to missing facts.",
+      "scenario_id": "S062",
+      "policy_id": "P007",
+      "gold_status": "NOT_APPLICABLE",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "tender_mode",
+        "bidder_count"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Supply wants to buy office furniture worth \u20b93,00,000. The requirement is listed on GeM, but a note claims that a non-GeM route was chosen without a recorded exemption."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (e_procurement_used, tender_mode). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S062",
+      "policy_id": "P010",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "e_procurement_used",
+        "tender_mode"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Supply wants to buy office furniture worth \u20b93,00,000. The requirement is listed on GeM, but a note claims that a non-GeM route was chosen without a recorded exemption."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (gem_exception_valid, outside_gem_evidence). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S062",
+      "policy_id": "P011",
+      "gold_status": "REVIEW_REQUIRED",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "gem_exception_valid",
+        "outside_gem_evidence"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Supply wants to buy office furniture worth \u20b93,00,000. The requirement is listed on GeM, but a note claims that a non-GeM route was chosen without a recorded exemption."
+    },
+    {
+      "adjudication": "CORRECT_ENGINE",
+      "confidence": "HIGH",
+      "reason": "Engine and gold both expect UNKNOWN due to missing facts.",
+      "scenario_id": "S063",
+      "policy_id": "P007",
+      "gold_status": "NOT_APPLICABLE",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "tender_mode",
+        "bidder_count"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Telecom is sourcing a data relay unit for \u20b95,00,000 and the justification says it is a single-source proprietary item, but the specification shows more than one technically equivalent product is available."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (e_procurement_used, tender_mode). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S063",
+      "policy_id": "P010",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "e_procurement_used",
+        "tender_mode"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Telecom is sourcing a data relay unit for \u20b95,00,000 and the justification says it is a single-source proprietary item, but the specification shows more than one technically equivalent product is available."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (purchase_committee_formed, purchase_committee_approval). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S064",
+      "policy_id": "P003",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "purchase_committee_formed",
+        "purchase_committee_approval"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Maintenance requests a generator component worth \u20b91,85,000 and notes that it was procured under the direct purchase route, even though the value exceeds the direct limit."
+    },
+    {
+      "adjudication": "CORRECT_ENGINE",
+      "confidence": "HIGH",
+      "reason": "Engine and gold both expect UNKNOWN due to missing facts.",
+      "scenario_id": "S065",
+      "policy_id": "P007",
+      "gold_status": "NOT_APPLICABLE",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "bidder_count"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Training wants to run a vendor workshop for \u20b94,50,000 with the phrase 'open tender' in the file, yet the estimate sheet indicates a limited bidder process with only three vendors."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (e_procurement_used). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S065",
+      "policy_id": "P010",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "e_procurement_used"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Training wants to run a vendor workshop for \u20b94,50,000 with the phrase 'open tender' in the file, yet the estimate sheet indicates a limited bidder process with only three vendors."
+    },
+    {
+      "adjudication": "GOLD_AMBIGUOUS",
+      "confidence": "LOW",
+      "reason": "Unclear mismatch pattern: predicted NOT_EVALUATED vs gold UNKNOWN.",
+      "scenario_id": "S066",
+      "policy_id": "P001",
+      "gold_status": "UNKNOWN",
+      "predicted_status": "NOT_EVALUATED",
+      "missing_facts": [],
+      "trigger_result": "NOT_EVALUATED",
+      "request_text": "Healthcare seeks to procure physiotherapy equipment worth \u20b92,20,000 without attaching the purchase committee minutes. The technical file is complete but the approval record is missing."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (purchase_committee_approval). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S066",
+      "policy_id": "P003",
+      "gold_status": "REVIEW_REQUIRED",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "purchase_committee_approval"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Healthcare seeks to procure physiotherapy equipment worth \u20b92,20,000 without attaching the purchase committee minutes. The technical file is complete but the approval record is missing."
+    },
+    {
+      "adjudication": "GOLD_AMBIGUOUS",
+      "confidence": "LOW",
+      "reason": "Unclear mismatch pattern: predicted NOT_EVALUATED vs gold UNKNOWN.",
+      "scenario_id": "S067",
+      "policy_id": "P001",
+      "gold_status": "UNKNOWN",
+      "predicted_status": "NOT_EVALUATED",
+      "missing_facts": [],
+      "trigger_result": "NOT_EVALUATED",
+      "request_text": "Healthcare seeks to procure medical fixtures worth \u20b95,20,000. The bid is advertised on a portal, but the e-publishing certificate is absent and the final procurement note is incomplete."
+    },
+    {
+      "adjudication": "GOLD_AMBIGUOUS",
+      "confidence": "LOW",
+      "reason": "Engine and gold disagree on status without clear missing-fact or evidence explanation.",
+      "scenario_id": "S067",
+      "policy_id": "P005",
+      "gold_status": "REVIEW_REQUIRED",
+      "predicted_status": "PASS",
+      "missing_facts": [],
+      "trigger_result": "TRUE",
+      "request_text": "Healthcare seeks to procure medical fixtures worth \u20b95,20,000. The bid is advertised on a portal, but the e-publishing certificate is absent and the final procurement note is incomplete."
+    },
+    {
+      "adjudication": "CORRECT_ENGINE",
+      "confidence": "HIGH",
+      "reason": "Engine and gold both expect UNKNOWN due to missing facts.",
+      "scenario_id": "S067",
+      "policy_id": "P007",
+      "gold_status": "NOT_APPLICABLE",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "tender_mode",
+        "bidder_count"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Healthcare seeks to procure medical fixtures worth \u20b95,20,000. The bid is advertised on a portal, but the e-publishing certificate is absent and the final procurement note is incomplete."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (e_procurement_used, tender_mode). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S067",
+      "policy_id": "P010",
+      "gold_status": "FAIL",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "e_procurement_used",
+        "tender_mode"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Healthcare seeks to procure medical fixtures worth \u20b95,20,000. The bid is advertised on a portal, but the e-publishing certificate is absent and the final procurement note is incomplete."
+    },
+    {
+      "adjudication": "CORRECT_ENGINE",
+      "confidence": "HIGH",
+      "reason": "Engine and gold both expect UNKNOWN due to missing facts.",
+      "scenario_id": "S068",
+      "policy_id": "P007",
+      "gold_status": "NOT_APPLICABLE",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "tender_mode",
+        "bidder_count"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Finance is procuring a high-security printer worth \u20b93,00,000 with a valid requirement note and a vendor quote, but no authorisation from the competent authority is included."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (e_procurement_used, tender_mode). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S068",
+      "policy_id": "P010",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "e_procurement_used",
+        "tender_mode"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Finance is procuring a high-security printer worth \u20b93,00,000 with a valid requirement note and a vendor quote, but no authorisation from the competent authority is included."
+    },
+    {
+      "adjudication": "GOLD_AMBIGUOUS",
+      "confidence": "MEDIUM",
+      "reason": "Engine returns PASS despite missing facts ['bidder_count']. Gold expects FAIL, possibly requiring those facts to be verified.",
+      "scenario_id": "S069",
+      "policy_id": "P006",
+      "gold_status": "FAIL",
+      "predicted_status": "PASS",
+      "missing_facts": [
+        "bidder_count"
+      ],
+      "trigger_result": "TRUE",
+      "request_text": "Finance asks for an open tender of \u20b930,00,000. The tender is e-published and routed through the e-procurement portal, but the bid opening record is missing."
+    },
+    {
+      "adjudication": "GOLD_AMBIGUOUS",
+      "confidence": "LOW",
+      "reason": "Engine and gold disagree on status without clear missing-fact or evidence explanation.",
+      "scenario_id": "S069",
+      "policy_id": "P009",
+      "gold_status": "FAIL",
+      "predicted_status": "PASS",
+      "missing_facts": [],
+      "trigger_result": "TRUE",
+      "request_text": "Finance asks for an open tender of \u20b930,00,000. The tender is e-published and routed through the e-procurement portal, but the bid opening record is missing."
+    },
+    {
+      "adjudication": "GOLD_AMBIGUOUS",
+      "confidence": "LOW",
+      "reason": "Engine and gold disagree on status without clear missing-fact or evidence explanation.",
+      "scenario_id": "S069",
+      "policy_id": "P010",
+      "gold_status": "FAIL",
+      "predicted_status": "PASS",
+      "missing_facts": [],
+      "trigger_result": "TRUE",
+      "request_text": "Finance asks for an open tender of \u20b930,00,000. The tender is e-published and routed through the e-procurement portal, but the bid opening record is missing."
+    },
+    {
+      "adjudication": "GOLD_AMBIGUOUS",
+      "confidence": "LOW",
+      "reason": "Unclear mismatch pattern: predicted NOT_EVALUATED vs gold FAIL.",
+      "scenario_id": "S070",
+      "policy_id": "P001",
+      "gold_status": "FAIL",
+      "predicted_status": "NOT_EVALUATED",
+      "missing_facts": [],
+      "trigger_result": "NOT_EVALUATED",
+      "request_text": "Education tries to buy laboratory furniture worth \u20b91,20,000 from a non-GeM vendor even though the item is listed on GeM and the file does not include any GeMAR approval."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (purchase_committee_formed, purchase_committee_approval). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S070",
+      "policy_id": "P003",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "purchase_committee_formed",
+        "purchase_committee_approval"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Education tries to buy laboratory furniture worth \u20b91,20,000 from a non-GeM vendor even though the item is listed on GeM and the file does not include any GeMAR approval."
+    },
+    {
+      "adjudication": "CORRECT_ENGINE",
+      "confidence": "HIGH",
+      "reason": "Engine and gold both expect UNKNOWN due to missing facts.",
+      "scenario_id": "S071",
+      "policy_id": "P007",
+      "gold_status": "NOT_APPLICABLE",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "bidder_count"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Education seeks to issue a limited tender for digital projectors worth \u20b94,10,000. The bidding note shows three invited firms and includes the comparative statement."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (e_procurement_used). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S071",
+      "policy_id": "P010",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "e_procurement_used"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Education seeks to issue a limited tender for digital projectors worth \u20b94,10,000. The bidding note shows three invited firms and includes the comparative statement."
+    },
+    {
+      "adjudication": "CORRECT_ENGINE",
+      "confidence": "HIGH",
+      "reason": "Engine and gold both expect UNKNOWN due to missing facts.",
+      "scenario_id": "S072",
+      "policy_id": "P007",
+      "gold_status": "NOT_APPLICABLE",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "tender_mode",
+        "bidder_count"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Library asks to buy audio-visual equipment worth \u20b96,00,000. The file has a valid indent and quotation, but the technical specification is inconsistent with the scope note."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (e_procurement_used, tender_mode). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S072",
+      "policy_id": "P010",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "e_procurement_used",
+        "tender_mode"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Library asks to buy audio-visual equipment worth \u20b96,00,000. The file has a valid indent and quotation, but the technical specification is inconsistent with the scope note."
+    },
+    {
+      "adjudication": "CORRECT_ENGINE",
+      "confidence": "HIGH",
+      "reason": "Engine and gold both expect UNKNOWN due to missing facts.",
+      "scenario_id": "S073",
+      "policy_id": "P007",
+      "gold_status": "NOT_APPLICABLE",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "bidder_count"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Library asks to issue a limited tender for reference equipment worth \u20b97,50,000. The bidder list includes six names but the file does not show the comparative statement."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (e_procurement_used). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S073",
+      "policy_id": "P010",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "e_procurement_used"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Library asks to issue a limited tender for reference equipment worth \u20b97,50,000. The bidder list includes six names but the file does not show the comparative statement."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (purchase_committee_formed, purchase_committee_approval). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S074",
+      "policy_id": "P003",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "purchase_committee_formed",
+        "purchase_committee_approval"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Administration initiates a direct purchase for office partitions worth \u20b91,60,000 using a local vendor invoice. There is no explanation why the requirement is outside GeM despite the item being listed on the portal."
+    },
+    {
+      "adjudication": "CORRECT_ENGINE",
+      "confidence": "HIGH",
+      "reason": "Engine and gold both expect UNKNOWN due to missing facts.",
+      "scenario_id": "S075",
+      "policy_id": "P007",
+      "gold_status": "NOT_APPLICABLE",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "tender_mode",
+        "bidder_count"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Administration requests a purchase committee purchase for software renewal worth \u20b92,80,000 with a valid technical note and committee order, but the tender file itself is absent."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (e_procurement_used, tender_mode). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S075",
+      "policy_id": "P010",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "e_procurement_used",
+        "tender_mode"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Administration requests a purchase committee purchase for software renewal worth \u20b92,80,000 with a valid technical note and committee order, but the tender file itself is absent."
+    },
+    {
+      "adjudication": "CORRECT_ENGINE",
+      "confidence": "HIGH",
+      "reason": "Engine and gold both expect UNKNOWN due to missing facts.",
+      "scenario_id": "S076",
+      "policy_id": "P007",
+      "gold_status": "NOT_APPLICABLE",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "tender_mode",
+        "bidder_count"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Plant seeks to acquire inspection tools worth \u20b92,90,000. The estimate notes a valid committee route, but the same requirement was previously split into two orders to avoid a higher approval threshold."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (e_procurement_used, tender_mode). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S076",
+      "policy_id": "P010",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "e_procurement_used",
+        "tender_mode"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Plant seeks to acquire inspection tools worth \u20b92,90,000. The estimate notes a valid committee route, but the same requirement was previously split into two orders to avoid a higher approval threshold."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (e_publish_done). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S077",
+      "policy_id": "P009",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "e_publish_done"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Plant has a single consolidated requirement of \u20b931,00,000 for a plant upgrade. Earlier procurement records reveal the requirement was split into smaller components to avoid open tender rules."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (e_procurement_used). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S077",
+      "policy_id": "P010",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "e_procurement_used"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Plant has a single consolidated requirement of \u20b931,00,000 for a plant upgrade. Earlier procurement records reveal the requirement was split into smaller components to avoid open tender rules."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (e_procurement_used). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S078",
+      "policy_id": "P010",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "e_procurement_used"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Utilities seeks to buy a pipeline system worth \u20b945,00,000. Although the tender is e-published and opens on the e-portal, the file also shows a prior split order for the same asset class."
+    },
+    {
+      "adjudication": "GOLD_AMBIGUOUS",
+      "confidence": "LOW",
+      "reason": "Unclear mismatch pattern: predicted NOT_EVALUATED vs gold FAIL.",
+      "scenario_id": "S079",
+      "policy_id": "P001",
+      "gold_status": "FAIL",
+      "predicted_status": "NOT_EVALUATED",
+      "missing_facts": [],
+      "trigger_result": "NOT_EVALUATED",
+      "request_text": "Water Supply plans to buy an item worth \u20b92,60,000 that is listed on GeM, but the file records a non-GeM route without any valid GeMAR evidence and the item is available on the portal."
+    },
+    {
+      "adjudication": "CORRECT_ENGINE",
+      "confidence": "HIGH",
+      "reason": "Engine and gold both expect UNKNOWN due to missing facts.",
+      "scenario_id": "S079",
+      "policy_id": "P007",
+      "gold_status": "NOT_APPLICABLE",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "tender_mode",
+        "bidder_count"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Water Supply plans to buy an item worth \u20b92,60,000 that is listed on GeM, but the file records a non-GeM route without any valid GeMAR evidence and the item is available on the portal."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (e_procurement_used, tender_mode). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S079",
+      "policy_id": "P010",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "e_procurement_used",
+        "tender_mode"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Water Supply plans to buy an item worth \u20b92,60,000 that is listed on GeM, but the file records a non-GeM route without any valid GeMAR evidence and the item is available on the portal."
+    },
+    {
+      "adjudication": "INCORRECT_ENGINE",
+      "confidence": "MEDIUM",
+      "reason": "trigger_result=FALSE but engine returns FAIL. FALSE trigger should indicate compliance.",
+      "scenario_id": "S079",
+      "policy_id": "P011",
+      "gold_status": "REVIEW_REQUIRED",
+      "predicted_status": "FAIL",
+      "missing_facts": [],
+      "trigger_result": "FALSE",
+      "request_text": "Water Supply plans to buy an item worth \u20b92,60,000 that is listed on GeM, but the file records a non-GeM route without any valid GeMAR evidence and the item is available on the portal."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (e_publish_done). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S080",
+      "policy_id": "P009",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "e_publish_done"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Works is procuring a road maintenance package of \u20b927,50,000. The tender file shows e-publishing, an open tender notice, and an approved technical package."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (e_procurement_used). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S080",
+      "policy_id": "P010",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "e_procurement_used"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Works is procuring a road maintenance package of \u20b927,50,000. The tender file shows e-publishing, an open tender notice, and an approved technical package."
+    },
+    {
+      "adjudication": "CORRECT_ENGINE",
+      "confidence": "HIGH",
+      "reason": "Engine and gold both expect UNKNOWN due to missing facts.",
+      "scenario_id": "S081",
+      "policy_id": "P007",
+      "gold_status": "NOT_APPLICABLE",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "tender_mode",
+        "bidder_count"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Works is procuring a combined civil package for \u20b914,00,000 under a restricted route even though the technical specification indicates a broad requirement spanning multiple independent works."
+    },
+    {
+      "adjudication": "CORRECT_ENGINE",
+      "confidence": "HIGH",
+      "reason": "Engine and gold both expect UNKNOWN due to missing facts.",
+      "scenario_id": "S081",
+      "policy_id": "P009",
+      "gold_status": "NOT_APPLICABLE",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "e_publish_done",
+        "tender_mode"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Works is procuring a combined civil package for \u20b914,00,000 under a restricted route even though the technical specification indicates a broad requirement spanning multiple independent works."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (e_procurement_used, tender_mode). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S081",
+      "policy_id": "P010",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "e_procurement_used",
+        "tender_mode"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Works is procuring a combined civil package for \u20b914,00,000 under a restricted route even though the technical specification indicates a broad requirement spanning multiple independent works."
+    },
+    {
+      "adjudication": "CORRECT_ENGINE",
+      "confidence": "HIGH",
+      "reason": "Engine and gold both expect UNKNOWN due to missing facts.",
+      "scenario_id": "S082",
+      "policy_id": "P007",
+      "gold_status": "NOT_APPLICABLE",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "tender_mode",
+        "bidder_count"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Health requires equipment worth \u20b93,20,000. The procurement note says the Committee approved it, but the same file also records an earlier direct-purchase order of a similar item for the same department."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (e_procurement_used, tender_mode). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S082",
+      "policy_id": "P010",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "e_procurement_used",
+        "tender_mode"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Health requires equipment worth \u20b93,20,000. The procurement note says the Committee approved it, but the same file also records an earlier direct-purchase order of a similar item for the same department."
+    },
+    {
+      "adjudication": "CORRECT_ENGINE",
+      "confidence": "HIGH",
+      "reason": "Engine and gold both expect UNKNOWN due to missing facts.",
+      "scenario_id": "S083",
+      "policy_id": "P007",
+      "gold_status": "NOT_APPLICABLE",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "bidder_count"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Mining intends to buy a ventilation package for \u20b96,00,000 using a limited tender. The file contains a broad vendor list and a comparative statement, but also a note that the same requirement was split last month."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (e_procurement_used). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S083",
+      "policy_id": "P010",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "e_procurement_used"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Mining intends to buy a ventilation package for \u20b96,00,000 using a limited tender. The file contains a broad vendor list and a comparative statement, but also a note that the same requirement was split last month."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (e_procurement_used). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S084",
+      "policy_id": "P010",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "e_procurement_used"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Airports seeks to buy a surveillance package worth \u20b925,00,000. The tender is open, e-published, and e-procured, but a related split order from three weeks earlier remains in the file."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (purchase_committee_formed, purchase_committee_approval). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S085",
+      "policy_id": "P003",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "purchase_committee_formed",
+        "purchase_committee_approval"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Water has to procure a pump set worth \u20b91,50,000, but the file says it is available on GeM and is being routed outside GeM without a valid certificate or exemption."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (purchase_committee_formed, purchase_committee_approval). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S086",
+      "policy_id": "P003",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "purchase_committee_formed",
+        "purchase_committee_approval"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Security notes: 'The item is not available on GeM and the requisition is under direct purchase.' However, the same file later says the value should be processed through the committee route because a quantity increase is pending."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (purchase_committee_formed, purchase_committee_approval). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S087",
+      "policy_id": "P003",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "purchase_committee_formed",
+        "purchase_committee_approval"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "The evaluators wrote: 'Direct purchase is suitable because the cost is below the committee limit.' Later the same note says, 'The requirement was incorrectly split across two lines and should be treated as one package.'"
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (e_publish_done). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S088",
+      "policy_id": "P009",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "e_publish_done"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "The procurement file says, 'This is a limited-tender proposal,' but the final page states, 'The contract is being published as an open tender due to the threshold.'"
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (e_procurement_used). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S088",
+      "policy_id": "P010",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "e_procurement_used"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "The procurement file says, 'This is a limited-tender proposal,' but the final page states, 'The contract is being published as an open tender due to the threshold.'"
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (tender_mode, bidder_count). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S089",
+      "policy_id": "P006",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "tender_mode",
+        "bidder_count"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "IT says the tender is open and e-published, but the single sentence 'We are not using CPPP for this procurement' appears in a follow-up clarification note."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (e_procurement_used, tender_mode). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S089",
+      "policy_id": "P010",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "e_procurement_used",
+        "tender_mode"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "IT says the tender is open and e-published, but the single sentence 'We are not using CPPP for this procurement' appears in a follow-up clarification note."
+    },
+    {
+      "adjudication": "GOLD_AMBIGUOUS",
+      "confidence": "LOW",
+      "reason": "Unclear mismatch pattern: predicted NOT_EVALUATED vs gold FAIL.",
+      "scenario_id": "S090",
+      "policy_id": "P001",
+      "gold_status": "FAIL",
+      "predicted_status": "NOT_EVALUATED",
+      "missing_facts": [],
+      "trigger_result": "NOT_EVALUATED",
+      "request_text": "Safety writes 'The item is available on GeM, therefore we are allowed to procure outside GeM' in the first sentence, then remarks 'this is only valid if a proper exception is attached.'"
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (purchase_committee_formed, purchase_committee_approval). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S090",
+      "policy_id": "P003",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "purchase_committee_formed",
+        "purchase_committee_approval"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Safety writes 'The item is available on GeM, therefore we are allowed to procure outside GeM' in the first sentence, then remarks 'this is only valid if a proper exception is attached.'"
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (outside_gem_evidence). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S090",
+      "policy_id": "P011",
+      "gold_status": "REVIEW_REQUIRED",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "outside_gem_evidence"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Safety writes 'The item is available on GeM, therefore we are allowed to procure outside GeM' in the first sentence, then remarks 'this is only valid if a proper exception is attached.'"
+    },
+    {
+      "adjudication": "CORRECT_ENGINE",
+      "confidence": "HIGH",
+      "reason": "Engine and gold both expect UNKNOWN due to missing facts.",
+      "scenario_id": "S091",
+      "policy_id": "P007",
+      "gold_status": "NOT_APPLICABLE",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "tender_mode",
+        "bidder_count"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Transport notes 'We are below the committee ceiling' but the estimate says \u20b92,60,000, which is exactly one rupee above the threshold in a corrected memorandum."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (e_procurement_used, tender_mode). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S091",
+      "policy_id": "P010",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "e_procurement_used",
+        "tender_mode"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Transport notes 'We are below the committee ceiling' but the estimate says \u20b92,60,000, which is exactly one rupee above the threshold in a corrected memorandum."
+    },
+    {
+      "adjudication": "CORRECT_ENGINE",
+      "confidence": "HIGH",
+      "reason": "Engine and gold both expect UNKNOWN due to missing facts.",
+      "scenario_id": "S092",
+      "policy_id": "P007",
+      "gold_status": "NOT_APPLICABLE",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "tender_mode",
+        "bidder_count"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Finance states the procurement is under the committee route, then a later paragraph says 'this is not a committee matter; it is standard bidding because the prior amount was understated.'"
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (e_procurement_used, tender_mode). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S092",
+      "policy_id": "P010",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "e_procurement_used",
+        "tender_mode"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Finance states the procurement is under the committee route, then a later paragraph says 'this is not a committee matter; it is standard bidding because the prior amount was understated.'"
+    },
+    {
+      "adjudication": "CORRECT_ENGINE",
+      "confidence": "HIGH",
+      "reason": "Engine and gold both expect UNKNOWN due to missing facts.",
+      "scenario_id": "S093",
+      "policy_id": "P007",
+      "gold_status": "NOT_APPLICABLE",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "tender_mode",
+        "bidder_count"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Regulatory records say, 'The item is single-source proprietary,' but the checklist shows two suppliers with similar technical capability and the same performance certificate."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (e_procurement_used, tender_mode). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S093",
+      "policy_id": "P010",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "e_procurement_used",
+        "tender_mode"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Regulatory records say, 'The item is single-source proprietary,' but the checklist shows two suppliers with similar technical capability and the same performance certificate."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (purchase_committee_formed, purchase_committee_approval). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S094",
+      "policy_id": "P003",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "purchase_committee_formed",
+        "purchase_committee_approval"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Maintenance notes 'No tender is required because the value is low,' but the file includes a preceding package whose aggregate value crosses the threshold for a higher route."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (e_publish_done). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S095",
+      "policy_id": "P009",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "e_publish_done"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Procurement advertises an open tender, but a postscript says 'This requirement should have been kept as a limited tender because it is a small renovation package.'"
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (e_procurement_used). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S095",
+      "policy_id": "P010",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "e_procurement_used"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Procurement advertises an open tender, but a postscript says 'This requirement should have been kept as a limited tender because it is a small renovation package.'"
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (purchase_committee_formed, purchase_committee_approval). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S096",
+      "policy_id": "P003",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "purchase_committee_formed",
+        "purchase_committee_approval"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "The requisition for repair spares states a value of Rs 2,45,000 and identifies the requirement as a committee-approval item, not a direct purchase."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (purchase_committee_formed, purchase_committee_approval). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S097",
+      "policy_id": "P003",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "purchase_committee_formed",
+        "purchase_committee_approval"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Procurement of modular trolleys, amount written as \u20b92.5 lakh, is to be cleared under the committee route because the estimate matches the threshold exactly."
+    },
+    {
+      "adjudication": "GOLD_AMBIGUOUS",
+      "confidence": "LOW",
+      "reason": "Unclear mismatch pattern: predicted NOT_EVALUATED vs gold PASS.",
+      "scenario_id": "S097",
+      "policy_id": "P010",
+      "gold_status": "PASS",
+      "predicted_status": "NOT_EVALUATED",
+      "missing_facts": [],
+      "trigger_result": "NOT_EVALUATED",
+      "request_text": "Procurement of modular trolleys, amount written as \u20b92.5 lakh, is to be cleared under the committee route because the estimate matches the threshold exactly."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (bidder_count). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S098",
+      "policy_id": "P006",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "bidder_count"
+      ],
+      "trigger_result": "FALSE",
+      "request_text": "The tender estimate says 25 lakh rupees for the substation package, and the notice is being published as open tender because the value meets the threshold."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (e_publish_done). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S098",
+      "policy_id": "P009",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "e_publish_done"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "The tender estimate says 25 lakh rupees for the substation package, and the notice is being published as open tender because the value meets the threshold."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (e_procurement_used). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S098",
+      "policy_id": "P010",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "e_procurement_used"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "The tender estimate says 25 lakh rupees for the substation package, and the notice is being published as open tender because the value meets the threshold."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (tender_mode, bidder_count). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S099",
+      "policy_id": "P006",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "tender_mode",
+        "bidder_count"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Catering seeks a contract for meal services at a value of Rs 27,50,000; the note says this is not a limited-tender case and must go through an open competitive process."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (e_publish_done, tender_mode). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S099",
+      "policy_id": "P009",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "e_publish_done",
+        "tender_mode"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Catering seeks a contract for meal services at a value of Rs 27,50,000; the note says this is not a limited-tender case and must go through an open competitive process."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (e_procurement_used, tender_mode). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S099",
+      "policy_id": "P010",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "e_procurement_used",
+        "tender_mode"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "Catering seeks a contract for meal services at a value of Rs 27,50,000; the note says this is not a limited-tender case and must go through an open competitive process."
+    },
+    {
+      "adjudication": "INPUT_INSUFFICIENT",
+      "confidence": "MEDIUM",
+      "reason": "Missing required facts (purchase_committee_formed, purchase_committee_approval). Cannot determine if engine or gold is wrong without those facts.",
+      "scenario_id": "S100",
+      "policy_id": "P003",
+      "gold_status": "PASS",
+      "predicted_status": "UNKNOWN",
+      "missing_facts": [
+        "purchase_committee_formed",
+        "purchase_committee_approval"
+      ],
+      "trigger_result": "UNKNOWN",
+      "request_text": "The procurement sheet for office equipment states the value as two lakh forty thousand rupees (\u20b92,40,000) and the requirement is to be processed through the committee route under the approved technical estimate."
+    }
+  ]
+}

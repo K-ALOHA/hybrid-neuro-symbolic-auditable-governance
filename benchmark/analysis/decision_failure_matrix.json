@@ -1,0 +1,20 @@
+[
+  {
+    "scenario": "direct_purchase_pass_requires_proceed_not_conditional_approval",
+    "route": "direct_purchase",
+    "policy_statuses": {"P002": "PASS"},
+    "gold_decision": "PROCEED",
+    "controller_before_fix": "CONDITIONALLY_ALLOWED",
+    "root_cause": "route-name-only exception classification on direct_purchase",
+    "classification": "CONFIRMED_CONTROLLER_BUG"
+  },
+  {
+    "scenario": "single_tender_pass_requires_conditional_approval",
+    "route": "single_tender",
+    "policy_statuses": {"P008": "PASS"},
+    "gold_decision": "CONDITIONALLY_ALLOWED",
+    "controller_before_fix": "CONDITIONALLY_ALLOWED",
+    "root_cause": "genuine exception route with explicit authority posture",
+    "classification": "EXPECTED_EXCEPTION_BEHAVIOR"
+  }
+]

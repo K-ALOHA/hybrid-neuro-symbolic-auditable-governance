@@ -1,0 +1,187 @@
+{
+  "total_test_cases": 7,
+  "improved_cases": 1,
+  "improvement_rate": 0.14285714285714285,
+  "sample_results": [
+    {
+      "scenario_id": "S033",
+      "policy_id": "P003",
+      "missing_facts": [
+        "purchase_committee_formed",
+        "purchase_committee_approval"
+      ],
+      "recovered_facts": 2,
+      "current_status": "PASS",
+      "counterfactual_status": "PASS",
+      "gold_status": "PASS",
+      "improvement_type": "no_change"
+    },
+    {
+      "scenario_id": "S036",
+      "policy_id": "P006",
+      "missing_facts": [
+        "tender_mode",
+        "bidder_count"
+      ],
+      "recovered_facts": 1,
+      "current_status": "UNKNOWN",
+      "counterfactual_status": "UNKNOWN",
+      "gold_status": "PASS",
+      "improvement_type": "no_change"
+    },
+    {
+      "scenario_id": "S036",
+      "policy_id": "P009",
+      "missing_facts": [
+        "tender_mode"
+      ],
+      "recovered_facts": 1,
+      "current_status": "UNKNOWN",
+      "counterfactual_status": "UNKNOWN",
+      "gold_status": "PASS",
+      "improvement_type": "no_change"
+    },
+    {
+      "scenario_id": "S036",
+      "policy_id": "P010",
+      "missing_facts": [
+        "e_procurement_used",
+        "tender_mode"
+      ],
+      "recovered_facts": 1,
+      "current_status": "UNKNOWN",
+      "counterfactual_status": "UNKNOWN",
+      "gold_status": "PASS",
+      "improvement_type": "no_change"
+    },
+    {
+      "scenario_id": "S037",
+      "policy_id": "P006",
+      "missing_facts": [
+        "tender_mode",
+        "bidder_count"
+      ],
+      "recovered_facts": 1,
+      "current_status": "UNKNOWN",
+      "counterfactual_status": "PASS",
+      "gold_status": "PASS",
+      "improvement_type": "status_changed"
+    },
+    {
+      "scenario_id": "S037",
+      "policy_id": "P009",
+      "missing_facts": [
+        "e_publish_done",
+        "tender_mode"
+      ],
+      "recovered_facts": 1,
+      "current_status": "UNKNOWN",
+      "counterfactual_status": "UNKNOWN",
+      "gold_status": "PASS",
+      "improvement_type": "no_change"
+    },
+    {
+      "scenario_id": "S045",
+      "policy_id": "P003",
+      "missing_facts": [
+        "purchase_committee_approval"
+      ],
+      "recovered_facts": 1,
+      "current_status": "PASS",
+      "counterfactual_status": "PASS",
+      "gold_status": "PASS",
+      "improvement_type": "no_change"
+    }
+  ],
+  "all_results": [
+    {
+      "scenario_id": "S033",
+      "policy_id": "P003",
+      "missing_facts": [
+        "purchase_committee_formed",
+        "purchase_committee_approval"
+      ],
+      "recovered_facts": 2,
+      "current_status": "PASS",
+      "counterfactual_status": "PASS",
+      "gold_status": "PASS",
+      "improvement_type": "no_change"
+    },
+    {
+      "scenario_id": "S036",
+      "policy_id": "P006",
+      "missing_facts": [
+        "tender_mode",
+        "bidder_count"
+      ],
+      "recovered_facts": 1,
+      "current_status": "UNKNOWN",
+      "counterfactual_status": "UNKNOWN",
+      "gold_status": "PASS",
+      "improvement_type": "no_change"
+    },
+    {
+      "scenario_id": "S036",
+      "policy_id": "P009",
+      "missing_facts": [
+        "tender_mode"
+      ],
+      "recovered_facts": 1,
+      "current_status": "UNKNOWN",
+      "counterfactual_status": "UNKNOWN",
+      "gold_status": "PASS",
+      "improvement_type": "no_change"
+    },
+    {
+      "scenario_id": "S036",
+      "policy_id": "P010",
+      "missing_facts": [
+        "e_procurement_used",
+        "tender_mode"
+      ],
+      "recovered_facts": 1,
+      "current_status": "UNKNOWN",
+      "counterfactual_status": "UNKNOWN",
+      "gold_status": "PASS",
+      "improvement_type": "no_change"
+    },
+    {
+      "scenario_id": "S037",
+      "policy_id": "P006",
+      "missing_facts": [
+        "tender_mode",
+        "bidder_count"
+      ],
+      "recovered_facts": 1,
+      "current_status": "UNKNOWN",
+      "counterfactual_status": "PASS",
+      "gold_status": "PASS",
+      "improvement_type": "status_changed"
+    },
+    {
+      "scenario_id": "S037",
+      "policy_id": "P009",
+      "missing_facts": [
+        "e_publish_done",
+        "tender_mode"
+      ],
+      "recovered_facts": 1,
+      "current_status": "UNKNOWN",
+      "counterfactual_status": "UNKNOWN",
+      "gold_status": "PASS",
+      "improvement_type": "no_change"
+    },
+    {
+      "scenario_id": "S045",
+      "policy_id": "P003",
+      "missing_facts": [
+        "purchase_committee_approval"
+      ],
+      "recovered_facts": 1,
+      "current_status": "PASS",
+      "counterfactual_status": "PASS",
+      "gold_status": "PASS",
+      "improvement_type": "no_change"
+    }
+  ]
+}

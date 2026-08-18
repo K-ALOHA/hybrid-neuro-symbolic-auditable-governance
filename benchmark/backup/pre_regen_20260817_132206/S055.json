@@ -1,0 +1,55 @@
+{
+  "scenario_id": "S055",
+  "metadata": {
+    "category": "BOUNDARY",
+    "difficulty": "L2",
+    "counterfactual_group": "boundary_s055",
+    "primary_test_capability": "exact committee ceiling"
+  },
+  "ground_truth": {
+    "applicable_policies": [
+      "P003",
+      "P010"
+    ],
+    "policy_evaluations": [
+      {
+        "policy_id": "P003",
+        "status": "PASS",
+        "source_document": "GFR_2017",
+        "source_rule_or_section": "Rule 155 / Procurement Manual \u00a74.13",
+        "version": "GFR updated through 31.01.2026; Manual for Procurement of Goods, Second Edition, 2024",
+        "trigger_condition_result": true
+      },
+      {
+        "policy_id": "P010",
+        "status": "PASS",
+        "source_document": "GFR_2017",
+        "source_rule_or_section": "Rule 160 / Procurement Manual \u00a71.10.2",
+        "version": "GFR updated through 31.01.2026; Manual for Procurement of Goods, Second Edition, 2024",
+        "trigger_condition_result": true
+      }
+    ],
+    "policy_statuses": {
+      "P003": "PASS",
+      "P010": "PASS"
+    },
+    "procurement_route": "purchase_committee",
+    "final_decision": "PROCEED",
+    "source_rules": [
+      "GFR_2017: Rule 155 / Procurement Manual \u00a74.13",
+      "GFR_2017: Rule 160 / Procurement Manual \u00a71.10.2"
+    ],
+    "provenance": {
+      "amount": 250001,
+      "threshold_used": "purchase_committee_ceiling",
+      "comparison_summary": "amount=250000; route selected by explicit fact logic; evidence status=verified",
+      "reason_for_route": "Applied explicit policy facts to determine route for amount 250000.",
+      "reason_for_decision": "Decision derived from the applicable policy facts and evidence condition for scenario S055."
+    }
+  },
+  "source": {
+    "document": "GFR_2017",
+    "source_rule_or_section": "Frozen policy thresholds and procurement rules",
+    "version": "GFR updated through 31.01.2026; Manual for Procurement of Goods, Second Edition, 2024"
+  }
+}

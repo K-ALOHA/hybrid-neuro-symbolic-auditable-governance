@@ -1,0 +1,12 @@
+{
+  "policy_precision": 0.9965753424657534,
+  "policy_recall": 0.939041095890411,
+  "policy_f1": 0.9589475973037617,
+  "condition_accuracy": 0.29589041095890406,
+  "route_accuracy": 1.0,
+  "decision_accuracy": 0.1232876712328767,
+  "unsupported_decision": 0.0,
+  "latency_ms": 221.69284013894145,
+  "missing_evidence_detection_rate": 0.6666666666666666,
+  "conflict_detection_rate": 0.0
+}

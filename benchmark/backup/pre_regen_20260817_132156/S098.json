@@ -1,0 +1,66 @@
+{
+  "scenario_id": "S098",
+  "metadata": {
+    "category": "EXTRACTION",
+    "difficulty": "L2",
+    "counterfactual_group": "extraction_s098",
+    "primary_test_capability": "written amount + open tender"
+  },
+  "ground_truth": {
+    "applicable_policies": [
+      "P006",
+      "P009",
+      "P010"
+    ],
+    "policy_evaluations": [
+      {
+        "policy_id": "P006",
+        "status": "PASS",
+        "source_document": "GFR_2017",
+        "source_rule_or_section": "Rule 161 / Procurement Manual \u00a74.2",
+        "version": "GFR updated through 31.01.2026; Manual for Procurement of Goods, Second Edition, 2024",
+        "trigger_condition_result": true
+      },
+      {
+        "policy_id": "P009",
+        "status": "PASS",
+        "source_document": "GFR_2017",
+        "source_rule_or_section": "Rule 159",
+        "version": "GFR updated through 31.01.2026; Manual for Procurement of Goods, Second Edition, 2024",
+        "trigger_condition_result": true
+      },
+      {
+        "policy_id": "P010",
+        "status": "PASS",
+        "source_document": "GFR_2017",
+        "source_rule_or_section": "Rule 160 / Procurement Manual \u00a71.10.2",
+        "version": "GFR updated through 31.01.2026; Manual for Procurement of Goods, Second Edition, 2024",
+        "trigger_condition_result": true
+      }
+    ],
+    "policy_statuses": {
+      "P006": "PASS",
+      "P009": "PASS",
+      "P010": "PASS"
+    },
+    "procurement_route": "open_tender",
+    "final_decision": "PROCEED",
+    "source_rules": [
+      "GFR_2017: Rule 161 / Procurement Manual \u00a74.2",
+      "GFR_2017: Rule 159",
+      "GFR_2017: Rule 160 / Procurement Manual \u00a71.10.2"
+    ],
+    "provenance": {
+      "amount": 2500001,
+      "threshold_used": "open_tender_threshold",
+      "comparison_summary": "amount=2500000; route selected by explicit fact logic; evidence status=verified",
+      "reason_for_route": "Applied explicit policy facts to determine route for amount 2500000.",
+      "reason_for_decision": "Decision derived from the applicable policy facts and evidence condition for scenario S098."
+    }
+  },
+  "source": {
+    "document": "GFR_2017",
+    "source_rule_or_section": "Frozen policy thresholds and procurement rules",
+    "version": "GFR updated through 31.01.2026; Manual for Procurement of Goods, Second Edition, 2024"
+  }
+}

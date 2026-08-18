@@ -1,0 +1,2200 @@
+{
+  "timestamp": "2026-08-18",
+  "phase": "8F",
+  "test_scenarios": 73,
+  "condition_a": {
+    "name": "Current Pipeline",
+    "description": "neural extraction \u2192 policy engine \u2192 decision controller",
+    "accuracy": 0.1780821917808219,
+    "correct": 13,
+    "total": 73
+  },
+  "condition_b": {
+    "name": "Gold-Fact Oracle",
+    "description": "gold facts \u2192 policy engine \u2192 decision simulator",
+    "accuracy": 0.0410958904109589,
+    "correct": 3,
+    "total": 73,
+    "recovery": -0.136986301369863,
+    "recovery_scenarios": -10,
+    "recovery_pct_of_errors": -16.666666666666664
+  },
+  "condition_c": {
+    "name": "Gold-Policy Oracle",
+    "description": "gold policies \u2192 decision simulator",
+    "accuracy": 0.9452054794520548,
+    "correct": 69,
+    "total": 73,
+    "recovery": 0.904109589041096,
+    "recovery_scenarios": 66,
+    "recovery_pct_of_errors": 94.28571428571428
+  },
+  "error_attribution": {
+    "POLICY_ENGINE_ERROR": 58,
+    "CORRECT": 13,
+    "DECISION_CONTROLLER_ERROR": 2
+  },
+  "interpretation": {
+    "extraction_error_count": 0,
+    "extraction_error_pct": 0.0,
+    "policy_engine_error_count": 58,
+    "policy_engine_error_pct": 79.45205479452055,
+    "decision_controller_error_count": 2,
+    "decision_controller_error_pct": 2.73972602739726,
+    "gold_label_ambiguity_count": 0,
+    "gold_label_ambiguity_pct": 0.0,
+    "correct_count": 13,
+    "correct_pct": 17.80821917808219
+  },
+  "methodology": {
+    "baseline": "Phase 8D frozen (canonical_evaluation_run1_archive.json)",
+    "test_set": "73 scenarios with metadata['split'] == 'test'",
+    "condition_b_method": "Re-evaluate all policies using PolicyEngine with gold facts from ground_truth",
+    "condition_c_method": "Use gold policy statuses from ground_truth with decision simulator",
+    "decision_simulator": "Simplified decision logic based on policy status distribution",
+    "note": "This is an analysis-only ablation. No production code was modified."
+  },
+  "ablation_scenarios": [
+    {
+      "scenario_id": "S024",
+      "gold_decision": "ESCALATE",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P003": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "ESCALATE",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S029",
+      "gold_decision": "PROCEED",
+      "decision_a": "PROCEED",
+      "policies_a": {
+        "P007": "PASS"
+      },
+      "correct_a": true,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "CORRECT"
+    },
+    {
+      "scenario_id": "S030",
+      "gold_decision": "CONDITIONALLY_ALLOWED",
+      "decision_a": "CONDITIONALLY_ALLOWED",
+      "policies_a": {
+        "P008": "PASS"
+      },
+      "correct_a": true,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": false,
+      "first_divergence": "CORRECT"
+    },
+    {
+      "scenario_id": "S031",
+      "gold_decision": "PROCEED",
+      "decision_a": "PROCEED",
+      "policies_a": {
+        "P002": "PASS"
+      },
+      "correct_a": true,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "CORRECT"
+    },
+    {
+      "scenario_id": "S032",
+      "gold_decision": "PROCEED",
+      "decision_a": "PROCEED",
+      "policies_a": {
+        "P002": "PASS"
+      },
+      "correct_a": true,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "CORRECT"
+    },
+    {
+      "scenario_id": "S033",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P003": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S034",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P005": "PASS",
+        "P007": "UNKNOWN",
+        "P010": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S035",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P005": "PASS",
+        "P007": "PASS",
+        "P010": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S036",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P006": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S037",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P006": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "PASS"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S038",
+      "gold_decision": "REJECT",
+      "decision_a": "REJECT",
+      "policies_a": {
+        "P001": "FAIL",
+        "P003": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "correct_a": true,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "REJECT",
+      "correct_c": true,
+      "first_divergence": "CORRECT"
+    },
+    {
+      "scenario_id": "S039",
+      "gold_decision": "CONDITIONALLY_ALLOWED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P003": "UNKNOWN",
+        "P011": "PASS"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": false,
+      "first_divergence": "DECISION_CONTROLLER_ERROR"
+    },
+    {
+      "scenario_id": "S040",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P005": "PASS",
+        "P007": "PASS",
+        "P010": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S041",
+      "gold_decision": "PROCEED",
+      "decision_a": "PROCEED",
+      "policies_a": {
+        "P002": "PASS"
+      },
+      "correct_a": true,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "CORRECT"
+    },
+    {
+      "scenario_id": "S042",
+      "gold_decision": "PROCEED",
+      "decision_a": "PROCEED",
+      "policies_a": {
+        "P002": "PASS"
+      },
+      "correct_a": true,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "CORRECT"
+    },
+    {
+      "scenario_id": "S043",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P003": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S044",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P003": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S045",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P003": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S046",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P005": "PASS",
+        "P007": "UNKNOWN",
+        "P010": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S047",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P005": "PASS",
+        "P007": "UNKNOWN",
+        "P010": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S048",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P006": "PASS",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S049",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P006": "PASS",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S050",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P003": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S051",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P003": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S052",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P005": "PASS",
+        "P007": "UNKNOWN",
+        "P010": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S053",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P006": "PASS",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S054",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P005": "PASS",
+        "P007": "UNKNOWN",
+        "P010": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S055",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P003": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S056",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P003": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S057",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P003": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S058",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P005": "PASS",
+        "P007": "UNKNOWN",
+        "P010": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S059",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P005": "PASS",
+        "P007": "UNKNOWN",
+        "P010": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S060",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P005": "PASS",
+        "P007": "UNKNOWN",
+        "P010": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S061",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P005": "PASS",
+        "P007": "UNKNOWN",
+        "P010": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S062",
+      "gold_decision": "REJECT",
+      "decision_a": "REJECT",
+      "policies_a": {
+        "P001": "FAIL",
+        "P005": "PASS",
+        "P007": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "correct_a": true,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "REJECT",
+      "correct_c": true,
+      "first_divergence": "CORRECT"
+    },
+    {
+      "scenario_id": "S063",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P005": "PASS",
+        "P007": "UNKNOWN",
+        "P010": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S064",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P003": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S065",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P005": "PASS",
+        "P007": "UNKNOWN",
+        "P010": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S066",
+      "gold_decision": "INSUFFICIENT_EVIDENCE",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P003": "UNKNOWN"
+      },
+      "correct_a": true,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": true,
+      "policies_match_gold": false,
+      "decision_c": "INSUFFICIENT_EVIDENCE",
+      "correct_c": true,
+      "first_divergence": "CORRECT"
+    },
+    {
+      "scenario_id": "S067",
+      "gold_decision": "INSUFFICIENT_EVIDENCE",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P005": "PASS",
+        "P007": "UNKNOWN",
+        "P010": "UNKNOWN"
+      },
+      "correct_a": true,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": true,
+      "policies_match_gold": false,
+      "decision_c": "REJECT",
+      "correct_c": false,
+      "first_divergence": "CORRECT"
+    },
+    {
+      "scenario_id": "S068",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P005": "PASS",
+        "P007": "UNKNOWN",
+        "P010": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S069",
+      "gold_decision": "INSUFFICIENT_EVIDENCE",
+      "decision_a": "PROCEED",
+      "policies_a": {
+        "P006": "PASS",
+        "P009": "PASS",
+        "P010": "PASS"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": true,
+      "policies_match_gold": false,
+      "decision_c": "REJECT",
+      "correct_c": false,
+      "first_divergence": "DECISION_CONTROLLER_ERROR"
+    },
+    {
+      "scenario_id": "S070",
+      "gold_decision": "REJECT",
+      "decision_a": "REJECT",
+      "policies_a": {
+        "P003": "UNKNOWN",
+        "P011": "FAIL"
+      },
+      "correct_a": true,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "REJECT",
+      "correct_c": true,
+      "first_divergence": "CORRECT"
+    },
+    {
+      "scenario_id": "S071",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P005": "PASS",
+        "P007": "UNKNOWN",
+        "P010": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S072",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P005": "PASS",
+        "P007": "UNKNOWN",
+        "P010": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S073",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P005": "PASS",
+        "P007": "UNKNOWN",
+        "P010": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S074",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P003": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S075",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P005": "PASS",
+        "P007": "UNKNOWN",
+        "P010": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S076",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P005": "PASS",
+        "P007": "UNKNOWN",
+        "P010": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S077",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P006": "PASS",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S078",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P006": "PASS",
+        "P009": "PASS",
+        "P010": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S079",
+      "gold_decision": "REJECT",
+      "decision_a": "REJECT",
+      "policies_a": {
+        "P005": "PASS",
+        "P007": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "FAIL"
+      },
+      "correct_a": true,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "REJECT",
+      "correct_c": true,
+      "first_divergence": "CORRECT"
+    },
+    {
+      "scenario_id": "S080",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P006": "PASS",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S081",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P005": "PASS",
+        "P007": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S082",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P005": "PASS",
+        "P007": "UNKNOWN",
+        "P010": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S083",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P005": "PASS",
+        "P007": "UNKNOWN",
+        "P010": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S084",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P006": "PASS",
+        "P009": "PASS",
+        "P010": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S085",
+      "gold_decision": "REJECT",
+      "decision_a": "REJECT",
+      "policies_a": {
+        "P001": "FAIL",
+        "P003": "UNKNOWN",
+        "P011": "FAIL"
+      },
+      "correct_a": true,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "REJECT",
+      "correct_c": true,
+      "first_divergence": "CORRECT"
+    },
+    {
+      "scenario_id": "S086",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P003": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S087",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P003": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S088",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P006": "PASS",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S089",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P006": "UNKNOWN",
+        "P009": "PASS",
+        "P010": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S090",
+      "gold_decision": "REJECT",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P003": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "REJECT",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S091",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P005": "PASS",
+        "P007": "UNKNOWN",
+        "P010": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S092",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P005": "PASS",
+        "P007": "UNKNOWN",
+        "P010": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S093",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P005": "PASS",
+        "P007": "UNKNOWN",
+        "P010": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S094",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P003": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S095",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P006": "PASS",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S096",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P003": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S097",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P003": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S098",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P006": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S099",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P006": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    },
+    {
+      "scenario_id": "S100",
+      "gold_decision": "PROCEED",
+      "decision_a": "INSUFFICIENT_EVIDENCE",
+      "policies_a": {
+        "P003": "UNKNOWN"
+      },
+      "correct_a": false,
+      "policies_b": {
+        "P001": "UNKNOWN",
+        "P002": "UNKNOWN",
+        "P003": "UNKNOWN",
+        "P004": "UNKNOWN",
+        "P005": "PASS",
+        "P006": "UNKNOWN",
+        "P007": "UNKNOWN",
+        "P008": "UNKNOWN",
+        "P009": "UNKNOWN",
+        "P010": "UNKNOWN",
+        "P011": "UNKNOWN"
+      },
+      "decision_b": "INSUFFICIENT_EVIDENCE",
+      "correct_b": false,
+      "policies_match_gold": false,
+      "decision_c": "PROCEED",
+      "correct_c": true,
+      "first_divergence": "POLICY_ENGINE_ERROR"
+    }
+  ]
+}

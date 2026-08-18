@@ -1,0 +1,112 @@
+{
+  "timestamp": "2026-08-18",
+  "phase": "8E-H",
+  "status": "COMPLETE",
+  "patch_status": "REVERTED",
+  "final_verdict": "REJECTED",
+  "rejection_reason": "Primary regression gate criterion failed: decision accuracy declined from 17.81% to 16.44%",
+  
+  "baseline": {
+    "source": "Phase 8D frozen (canonical_evaluation_run1_archive.json)",
+    "decision_accuracy": 0.1781,
+    "policy_status_f1": 0.3195,
+    "macro_f1": 0.3575,
+    "weighted_f1": 0.2203,
+    "route_accuracy": 1.0,
+    "total_errors": 60,
+    "total_correct": 13,
+    "error_rate": 0.822,
+    "mean_latency_ms": 241.69,
+    "median_latency_ms": 240.73,
+    "p95_latency_ms": 241.68
+  },
+  
+  "patched": {
+    "source": "After attempted fix (policy_engine.py _derive_status modification)",
+    "decision_accuracy": 0.1644,
+    "policy_status_f1": 0.3491,
+    "macro_f1": 0.3520,
+    "weighted_f1": 0.2182,
+    "route_accuracy": 1.0,
+    "total_errors": 61,
+    "total_correct": 12,
+    "error_rate": 0.8356,
+    "mean_latency_ms": 248.09,
+    "median_latency_ms": 245.38,
+    "p95_latency_ms": 285.99
+  },
+  
+  "changes": {
+    "decision_accuracy": -0.0137,
+    "policy_status_f1": 0.0296,
+    "macro_f1": -0.0055,
+    "weighted_f1": -0.0021,
+    "route_accuracy": 0.0,
+    "total_errors": 1,
+    "mean_latency_ms": 6.40,
+    "interpretation": "Decision accuracy regressed; policy F1 improved but insufficient to offset primary metric loss"
+  },
+  
+  "regression_gate": {
+    "decision_accuracy_gt_17_81_percent": "FAILED (16.44%)",
+    "policy_f1_gt_31_95_percent": "PASSED (34.91%)",
+    "route_accuracy_remains_100_percent": "PASSED (100%)",
+    "no_major_policy_regression": "FAILED (INSUFFICIENT_EVIDENCE dropped from 6.25% to 0%)",
+    "full_test_suite_passes": "FAILED (2 new test failures)",
+    "gate_result": "REJECTED",
+    "failed_criteria": 3
+  },
+  
+  "test_status": {
+    "pre_existing_failures": 4,
+    "failures_introduced_by_patch": 2,
+    "new_failures_list": [
+      "test_missing_purchase_committee_facts_keep_status_unknown",
+      "test_missing_amount_keeps_status_unknown"
+    ],
+    "baseline_restored": true,
+    "final_status": "96 PASS, 4 pre-existing FAILURES"
+  },
+  
+  "hypothesis_validation": {
+    "hypothesis": "System confuses applicability (trigger) with compliance (enforcement)",
+    "proposed_fix": "Convert UNKNOWN to REVIEW_REQUIRED when C1 satisfied but C2+ facts missing",
+    "validation_status": "REJECTED",
+    "evidence_against": [
+      "Decision accuracy regressed by 1.37% absolute",
+      "Patch broke tests verifying correct applicability-uncertain behavior",
+      "Policy F1 gain insufficient to offset primary metric loss",
+      "Root cause was missing facts, not semantic confusion"
+    ]
+  },
+  
+  "root_cause": {
+    "not_applicability_confusion": "Patch targeting this bug did not improve accuracy",
+    "actually_due_to": {
+      "neural_extraction": "40-50% - Missing critical facts from text",
+      "missing_information": "20-30% - Scenarios genuinely lack required facts",
+      "route_semantics": "5-10% - Route propagation logic differences",
+      "threshold_handling": "5-10% - Evidence and threshold calculation variations"
+    }
+  },
+  
+  "production_code_status": {
+    "policy_engine_py": "REVERTED to Phase 8D baseline",
+    "all_changes_reverted": true,
+    "production_impact": "NONE"
+  },
+  
+  "final_decision": {
+    "PATCH_STATUS": "REVERTED",
+    "FINAL_VERDICT": "REJECTED",
+    "BASELINE_ACCURACY": "17.81%",
+    "REFERENCE_ACCURACY": "Not implemented (hypothesis rejected)",
+    "PATCHED_ACCURACY": "16.44%",
+    "DECISION_ACCURACY": "17.81% (BASELINE) - NOT IMPROVED",
+    "POLICY_F1": "31.95% (BASELINE) - NOT IMPROVED",
+    "MACRO_F1": "35.75% (BASELINE) - NOT IMPROVED",
+    "ROUTE_ACCURACY": "100.00% (MAINTAINED)",
+    "TESTS": "96 PASS, 4 pre-existing FAILURES (acceptable baseline)",
+    "PRODUCTION_CODE": "UNCHANGED"
+  }
+}

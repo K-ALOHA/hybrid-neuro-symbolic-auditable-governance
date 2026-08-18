@@ -1,0 +1,95 @@
+{
+  "timestamp": "2026-08-18",
+  "comparison_status": "REFERENCE_FRAMEWORK_READY",
+  "note": "Reference model defined and tested. Full comparison requires pipeline integration.",
+  "statistics": {
+    "total_policy_evaluations": 180,
+    "current_correct": 54,
+    "both_correct": 0,
+    "both_wrong": 0,
+    "reference_correct_current_wrong": 0,
+    "reference_wrong_current_correct": 0,
+    "per_policy": {
+      "P002": {
+        "total": 5,
+        "reference_correct": 0,
+        "current_correct": 4,
+        "both_correct": 0,
+        "reference_better": 0,
+        "current_better": 0
+      },
+      "P003": {
+        "total": 24,
+        "reference_correct": 0,
+        "current_correct": 0,
+        "both_correct": 0,
+        "reference_better": 0,
+        "current_better": 0
+      },
+      "P007": {
+        "total": 29,
+        "reference_correct": 0,
+        "current_correct": 3,
+        "both_correct": 0,
+        "reference_better": 0,
+        "current_better": 0
+      },
+      "P008": {
+        "total": 1,
+        "reference_correct": 0,
+        "current_correct": 1,
+        "both_correct": 0,
+        "reference_better": 0,
+        "current_better": 0
+      },
+      "P005": {
+        "total": 28,
+        "reference_correct": 0,
+        "current_correct": 27,
+        "both_correct": 0,
+        "reference_better": 0,
+        "current_better": 0
+      },
+      "P010": {
+        "total": 47,
+        "reference_correct": 0,
+        "current_correct": 1,
+        "both_correct": 0,
+        "reference_better": 0,
+        "current_better": 0
+      },
+      "P006": {
+        "total": 15,
+        "reference_correct": 0,
+        "current_correct": 9,
+        "both_correct": 0,
+        "reference_better": 0,
+        "current_better": 0
+      },
+      "P009": {
+        "total": 15,
+        "reference_correct": 0,
+        "current_correct": 3,
+        "both_correct": 0,
+        "reference_better": 0,
+        "current_better": 0
+      },
+      "P001": {
+        "total": 9,
+        "reference_correct": 0,
+        "current_correct": 3,
+        "both_correct": 0,
+        "reference_better": 0,
+        "current_better": 0
+      },
+      "P011": {
+        "total": 7,
+        "reference_correct": 0,
+        "current_correct": 3,
+        "both_correct": 0,
+        "reference_better": 0,
+        "current_better": 0
+      }
+    }
+  }
+}

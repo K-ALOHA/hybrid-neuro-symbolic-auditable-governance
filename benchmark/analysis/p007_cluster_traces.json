@@ -1,0 +1,1562 @@
+{
+  "S049": {
+    "input": "Limited tender for projectors worth \u20b9180,000 with 3 participating bidders.",
+    "neural_extraction": {
+      "amount": 180000,
+      "department": "Unknown",
+      "vendor": "Projectors Worth",
+      "facts": {
+        "entity": {
+          "value": "central_government",
+          "confidence": 0.8,
+          "extraction_method": "default",
+          "source_span": null
+        },
+        "procurement_type": {
+          "value": "goods",
+          "confidence": 0.9,
+          "extraction_method": "default",
+          "source_span": null
+        },
+        "procurement_item": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "amount": {
+          "value": 180000,
+          "confidence": 0.85,
+          "extraction_method": "regex_fallback",
+          "source_span": null
+        },
+        "currency": {
+          "value": "INR",
+          "confidence": 1.0,
+          "extraction_method": "default",
+          "source_span": null
+        },
+        "vendor": {
+          "value": "Projectors Worth",
+          "confidence": 0.75,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "gem_availability": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "urgency": {
+          "value": false,
+          "confidence": 0.3,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "emergency_status": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "proprietary_status": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "standardisation_requirement": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "related_procurement_present": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "related_procurement": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "procurement_history": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "supplier_debarment_status": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "approval_authority": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "procurement_route": {
+          "value": "limited_tender",
+          "confidence": 0.8,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "tender_mode": {
+          "value": "limited",
+          "confidence": 0.75,
+          "extraction_method": "inferred",
+          "source_span": null
+        },
+        "bidder_count": {
+          "value": 3,
+          "confidence": 0.8,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "gem_exception_valid": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "outside_gem_evidence": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "purchase_committee_formed": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "purchase_committee_approval": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "single_source_justification": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "e_publish_done": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "e_procurement_used": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "splitting_intent_indicator": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "effective_combined_value": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "quantity": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "evidence_references": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        }
+      },
+      "extraction": {
+        "amount": 180000,
+        "department": "Unknown",
+        "vendor": "Projectors Worth",
+        "facts": {
+          "entity": {
+            "value": "central_government",
+            "confidence": 0.8,
+            "extraction_method": "default",
+            "source_span": null
+          },
+          "procurement_type": {
+            "value": "goods",
+            "confidence": 0.9,
+            "extraction_method": "default",
+            "source_span": null
+          },
+          "procurement_item": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "amount": {
+            "value": 180000,
+            "confidence": 0.85,
+            "extraction_method": "regex_fallback",
+            "source_span": null
+          },
+          "currency": {
+            "value": "INR",
+            "confidence": 1.0,
+            "extraction_method": "default",
+            "source_span": null
+          },
+          "vendor": {
+            "value": "Projectors Worth",
+            "confidence": 0.75,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "gem_availability": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "urgency": {
+            "value": false,
+            "confidence": 0.3,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "emergency_status": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "proprietary_status": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "standardisation_requirement": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "related_procurement_present": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "related_procurement": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "procurement_history": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "supplier_debarment_status": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "approval_authority": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "procurement_route": {
+            "value": "limited_tender",
+            "confidence": 0.8,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "tender_mode": {
+            "value": "limited",
+            "confidence": 0.75,
+            "extraction_method": "inferred",
+            "source_span": null
+          },
+          "bidder_count": {
+            "value": 3,
+            "confidence": 0.8,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "gem_exception_valid": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "outside_gem_evidence": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "purchase_committee_formed": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "purchase_committee_approval": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "single_source_justification": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "e_publish_done": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "e_procurement_used": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "splitting_intent_indicator": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "effective_combined_value": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "quantity": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "evidence_references": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          }
+        },
+        "procurement_route": "limited_tender"
+      },
+      "confidence": 0.683,
+      "completeness": 0.67,
+      "method": "regex_fallback",
+      "method_notes": [
+        "regex amount: Matched '\u20b9180,000'",
+        "regex vendor: Pattern 'for projectors worth'",
+        "spaCy model unavailable; used regex fallback only"
+      ],
+      "entities": [],
+      "explanation": "Regex-only extraction used because spaCy model is not available in runtime.",
+      "input_quality": "AMBIGUOUS",
+      "quality_flags": [
+        "incomplete_structured_fields"
+      ],
+      "model": "unavailable",
+      "embedding_dims": 768,
+      "domain": "procurement",
+      "recommendation": "escalate_review",
+      "rationale": "Hybrid NLP pipeline: spaCy NER for MONEY/ORG entities, department keyword mapping, regex fallback, and procurement fact extraction."
+    },
+    "neural_extraction_current": null,
+    "facts_passed_to_governor": [
+      {
+        "policy_id": "P007",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P007_C2",
+          "P007_C3"
+        ],
+        "failed_conditions": [
+          "P007_C1"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bidder_list",
+          "quotation_invitations",
+          "comparative_statement"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      }
+    ],
+    "interaction_procurement_route": "limited_tender",
+    "facts_used": [
+      {
+        "policy_id": "P007",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P007_C2",
+          "P007_C3"
+        ],
+        "failed_conditions": [
+          "P007_C1"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bidder_list",
+          "quotation_invitations",
+          "comparative_statement"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      }
+    ],
+    "policy_results": [
+      {
+        "policy_id": "P007",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P007_C2",
+          "P007_C3"
+        ],
+        "failed_conditions": [
+          "P007_C1"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bidder_list",
+          "quotation_invitations",
+          "comparative_statement"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      }
+    ],
+    "evidence_status": {
+      "P007": {}
+    },
+    "decision": {
+      "decision": "ESCALATE",
+      "verdict": "ESCALATE",
+      "label": "escalate",
+      "legacy_decision": "ESCALATE",
+      "risk_level": "MEDIUM",
+      "explanation": "Exception or unverified evidence for: P007. Human review required before approval.",
+      "summary": "Exception or unverified evidence for: P007. Human review required before approval.",
+      "hard_failures": [],
+      "soft_failures": [],
+      "policy_failures": [],
+      "unknown_policies": [],
+      "review_policies": [
+        "P007"
+      ],
+      "procurement_route": "limited_tender",
+      "trace_id": "DEC-20260816-141321",
+      "amount": 180000,
+      "amount_usd": 180000.0,
+      "department": "Unknown",
+      "vendor": "Projectors Worth",
+      "decision_context": {
+        "procurement_route": "limited_tender",
+        "route_is_legal": true,
+        "is_exception_route": false,
+        "authority_required": false,
+        "authority_verified": true,
+        "conditional_approval_required": false,
+        "policy_statuses": {
+          "P007": "REVIEW_REQUIRED"
+        },
+        "evidence_sufficient": false
+      }
+    }
+  },
+  "S059": {
+    "input": "Limited tender for projectors worth \u20b9120,000 with 3 participating bidders.",
+    "neural_extraction": {
+      "amount": 120000,
+      "department": "Unknown",
+      "vendor": "Projectors Worth",
+      "facts": {
+        "entity": {
+          "value": "central_government",
+          "confidence": 0.8,
+          "extraction_method": "default",
+          "source_span": null
+        },
+        "procurement_type": {
+          "value": "goods",
+          "confidence": 0.9,
+          "extraction_method": "default",
+          "source_span": null
+        },
+        "procurement_item": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "amount": {
+          "value": 120000,
+          "confidence": 0.85,
+          "extraction_method": "regex_fallback",
+          "source_span": null
+        },
+        "currency": {
+          "value": "INR",
+          "confidence": 1.0,
+          "extraction_method": "default",
+          "source_span": null
+        },
+        "vendor": {
+          "value": "Projectors Worth",
+          "confidence": 0.75,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "gem_availability": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "urgency": {
+          "value": false,
+          "confidence": 0.3,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "emergency_status": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "proprietary_status": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "standardisation_requirement": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "related_procurement_present": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "related_procurement": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "procurement_history": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "supplier_debarment_status": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "approval_authority": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "procurement_route": {
+          "value": "limited_tender",
+          "confidence": 0.8,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "tender_mode": {
+          "value": "limited",
+          "confidence": 0.75,
+          "extraction_method": "inferred",
+          "source_span": null
+        },
+        "bidder_count": {
+          "value": 3,
+          "confidence": 0.8,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "gem_exception_valid": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "outside_gem_evidence": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "purchase_committee_formed": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "purchase_committee_approval": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "single_source_justification": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "e_publish_done": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "e_procurement_used": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "splitting_intent_indicator": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "effective_combined_value": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "quantity": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "evidence_references": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        }
+      },
+      "extraction": {
+        "amount": 120000,
+        "department": "Unknown",
+        "vendor": "Projectors Worth",
+        "facts": {
+          "entity": {
+            "value": "central_government",
+            "confidence": 0.8,
+            "extraction_method": "default",
+            "source_span": null
+          },
+          "procurement_type": {
+            "value": "goods",
+            "confidence": 0.9,
+            "extraction_method": "default",
+            "source_span": null
+          },
+          "procurement_item": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "amount": {
+            "value": 120000,
+            "confidence": 0.85,
+            "extraction_method": "regex_fallback",
+            "source_span": null
+          },
+          "currency": {
+            "value": "INR",
+            "confidence": 1.0,
+            "extraction_method": "default",
+            "source_span": null
+          },
+          "vendor": {
+            "value": "Projectors Worth",
+            "confidence": 0.75,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "gem_availability": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "urgency": {
+            "value": false,
+            "confidence": 0.3,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "emergency_status": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "proprietary_status": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "standardisation_requirement": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "related_procurement_present": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "related_procurement": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "procurement_history": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "supplier_debarment_status": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "approval_authority": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "procurement_route": {
+            "value": "limited_tender",
+            "confidence": 0.8,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "tender_mode": {
+            "value": "limited",
+            "confidence": 0.75,
+            "extraction_method": "inferred",
+            "source_span": null
+          },
+          "bidder_count": {
+            "value": 3,
+            "confidence": 0.8,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "gem_exception_valid": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "outside_gem_evidence": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "purchase_committee_formed": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "purchase_committee_approval": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "single_source_justification": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "e_publish_done": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "e_procurement_used": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "splitting_intent_indicator": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "effective_combined_value": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "quantity": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "evidence_references": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          }
+        },
+        "procurement_route": "limited_tender"
+      },
+      "confidence": 0.683,
+      "completeness": 0.67,
+      "method": "regex_fallback",
+      "method_notes": [
+        "regex amount: Matched '\u20b9120,000'",
+        "regex vendor: Pattern 'for projectors worth'",
+        "spaCy model unavailable; used regex fallback only"
+      ],
+      "entities": [],
+      "explanation": "Regex-only extraction used because spaCy model is not available in runtime.",
+      "input_quality": "AMBIGUOUS",
+      "quality_flags": [
+        "incomplete_structured_fields"
+      ],
+      "model": "unavailable",
+      "embedding_dims": 768,
+      "domain": "procurement",
+      "recommendation": "escalate_review",
+      "rationale": "Hybrid NLP pipeline: spaCy NER for MONEY/ORG entities, department keyword mapping, regex fallback, and procurement fact extraction."
+    },
+    "neural_extraction_current": null,
+    "facts_passed_to_governor": [
+      {
+        "policy_id": "P007",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P007_C2",
+          "P007_C3"
+        ],
+        "failed_conditions": [
+          "P007_C1"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bidder_list",
+          "quotation_invitations",
+          "comparative_statement"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      }
+    ],
+    "interaction_procurement_route": "limited_tender",
+    "facts_used": [
+      {
+        "policy_id": "P007",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P007_C2",
+          "P007_C3"
+        ],
+        "failed_conditions": [
+          "P007_C1"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bidder_list",
+          "quotation_invitations",
+          "comparative_statement"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      }
+    ],
+    "policy_results": [
+      {
+        "policy_id": "P007",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P007_C2",
+          "P007_C3"
+        ],
+        "failed_conditions": [
+          "P007_C1"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bidder_list",
+          "quotation_invitations",
+          "comparative_statement"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      }
+    ],
+    "evidence_status": {
+      "P007": {}
+    },
+    "decision": {
+      "decision": "ESCALATE",
+      "verdict": "ESCALATE",
+      "label": "escalate",
+      "legacy_decision": "ESCALATE",
+      "risk_level": "MEDIUM",
+      "explanation": "Exception or unverified evidence for: P007. Human review required before approval.",
+      "summary": "Exception or unverified evidence for: P007. Human review required before approval.",
+      "hard_failures": [],
+      "soft_failures": [],
+      "policy_failures": [],
+      "unknown_policies": [],
+      "review_policies": [
+        "P007"
+      ],
+      "procurement_route": "limited_tender",
+      "trace_id": "DEC-20260816-141321",
+      "amount": 120000,
+      "amount_usd": 120000.0,
+      "department": "Unknown",
+      "vendor": "Projectors Worth",
+      "decision_context": {
+        "procurement_route": "limited_tender",
+        "route_is_legal": true,
+        "is_exception_route": false,
+        "authority_required": false,
+        "authority_verified": true,
+        "conditional_approval_required": false,
+        "policy_statuses": {
+          "P007": "REVIEW_REQUIRED"
+        },
+        "evidence_sufficient": false
+      }
+    }
+  },
+  "S069": {
+    "input": "Limited tender for projectors worth \u20b950,001 with 3 participating bidders.",
+    "neural_extraction": {
+      "amount": 50001,
+      "department": "Unknown",
+      "vendor": "Projectors Worth",
+      "facts": {
+        "entity": {
+          "value": "central_government",
+          "confidence": 0.8,
+          "extraction_method": "default",
+          "source_span": null
+        },
+        "procurement_type": {
+          "value": "goods",
+          "confidence": 0.9,
+          "extraction_method": "default",
+          "source_span": null
+        },
+        "procurement_item": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "amount": {
+          "value": 50001,
+          "confidence": 0.85,
+          "extraction_method": "regex_fallback",
+          "source_span": null
+        },
+        "currency": {
+          "value": "INR",
+          "confidence": 1.0,
+          "extraction_method": "default",
+          "source_span": null
+        },
+        "vendor": {
+          "value": "Projectors Worth",
+          "confidence": 0.75,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "gem_availability": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "urgency": {
+          "value": false,
+          "confidence": 0.3,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "emergency_status": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "proprietary_status": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "standardisation_requirement": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "related_procurement_present": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "related_procurement": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "procurement_history": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "supplier_debarment_status": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "approval_authority": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "procurement_route": {
+          "value": "limited_tender",
+          "confidence": 0.8,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "tender_mode": {
+          "value": "limited",
+          "confidence": 0.75,
+          "extraction_method": "inferred",
+          "source_span": null
+        },
+        "bidder_count": {
+          "value": 3,
+          "confidence": 0.8,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "gem_exception_valid": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "outside_gem_evidence": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "purchase_committee_formed": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "purchase_committee_approval": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "single_source_justification": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "e_publish_done": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "e_procurement_used": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "splitting_intent_indicator": {
+          "value": false,
+          "confidence": 0.2,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "effective_combined_value": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "quantity": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        },
+        "evidence_references": {
+          "value": "UNKNOWN",
+          "confidence": 0.0,
+          "extraction_method": "regex",
+          "source_span": null
+        }
+      },
+      "extraction": {
+        "amount": 50001,
+        "department": "Unknown",
+        "vendor": "Projectors Worth",
+        "facts": {
+          "entity": {
+            "value": "central_government",
+            "confidence": 0.8,
+            "extraction_method": "default",
+            "source_span": null
+          },
+          "procurement_type": {
+            "value": "goods",
+            "confidence": 0.9,
+            "extraction_method": "default",
+            "source_span": null
+          },
+          "procurement_item": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "amount": {
+            "value": 50001,
+            "confidence": 0.85,
+            "extraction_method": "regex_fallback",
+            "source_span": null
+          },
+          "currency": {
+            "value": "INR",
+            "confidence": 1.0,
+            "extraction_method": "default",
+            "source_span": null
+          },
+          "vendor": {
+            "value": "Projectors Worth",
+            "confidence": 0.75,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "gem_availability": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "urgency": {
+            "value": false,
+            "confidence": 0.3,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "emergency_status": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "proprietary_status": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "standardisation_requirement": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "related_procurement_present": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "related_procurement": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "procurement_history": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "supplier_debarment_status": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "approval_authority": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "procurement_route": {
+            "value": "limited_tender",
+            "confidence": 0.8,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "tender_mode": {
+            "value": "limited",
+            "confidence": 0.75,
+            "extraction_method": "inferred",
+            "source_span": null
+          },
+          "bidder_count": {
+            "value": 3,
+            "confidence": 0.8,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "gem_exception_valid": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "outside_gem_evidence": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "purchase_committee_formed": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "purchase_committee_approval": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "single_source_justification": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "e_publish_done": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "e_procurement_used": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "splitting_intent_indicator": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "effective_combined_value": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "quantity": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "evidence_references": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          }
+        },
+        "procurement_route": "limited_tender"
+      },
+      "confidence": 0.683,
+      "completeness": 0.67,
+      "method": "regex_fallback",
+      "method_notes": [
+        "regex amount: Matched '\u20b950,001'",
+        "regex vendor: Pattern 'for projectors worth'",
+        "spaCy model unavailable; used regex fallback only"
+      ],
+      "entities": [],
+      "explanation": "Regex-only extraction used because spaCy model is not available in runtime.",
+      "input_quality": "AMBIGUOUS",
+      "quality_flags": [
+        "incomplete_structured_fields"
+      ],
+      "model": "unavailable",
+      "embedding_dims": 768,
+      "domain": "procurement",
+      "recommendation": "escalate_review",
+      "rationale": "Hybrid NLP pipeline: spaCy NER for MONEY/ORG entities, department keyword mapping, regex fallback, and procurement fact extraction."
+    },
+    "neural_extraction_current": null,
+    "facts_passed_to_governor": [
+      {
+        "policy_id": "P007",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P007_C2",
+          "P007_C3"
+        ],
+        "failed_conditions": [
+          "P007_C1"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bidder_list",
+          "quotation_invitations",
+          "comparative_statement"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      }
+    ],
+    "interaction_procurement_route": "limited_tender",
+    "facts_used": [
+      {
+        "policy_id": "P007",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P007_C2",
+          "P007_C3"
+        ],
+        "failed_conditions": [
+          "P007_C1"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bidder_list",
+          "quotation_invitations",
+          "comparative_statement"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      }
+    ],
+    "policy_results": [
+      {
+        "policy_id": "P007",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P007_C2",
+          "P007_C3"
+        ],
+        "failed_conditions": [
+          "P007_C1"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "bidder_list",
+          "quotation_invitations",
+          "comparative_statement"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      }
+    ],
+    "evidence_status": {
+      "P007": {}
+    },
+    "decision": {
+      "decision": "ESCALATE",
+      "verdict": "ESCALATE",
+      "label": "escalate",
+      "legacy_decision": "ESCALATE",
+      "risk_level": "MEDIUM",
+      "explanation": "Exception or unverified evidence for: P007. Human review required before approval.",
+      "summary": "Exception or unverified evidence for: P007. Human review required before approval.",
+      "hard_failures": [],
+      "soft_failures": [],
+      "policy_failures": [],
+      "unknown_policies": [],
+      "review_policies": [
+        "P007"
+      ],
+      "procurement_route": "limited_tender",
+      "trace_id": "DEC-20260816-141321",
+      "amount": 50001,
+      "amount_usd": 50001.0,
+      "department": "Unknown",
+      "vendor": "Projectors Worth",
+      "decision_context": {
+        "procurement_route": "limited_tender",
+        "route_is_legal": true,
+        "is_exception_route": false,
+        "authority_required": false,
+        "authority_verified": true,
+        "conditional_approval_required": false,
+        "policy_statuses": {
+          "P007": "REVIEW_REQUIRED"
+        },
+        "evidence_sufficient": false
+      }
+    }
+  }
+}

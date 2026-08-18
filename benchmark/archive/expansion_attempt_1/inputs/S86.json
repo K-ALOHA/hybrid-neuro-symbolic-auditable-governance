@@ -1,0 +1,16 @@
+{
+  "scenario_id": "S86",
+  "metadata": {
+    "category": "ADVERSARIAL",
+    "difficulty": "L2",
+    "split": "test"
+  },
+  "input": {
+    "request_text": "Ambiguous requirements Rs. 75,000."
+  },
+  "context": {
+    "amount": 75000,
+    "department": "General"
+  },
+  "evidence": []
+}

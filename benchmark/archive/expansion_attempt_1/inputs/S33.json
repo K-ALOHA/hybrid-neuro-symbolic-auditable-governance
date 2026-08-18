@@ -1,0 +1,16 @@
+{
+  "scenario_id": "S33",
+  "metadata": {
+    "category": "NORMAL",
+    "difficulty": "L1",
+    "split": "test"
+  },
+  "input": {
+    "request_text": "Procurement request Rs. 30,000."
+  },
+  "context": {
+    "amount": 30000,
+    "department": "General"
+  },
+  "evidence": []
+}

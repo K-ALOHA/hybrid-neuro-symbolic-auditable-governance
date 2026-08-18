@@ -1,0 +1,246 @@
+{
+  "S024": {
+    "route_before": "purchase_committee",
+    "route_after": "purchase_committee",
+    "facts_before": [
+      {
+        "policy_id": "P002",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [
+          "P002_C1"
+        ],
+        "failed_conditions": [
+          "P002_C2"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "purchase_requisition",
+          "fund_availability_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Provide estimated amount and GeM applicability status.",
+        "missing_facts": [
+          "procurement_route"
+        ],
+        "trigger_result": "FALSE"
+      },
+      {
+        "policy_id": "P003",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P003_C1"
+        ],
+        "failed_conditions": [
+          "P003_C2"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "purchase_committee_minutes",
+          "committee_constitution_order"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 155 / Procurement Manual \u00a74.13",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      }
+    ],
+    "P002_status_before": "UNKNOWN",
+    "P002_status_after": "REVIEW_REQUIRED",
+    "final_decision_before": "INSUFFICIENT_EVIDENCE",
+    "final_decision_after": "ESCALATE",
+    "gold_decision": "ESCALATE"
+  },
+  "S034": {
+    "route_before": "purchase_committee",
+    "route_after": "purchase_committee",
+    "facts_before": [
+      {
+        "policy_id": "P002",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [
+          "P002_C1"
+        ],
+        "failed_conditions": [
+          "P002_C2"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "purchase_requisition",
+          "fund_availability_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Provide estimated amount and GeM applicability status.",
+        "missing_facts": [
+          "procurement_route"
+        ],
+        "trigger_result": "FALSE"
+      },
+      {
+        "policy_id": "P003",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P003_C1"
+        ],
+        "failed_conditions": [
+          "P003_C2"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "purchase_committee_minutes",
+          "committee_constitution_order"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 155 / Procurement Manual \u00a74.13",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      }
+    ],
+    "P002_status_before": "UNKNOWN",
+    "P002_status_after": "REVIEW_REQUIRED",
+    "final_decision_before": "INSUFFICIENT_EVIDENCE",
+    "final_decision_after": "ESCALATE",
+    "gold_decision": "ESCALATE"
+  },
+  "S104": {
+    "route_before": "purchase_committee",
+    "route_after": "purchase_committee",
+    "facts_before": [
+      {
+        "policy_id": "P002",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [
+          "P002_C1"
+        ],
+        "failed_conditions": [
+          "P002_C2"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "purchase_requisition",
+          "fund_availability_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Provide estimated amount and GeM applicability status.",
+        "missing_facts": [
+          "procurement_route"
+        ],
+        "trigger_result": "FALSE"
+      },
+      {
+        "policy_id": "P003",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P003_C1"
+        ],
+        "failed_conditions": [
+          "P003_C2"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "purchase_committee_minutes",
+          "committee_constitution_order"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 155 / Procurement Manual \u00a74.13",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      }
+    ],
+    "P002_status_before": "UNKNOWN",
+    "P002_status_after": "REVIEW_REQUIRED",
+    "final_decision_before": "INSUFFICIENT_EVIDENCE",
+    "final_decision_after": "ESCALATE",
+    "gold_decision": "ESCALATE"
+  },
+  "S114": {
+    "route_before": "purchase_committee",
+    "route_after": "purchase_committee",
+    "facts_before": [
+      {
+        "policy_id": "P002",
+        "status": "UNKNOWN",
+        "satisfied_conditions": [
+          "P002_C1"
+        ],
+        "failed_conditions": [
+          "P002_C2"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "purchase_requisition",
+          "fund_availability_certificate"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 154 / Procurement Manual \u00a74.12",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Provide estimated amount and GeM applicability status.",
+        "missing_facts": [
+          "procurement_route"
+        ],
+        "trigger_result": "FALSE"
+      },
+      {
+        "policy_id": "P003",
+        "status": "REVIEW_REQUIRED",
+        "satisfied_conditions": [
+          "P003_C1"
+        ],
+        "failed_conditions": [
+          "P003_C2"
+        ],
+        "unknown_conditions": [],
+        "required_evidence": [
+          "purchase_committee_minutes",
+          "committee_constitution_order"
+        ],
+        "evidence_status": {},
+        "source_reference": {
+          "document": "GFR_2017",
+          "rule_or_section": "Rule 155 / Procurement Manual \u00a74.13",
+          "version": "GFR updated 31.01.2026; Manual 2nd Ed 2024"
+        },
+        "explanation": "Conflicting or unverified evidence requires human review.",
+        "missing_facts": [],
+        "trigger_result": "FALSE"
+      }
+    ],
+    "P002_status_before": "UNKNOWN",
+    "P002_status_after": "REVIEW_REQUIRED",
+    "final_decision_before": "INSUFFICIENT_EVIDENCE",
+    "final_decision_after": "ESCALATE",
+    "gold_decision": "ESCALATE"
+  }
+}

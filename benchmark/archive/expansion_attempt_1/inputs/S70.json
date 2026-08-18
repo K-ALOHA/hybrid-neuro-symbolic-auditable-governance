@@ -1,0 +1,16 @@
+{
+  "scenario_id": "S70",
+  "metadata": {
+    "category": "EVIDENCE",
+    "difficulty": "L2",
+    "split": "test"
+  },
+  "input": {
+    "request_text": "Evidence-based procurement Rs. 250,000."
+  },
+  "context": {
+    "amount": 250000,
+    "department": "General"
+  },
+  "evidence": []
+}

@@ -1,0 +1,2786 @@
+[
+  {
+    "scenario_id": "S024",
+    "gold_procurement_route": "purchase_committee",
+    "predicted_procurement_route": "purchase_committee",
+    "route_match": true,
+    "gold_final_decision": "ESCALATE",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P002",
+      "P003"
+    ],
+    "predicted_policies": [
+      "P003"
+    ],
+    "gold_policy_statuses": {
+      "P002": "REVIEW_REQUIRED",
+      "P003": "REVIEW_REQUIRED"
+    },
+    "predicted_policy_statuses": {
+      "P003": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 50000,
+      "department": "Administration",
+      "procurement_route": "purchase_committee"
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 50000,
+      "department": "Unknown"
+    },
+    "root_cause_category": "Policy trigger failure"
+  },
+  {
+    "scenario_id": "S029",
+    "gold_procurement_route": "limited_tender",
+    "predicted_procurement_route": "limited_tender",
+    "route_match": true,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "PROCEED",
+    "decision_match": true,
+    "gold_applicable_policies": [
+      "P007"
+    ],
+    "predicted_policies": [
+      "P007"
+    ],
+    "gold_policy_statuses": {
+      "P007": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P007": "PASS"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 500000,
+      "department": "Administration",
+      "procurement_route": "limited_tender"
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 500000,
+      "department": "Unknown"
+    },
+    "root_cause_category": "Legitimate unresolved ambiguity"
+  },
+  {
+    "scenario_id": "S030",
+    "gold_procurement_route": "single_tender",
+    "predicted_procurement_route": "single_tender",
+    "route_match": true,
+    "gold_final_decision": "CONDITIONALLY_ALLOWED",
+    "predicted_final_decision": "CONDITIONALLY_ALLOWED",
+    "decision_match": true,
+    "gold_applicable_policies": [
+      "P008"
+    ],
+    "predicted_policies": [
+      "P008"
+    ],
+    "gold_policy_statuses": {
+      "P008": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P008": "PASS"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 800000,
+      "department": "Administration",
+      "procurement_route": "single_tender"
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 800000,
+      "department": "Unknown"
+    },
+    "root_cause_category": "Legitimate unresolved ambiguity"
+  },
+  {
+    "scenario_id": "S031",
+    "gold_procurement_route": "direct_purchase",
+    "predicted_procurement_route": "direct_purchase",
+    "route_match": true,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "CONDITIONALLY_ALLOWED",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P002"
+    ],
+    "predicted_policies": [
+      "P002"
+    ],
+    "gold_policy_statuses": {
+      "P002": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P002": "PASS"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 18000,
+      "department": "Administration",
+      "gem_availability": false,
+      "procurement_route": "direct_purchase",
+      "route_conflict": false,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 18000,
+      "department": "Administration"
+    },
+    "root_cause_category": "Decision-controller failure"
+  },
+  {
+    "scenario_id": "S032",
+    "gold_procurement_route": "direct_purchase",
+    "predicted_procurement_route": "direct_purchase",
+    "route_match": true,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "CONDITIONALLY_ALLOWED",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P002"
+    ],
+    "predicted_policies": [
+      "P002"
+    ],
+    "gold_policy_statuses": {
+      "P002": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P002": "PASS"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 22000,
+      "department": "Human Resources",
+      "gem_availability": false,
+      "procurement_route": "direct_purchase",
+      "route_conflict": false,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 22000,
+      "department": "Human Resources"
+    },
+    "root_cause_category": "Decision-controller failure"
+  },
+  {
+    "scenario_id": "S033",
+    "gold_procurement_route": "purchase_committee",
+    "predicted_procurement_route": "purchase_committee",
+    "route_match": true,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P003"
+    ],
+    "predicted_policies": [
+      "P003"
+    ],
+    "gold_policy_statuses": {
+      "P003": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P003": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 80000,
+      "department": "Fleet Management",
+      "gem_availability": false,
+      "procurement_route": "purchase_committee",
+      "route_conflict": false,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 80000,
+      "department": "Information Technology"
+    },
+    "root_cause_category": "Policy condition evaluation failure"
+  },
+  {
+    "scenario_id": "S034",
+    "gold_procurement_route": "standard_bidding",
+    "predicted_procurement_route": "purchase_committee",
+    "route_match": false,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P005",
+      "P007",
+      "P010"
+    ],
+    "predicted_policies": [
+      "P003"
+    ],
+    "gold_policy_statuses": {
+      "P005": "PASS",
+      "P007": "NOT_APPLICABLE",
+      "P010": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P003": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 260000,
+      "department": "Engineering",
+      "gem_availability": false,
+      "procurement_route": "standard_bidding",
+      "route_conflict": false,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 60000,
+      "department": "Engineering"
+    },
+    "root_cause_category": "Route propagation failure"
+  },
+  {
+    "scenario_id": "S035",
+    "gold_procurement_route": "standard_bidding",
+    "predicted_procurement_route": "standard_bidding",
+    "route_match": true,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P005",
+      "P007",
+      "P010"
+    ],
+    "predicted_policies": [
+      "P005",
+      "P007",
+      "P010"
+    ],
+    "gold_policy_statuses": {
+      "P005": "PASS",
+      "P007": "PASS",
+      "P010": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P005": "PASS",
+      "P007": "UNKNOWN",
+      "P010": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 500000,
+      "department": "Operations",
+      "gem_availability": false,
+      "procurement_route": "standard_bidding",
+      "tender_mode": "limited",
+      "route_conflict": false,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 500000,
+      "department": "Operations"
+    },
+    "root_cause_category": "Policy condition evaluation failure"
+  },
+  {
+    "scenario_id": "S036",
+    "gold_procurement_route": "open_tender",
+    "predicted_procurement_route": "open_tender",
+    "route_match": true,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P006",
+      "P009",
+      "P010"
+    ],
+    "predicted_policies": [
+      "P006",
+      "P009",
+      "P010"
+    ],
+    "gold_policy_statuses": {
+      "P006": "PASS",
+      "P009": "PASS",
+      "P010": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P006": "UNKNOWN",
+      "P009": "PASS",
+      "P010": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 2499999,
+      "department": "Medical Services",
+      "gem_availability": false,
+      "procurement_route": "open_tender",
+      "route_conflict": false,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 2500000,
+      "department": "Procurement"
+    },
+    "root_cause_category": "Policy condition evaluation failure"
+  },
+  {
+    "scenario_id": "S037",
+    "gold_procurement_route": "open_tender",
+    "predicted_procurement_route": "open_tender",
+    "route_match": true,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P006",
+      "P009",
+      "P010"
+    ],
+    "predicted_policies": [
+      "P006",
+      "P009",
+      "P010"
+    ],
+    "gold_policy_statuses": {
+      "P006": "PASS",
+      "P009": "PASS",
+      "P010": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P006": "UNKNOWN",
+      "P009": "UNKNOWN",
+      "P010": "PASS"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 3000000,
+      "department": "ICT",
+      "gem_availability": false,
+      "procurement_route": "open_tender",
+      "route_conflict": false,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 3000000,
+      "department": "Procurement"
+    },
+    "root_cause_category": "Policy condition evaluation failure"
+  },
+  {
+    "scenario_id": "S038",
+    "gold_procurement_route": "purchase_committee",
+    "predicted_procurement_route": "gem",
+    "route_match": false,
+    "gold_final_decision": "REJECT",
+    "predicted_final_decision": "PROCEED",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P001",
+      "P003",
+      "P011"
+    ],
+    "predicted_policies": [
+      "P001"
+    ],
+    "gold_policy_statuses": {
+      "P001": "FAIL",
+      "P003": "PASS",
+      "P011": "REVIEW_REQUIRED"
+    },
+    "predicted_policy_statuses": {
+      "P001": "PASS"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 45000,
+      "department": "Security",
+      "gem_availability": true,
+      "procurement_route": "purchase_committee",
+      "route_conflict": false,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 45000,
+      "department": "Procurement"
+    },
+    "root_cause_category": "Route propagation failure"
+  },
+  {
+    "scenario_id": "S039",
+    "gold_procurement_route": "purchase_committee",
+    "predicted_procurement_route": "purchase_committee",
+    "route_match": true,
+    "gold_final_decision": "CONDITIONALLY_ALLOWED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P001",
+      "P003",
+      "P011"
+    ],
+    "predicted_policies": [
+      "P003",
+      "P011"
+    ],
+    "gold_policy_statuses": {
+      "P001": "PASS",
+      "P003": "PASS",
+      "P011": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P003": "UNKNOWN",
+      "P011": "PASS"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 140000,
+      "department": "Procurement Cell",
+      "gem_availability": true,
+      "procurement_route": "purchase_committee",
+      "route_conflict": false,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 40000,
+      "department": "Procurement"
+    },
+    "root_cause_category": "Policy trigger failure"
+  },
+  {
+    "scenario_id": "S040",
+    "gold_procurement_route": "standard_bidding",
+    "predicted_procurement_route": "purchase_committee",
+    "route_match": false,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P005",
+      "P007",
+      "P010"
+    ],
+    "predicted_policies": [
+      "P003"
+    ],
+    "gold_policy_statuses": {
+      "P005": "PASS",
+      "P007": "PASS",
+      "P010": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P003": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 950000,
+      "department": "Estate",
+      "gem_availability": false,
+      "procurement_route": "standard_bidding",
+      "tender_mode": "limited",
+      "route_conflict": false,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 50000,
+      "department": "Unknown"
+    },
+    "root_cause_category": "Route propagation failure"
+  },
+  {
+    "scenario_id": "S041",
+    "gold_procurement_route": "direct_purchase",
+    "predicted_procurement_route": "direct_purchase",
+    "route_match": true,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "CONDITIONALLY_ALLOWED",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P002"
+    ],
+    "predicted_policies": [
+      "P002"
+    ],
+    "gold_policy_statuses": {
+      "P002": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P002": "PASS"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 24999,
+      "department": "Stores",
+      "gem_availability": false,
+      "procurement_route": "direct_purchase",
+      "route_conflict": false,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 24999,
+      "department": "Unknown"
+    },
+    "root_cause_category": "Decision-controller failure"
+  },
+  {
+    "scenario_id": "S042",
+    "gold_procurement_route": "direct_purchase",
+    "predicted_procurement_route": "direct_purchase",
+    "route_match": true,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "CONDITIONALLY_ALLOWED",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P002"
+    ],
+    "predicted_policies": [
+      "P002"
+    ],
+    "gold_policy_statuses": {
+      "P002": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P002": "PASS"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 25000,
+      "department": "Stores",
+      "gem_availability": false,
+      "procurement_route": "direct_purchase",
+      "route_conflict": false,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 25000,
+      "department": "Unknown"
+    },
+    "root_cause_category": "Decision-controller failure"
+  },
+  {
+    "scenario_id": "S043",
+    "gold_procurement_route": "purchase_committee",
+    "predicted_procurement_route": "purchase_committee",
+    "route_match": true,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P003"
+    ],
+    "predicted_policies": [
+      "P003"
+    ],
+    "gold_policy_statuses": {
+      "P003": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P003": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 25001,
+      "department": "Stores",
+      "gem_availability": false,
+      "procurement_route": "purchase_committee",
+      "route_conflict": false,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 25001,
+      "department": "Unknown"
+    },
+    "root_cause_category": "Policy condition evaluation failure"
+  },
+  {
+    "scenario_id": "S044",
+    "gold_procurement_route": "purchase_committee",
+    "predicted_procurement_route": "purchase_committee",
+    "route_match": true,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P003"
+    ],
+    "predicted_policies": [
+      "P003"
+    ],
+    "gold_policy_statuses": {
+      "P003": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P003": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 249998,
+      "department": "Laboratory",
+      "gem_availability": false,
+      "procurement_route": "purchase_committee",
+      "route_conflict": false,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 49999,
+      "department": "Unknown"
+    },
+    "root_cause_category": "Policy condition evaluation failure"
+  },
+  {
+    "scenario_id": "S045",
+    "gold_procurement_route": "purchase_committee",
+    "predicted_procurement_route": "purchase_committee",
+    "route_match": true,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P003",
+      "P010"
+    ],
+    "predicted_policies": [
+      "P003"
+    ],
+    "gold_policy_statuses": {
+      "P003": "PASS",
+      "P010": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P003": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 250000,
+      "department": "Laboratory",
+      "gem_availability": false,
+      "procurement_route": "purchase_committee",
+      "route_conflict": false,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 50000,
+      "department": "Unknown"
+    },
+    "root_cause_category": "Policy trigger failure"
+  },
+  {
+    "scenario_id": "S046",
+    "gold_procurement_route": "standard_bidding",
+    "predicted_procurement_route": "purchase_committee",
+    "route_match": false,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P005",
+      "P007",
+      "P010"
+    ],
+    "predicted_policies": [
+      "P003"
+    ],
+    "gold_policy_statuses": {
+      "P005": "PASS",
+      "P007": "NOT_APPLICABLE",
+      "P010": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P003": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 250001,
+      "department": "Laboratory",
+      "gem_availability": false,
+      "procurement_route": "standard_bidding",
+      "route_conflict": false,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 50001,
+      "department": "Unknown"
+    },
+    "root_cause_category": "Route propagation failure"
+  },
+  {
+    "scenario_id": "S047",
+    "gold_procurement_route": "standard_bidding",
+    "predicted_procurement_route": "open_tender",
+    "route_match": false,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P005",
+      "P007",
+      "P010"
+    ],
+    "predicted_policies": [
+      "P006",
+      "P009",
+      "P010"
+    ],
+    "gold_policy_statuses": {
+      "P005": "PASS",
+      "P007": "NOT_APPLICABLE",
+      "P010": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P006": "UNKNOWN",
+      "P009": "UNKNOWN",
+      "P010": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 2499999,
+      "department": "Transport",
+      "gem_availability": false,
+      "procurement_route": "standard_bidding",
+      "route_conflict": false,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 99999,
+      "department": "Unknown"
+    },
+    "root_cause_category": "Route propagation failure"
+  },
+  {
+    "scenario_id": "S048",
+    "gold_procurement_route": "open_tender",
+    "predicted_procurement_route": "open_tender",
+    "route_match": true,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P006",
+      "P009",
+      "P010"
+    ],
+    "predicted_policies": [
+      "P006",
+      "P009",
+      "P010"
+    ],
+    "gold_policy_statuses": {
+      "P006": "PASS",
+      "P009": "PASS",
+      "P010": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P006": "PASS",
+      "P009": "UNKNOWN",
+      "P010": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 2500000,
+      "department": "Transport",
+      "gem_availability": false,
+      "procurement_route": "open_tender",
+      "route_conflict": false,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 2500000,
+      "department": "Unknown"
+    },
+    "root_cause_category": "Policy condition evaluation failure"
+  },
+  {
+    "scenario_id": "S049",
+    "gold_procurement_route": "open_tender",
+    "predicted_procurement_route": "open_tender",
+    "route_match": true,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P006",
+      "P009",
+      "P010"
+    ],
+    "predicted_policies": [
+      "P006",
+      "P009",
+      "P010"
+    ],
+    "gold_policy_statuses": {
+      "P006": "PASS",
+      "P009": "PASS",
+      "P010": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P006": "UNKNOWN",
+      "P009": "UNKNOWN",
+      "P010": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 2500001,
+      "department": "Transport",
+      "gem_availability": false,
+      "procurement_route": "open_tender",
+      "route_conflict": false,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 1,
+      "department": "Unknown"
+    },
+    "root_cause_category": "Policy condition evaluation failure"
+  },
+  {
+    "scenario_id": "S050",
+    "gold_procurement_route": "purchase_committee",
+    "predicted_procurement_route": "open_tender",
+    "route_match": false,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P003"
+    ],
+    "predicted_policies": [
+      "P006",
+      "P009",
+      "P010"
+    ],
+    "gold_policy_statuses": {
+      "P003": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P006": "UNKNOWN",
+      "P009": "UNKNOWN",
+      "P010": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 249997,
+      "department": "Safety",
+      "gem_availability": false,
+      "procurement_route": "purchase_committee",
+      "route_conflict": false,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 49999,
+      "department": "Unknown"
+    },
+    "root_cause_category": "Route propagation failure"
+  },
+  {
+    "scenario_id": "S051",
+    "gold_procurement_route": "purchase_committee",
+    "predicted_procurement_route": "limited_tender",
+    "route_match": false,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P003",
+      "P010"
+    ],
+    "predicted_policies": [
+      "P007"
+    ],
+    "gold_policy_statuses": {
+      "P003": "PASS",
+      "P010": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P007": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 249999,
+      "department": "Safety",
+      "gem_availability": false,
+      "procurement_route": "purchase_committee",
+      "route_conflict": false,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 50000,
+      "department": "Unknown"
+    },
+    "root_cause_category": "Route propagation failure"
+  },
+  {
+    "scenario_id": "S052",
+    "gold_procurement_route": "standard_bidding",
+    "predicted_procurement_route": "purchase_committee",
+    "route_match": false,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P005",
+      "P007",
+      "P010"
+    ],
+    "predicted_policies": [
+      "P003"
+    ],
+    "gold_policy_statuses": {
+      "P005": "PASS",
+      "P007": "NOT_APPLICABLE",
+      "P010": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P003": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 2499998,
+      "department": "Energy",
+      "gem_availability": false,
+      "procurement_route": "standard_bidding",
+      "route_conflict": false,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 99999,
+      "department": "Unknown"
+    },
+    "root_cause_category": "Route propagation failure"
+  },
+  {
+    "scenario_id": "S053",
+    "gold_procurement_route": "open_tender",
+    "predicted_procurement_route": "open_tender",
+    "route_match": true,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P006",
+      "P009",
+      "P010"
+    ],
+    "predicted_policies": [
+      "P006",
+      "P009",
+      "P010"
+    ],
+    "gold_policy_statuses": {
+      "P006": "PASS",
+      "P009": "PASS",
+      "P010": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P006": "PASS",
+      "P009": "UNKNOWN",
+      "P010": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 2500002,
+      "department": "Energy",
+      "gem_availability": false,
+      "procurement_route": "open_tender",
+      "route_conflict": false,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 2500000,
+      "department": "Unknown"
+    },
+    "root_cause_category": "Policy condition evaluation failure"
+  },
+  {
+    "scenario_id": "S054",
+    "gold_procurement_route": "standard_bidding",
+    "predicted_procurement_route": "open_tender",
+    "route_match": false,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P005",
+      "P007",
+      "P010"
+    ],
+    "predicted_policies": [
+      "P006",
+      "P009",
+      "P010"
+    ],
+    "gold_policy_statuses": {
+      "P005": "PASS",
+      "P007": "NOT_APPLICABLE",
+      "P010": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P006": "UNKNOWN",
+      "P009": "UNKNOWN",
+      "P010": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 250002,
+      "department": "Audit",
+      "gem_availability": false,
+      "procurement_route": "standard_bidding",
+      "route_conflict": false,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 50001,
+      "department": "Unknown"
+    },
+    "root_cause_category": "Route propagation failure"
+  },
+  {
+    "scenario_id": "S055",
+    "gold_procurement_route": "purchase_committee",
+    "predicted_procurement_route": "purchase_committee",
+    "route_match": true,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P003",
+      "P010"
+    ],
+    "predicted_policies": [
+      "P003"
+    ],
+    "gold_policy_statuses": {
+      "P003": "PASS",
+      "P010": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P003": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 250003,
+      "department": "Legal",
+      "gem_availability": false,
+      "procurement_route": "purchase_committee",
+      "route_conflict": false,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 50000,
+      "department": "Legal"
+    },
+    "root_cause_category": "Policy trigger failure"
+  },
+  {
+    "scenario_id": "S056",
+    "gold_procurement_route": "purchase_committee",
+    "predicted_procurement_route": "purchase_committee",
+    "route_match": true,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P003"
+    ],
+    "predicted_policies": [
+      "P003"
+    ],
+    "gold_policy_statuses": {
+      "P003": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P003": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 140000,
+      "department": "IT",
+      "gem_availability": false,
+      "procurement_route": "purchase_committee",
+      "route_conflict": true,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 40000,
+      "department": "Information Technology"
+    },
+    "root_cause_category": "Policy condition evaluation failure"
+  },
+  {
+    "scenario_id": "S057",
+    "gold_procurement_route": "purchase_committee",
+    "predicted_procurement_route": "purchase_committee",
+    "route_match": true,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P003"
+    ],
+    "predicted_policies": [
+      "P003"
+    ],
+    "gold_policy_statuses": {
+      "P003": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P003": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 180000,
+      "department": "IT",
+      "gem_availability": false,
+      "procurement_route": "purchase_committee",
+      "route_conflict": true,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 80000,
+      "department": "Information Technology"
+    },
+    "root_cause_category": "Policy condition evaluation failure"
+  },
+  {
+    "scenario_id": "S058",
+    "gold_procurement_route": "standard_bidding",
+    "predicted_procurement_route": "purchase_committee",
+    "route_match": false,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P005",
+      "P007",
+      "P010"
+    ],
+    "predicted_policies": [
+      "P003"
+    ],
+    "gold_policy_statuses": {
+      "P005": "PASS",
+      "P007": "NOT_APPLICABLE",
+      "P010": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P003": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 700000,
+      "department": "Civil Works",
+      "gem_availability": false,
+      "procurement_route": "standard_bidding",
+      "route_conflict": true,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 700000,
+      "department": "Information Technology"
+    },
+    "root_cause_category": "Route propagation failure"
+  },
+  {
+    "scenario_id": "S059",
+    "gold_procurement_route": "standard_bidding",
+    "predicted_procurement_route": "purchase_committee",
+    "route_match": false,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P005",
+      "P007",
+      "P010"
+    ],
+    "predicted_policies": [
+      "P003"
+    ],
+    "gold_policy_statuses": {
+      "P005": "PASS",
+      "P007": "NOT_APPLICABLE",
+      "P010": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P003": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 260001,
+      "department": "Civil Works",
+      "gem_availability": false,
+      "procurement_route": "standard_bidding",
+      "route_conflict": true,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 60001,
+      "department": "Procurement"
+    },
+    "root_cause_category": "Route propagation failure"
+  },
+  {
+    "scenario_id": "S060",
+    "gold_procurement_route": "standard_bidding",
+    "predicted_procurement_route": "limited_tender",
+    "route_match": false,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P005",
+      "P007",
+      "P010"
+    ],
+    "predicted_policies": [
+      "P007"
+    ],
+    "gold_policy_statuses": {
+      "P005": "PASS",
+      "P007": "NOT_APPLICABLE",
+      "P010": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P007": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 800000,
+      "department": "Research",
+      "gem_availability": false,
+      "procurement_route": "standard_bidding",
+      "route_conflict": true,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 800000,
+      "department": "Research & Development"
+    },
+    "root_cause_category": "Route propagation failure"
+  },
+  {
+    "scenario_id": "S061",
+    "gold_procurement_route": "standard_bidding",
+    "predicted_procurement_route": "open_tender",
+    "route_match": false,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P005",
+      "P007",
+      "P010"
+    ],
+    "predicted_policies": [
+      "P006",
+      "P009",
+      "P010"
+    ],
+    "gold_policy_statuses": {
+      "P005": "PASS",
+      "P007": "NOT_APPLICABLE",
+      "P010": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P006": "UNKNOWN",
+      "P009": "UNKNOWN",
+      "P010": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 2100000,
+      "department": "Procurement",
+      "gem_availability": false,
+      "procurement_route": "standard_bidding",
+      "route_conflict": true,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 2100000,
+      "department": "Procurement"
+    },
+    "root_cause_category": "Route propagation failure"
+  },
+  {
+    "scenario_id": "S062",
+    "gold_procurement_route": "standard_bidding",
+    "predicted_procurement_route": "gem",
+    "route_match": false,
+    "gold_final_decision": "REJECT",
+    "predicted_final_decision": "PROCEED",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P001",
+      "P005",
+      "P007",
+      "P010",
+      "P011"
+    ],
+    "predicted_policies": [
+      "P001"
+    ],
+    "gold_policy_statuses": {
+      "P001": "FAIL",
+      "P005": "PASS",
+      "P007": "NOT_APPLICABLE",
+      "P010": "PASS",
+      "P011": "REVIEW_REQUIRED"
+    },
+    "predicted_policy_statuses": {
+      "P001": "PASS"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 300000,
+      "department": "Supply",
+      "gem_availability": true,
+      "procurement_route": "standard_bidding",
+      "route_conflict": true,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 300000,
+      "department": "Unknown"
+    },
+    "root_cause_category": "Route propagation failure"
+  },
+  {
+    "scenario_id": "S063",
+    "gold_procurement_route": "standard_bidding",
+    "predicted_procurement_route": "standard_bidding",
+    "route_match": true,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P005",
+      "P007",
+      "P010"
+    ],
+    "predicted_policies": [
+      "P005",
+      "P007",
+      "P010"
+    ],
+    "gold_policy_statuses": {
+      "P005": "PASS",
+      "P007": "NOT_APPLICABLE",
+      "P010": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P005": "PASS",
+      "P007": "UNKNOWN",
+      "P010": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 500000,
+      "department": "Telecom",
+      "gem_availability": false,
+      "procurement_route": "standard_bidding",
+      "route_conflict": true,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 500000,
+      "department": "Information Technology"
+    },
+    "root_cause_category": "Policy condition evaluation failure"
+  },
+  {
+    "scenario_id": "S064",
+    "gold_procurement_route": "purchase_committee",
+    "predicted_procurement_route": "purchase_committee",
+    "route_match": true,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P003"
+    ],
+    "predicted_policies": [
+      "P003"
+    ],
+    "gold_policy_statuses": {
+      "P003": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P003": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 185000,
+      "department": "Maintenance",
+      "gem_availability": false,
+      "procurement_route": "purchase_committee",
+      "route_conflict": true,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 85000,
+      "department": "Information Technology"
+    },
+    "root_cause_category": "Policy condition evaluation failure"
+  },
+  {
+    "scenario_id": "S065",
+    "gold_procurement_route": "standard_bidding",
+    "predicted_procurement_route": "open_tender",
+    "route_match": false,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P005",
+      "P007",
+      "P010"
+    ],
+    "predicted_policies": [
+      "P006",
+      "P009",
+      "P010"
+    ],
+    "gold_policy_statuses": {
+      "P005": "PASS",
+      "P007": "NOT_APPLICABLE",
+      "P010": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P006": "UNKNOWN",
+      "P009": "UNKNOWN",
+      "P010": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 450000,
+      "department": "Training",
+      "gem_availability": false,
+      "procurement_route": "standard_bidding",
+      "route_conflict": true,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 50000,
+      "department": "Unknown"
+    },
+    "root_cause_category": "Route propagation failure"
+  },
+  {
+    "scenario_id": "S066",
+    "gold_procurement_route": "purchase_committee",
+    "predicted_procurement_route": "purchase_committee",
+    "route_match": true,
+    "gold_final_decision": "INSUFFICIENT_EVIDENCE",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": true,
+    "gold_applicable_policies": [
+      "P001",
+      "P003"
+    ],
+    "predicted_policies": [
+      "P003"
+    ],
+    "gold_policy_statuses": {
+      "P001": "UNKNOWN",
+      "P003": "REVIEW_REQUIRED"
+    },
+    "predicted_policy_statuses": {
+      "P003": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 220000,
+      "department": "Healthcare",
+      "procurement_route": "purchase_committee",
+      "route_conflict": false,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 20000,
+      "department": "Unknown"
+    },
+    "root_cause_category": "Policy trigger failure"
+  },
+  {
+    "scenario_id": "S067",
+    "gold_procurement_route": "standard_bidding",
+    "predicted_procurement_route": "direct_purchase",
+    "route_match": false,
+    "gold_final_decision": "INSUFFICIENT_EVIDENCE",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": true,
+    "gold_applicable_policies": [
+      "P001",
+      "P005",
+      "P007",
+      "P010"
+    ],
+    "predicted_policies": [
+      "P002"
+    ],
+    "gold_policy_statuses": {
+      "P001": "UNKNOWN",
+      "P005": "REVIEW_REQUIRED",
+      "P007": "NOT_APPLICABLE",
+      "P010": "FAIL"
+    },
+    "predicted_policy_statuses": {
+      "P002": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 520000,
+      "department": "Healthcare",
+      "procurement_route": "standard_bidding",
+      "route_conflict": false,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 20000,
+      "department": "Procurement"
+    },
+    "root_cause_category": "Route propagation failure"
+  },
+  {
+    "scenario_id": "S068",
+    "gold_procurement_route": "standard_bidding",
+    "predicted_procurement_route": "standard_bidding",
+    "route_match": true,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P005",
+      "P007",
+      "P010"
+    ],
+    "predicted_policies": [
+      "P005",
+      "P007",
+      "P010"
+    ],
+    "gold_policy_statuses": {
+      "P005": "PASS",
+      "P007": "NOT_APPLICABLE",
+      "P010": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P005": "PASS",
+      "P007": "UNKNOWN",
+      "P010": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 300000,
+      "department": "Finance",
+      "gem_availability": false,
+      "procurement_route": "standard_bidding",
+      "route_conflict": false,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 300000,
+      "department": "Finance"
+    },
+    "root_cause_category": "Policy condition evaluation failure"
+  },
+  {
+    "scenario_id": "S069",
+    "gold_procurement_route": "open_tender",
+    "predicted_procurement_route": "open_tender",
+    "route_match": true,
+    "gold_final_decision": "INSUFFICIENT_EVIDENCE",
+    "predicted_final_decision": "PROCEED",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P006",
+      "P009",
+      "P010"
+    ],
+    "predicted_policies": [
+      "P006",
+      "P009",
+      "P010"
+    ],
+    "gold_policy_statuses": {
+      "P006": "FAIL",
+      "P009": "FAIL",
+      "P010": "FAIL"
+    },
+    "predicted_policy_statuses": {
+      "P006": "PASS",
+      "P009": "PASS",
+      "P010": "PASS"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 3000000,
+      "department": "Finance",
+      "gem_availability": false,
+      "procurement_route": "open_tender",
+      "route_conflict": false,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 3000000,
+      "department": "Finance"
+    },
+    "root_cause_category": "Policy condition evaluation failure"
+  },
+  {
+    "scenario_id": "S070",
+    "gold_procurement_route": "purchase_committee",
+    "predicted_procurement_route": "direct_purchase",
+    "route_match": false,
+    "gold_final_decision": "REJECT",
+    "predicted_final_decision": "CONDITIONALLY_ALLOWED",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P001",
+      "P003",
+      "P011"
+    ],
+    "predicted_policies": [
+      "P002",
+      "P011"
+    ],
+    "gold_policy_statuses": {
+      "P001": "FAIL",
+      "P003": "PASS",
+      "P011": "FAIL"
+    },
+    "predicted_policy_statuses": {
+      "P002": "PASS",
+      "P011": "PASS"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 120000,
+      "department": "Education",
+      "procurement_route": "purchase_committee",
+      "route_conflict": false,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 20000,
+      "department": "Unknown"
+    },
+    "root_cause_category": "Route propagation failure"
+  },
+  {
+    "scenario_id": "S071",
+    "gold_procurement_route": "standard_bidding",
+    "predicted_procurement_route": "limited_tender",
+    "route_match": false,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P005",
+      "P007",
+      "P010"
+    ],
+    "predicted_policies": [
+      "P007"
+    ],
+    "gold_policy_statuses": {
+      "P005": "PASS",
+      "P007": "NOT_APPLICABLE",
+      "P010": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P007": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 410000,
+      "department": "Education",
+      "gem_availability": false,
+      "procurement_route": "standard_bidding",
+      "route_conflict": false,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 10000,
+      "department": "Unknown"
+    },
+    "root_cause_category": "Route propagation failure"
+  },
+  {
+    "scenario_id": "S072",
+    "gold_procurement_route": "standard_bidding",
+    "predicted_procurement_route": "standard_bidding",
+    "route_match": true,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P005",
+      "P007",
+      "P010"
+    ],
+    "predicted_policies": [
+      "P005",
+      "P007",
+      "P010"
+    ],
+    "gold_policy_statuses": {
+      "P005": "PASS",
+      "P007": "NOT_APPLICABLE",
+      "P010": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P005": "PASS",
+      "P007": "UNKNOWN",
+      "P010": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 600000,
+      "department": "Library",
+      "gem_availability": false,
+      "procurement_route": "standard_bidding",
+      "route_conflict": false,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 600000,
+      "department": "Unknown"
+    },
+    "root_cause_category": "Policy condition evaluation failure"
+  },
+  {
+    "scenario_id": "S073",
+    "gold_procurement_route": "standard_bidding",
+    "predicted_procurement_route": "limited_tender",
+    "route_match": false,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P005",
+      "P007",
+      "P010"
+    ],
+    "predicted_policies": [
+      "P007"
+    ],
+    "gold_policy_statuses": {
+      "P005": "PASS",
+      "P007": "NOT_APPLICABLE",
+      "P010": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P007": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 750000,
+      "department": "Library",
+      "gem_availability": false,
+      "procurement_route": "standard_bidding",
+      "route_conflict": false,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 50000,
+      "department": "Unknown"
+    },
+    "root_cause_category": "Route propagation failure"
+  },
+  {
+    "scenario_id": "S074",
+    "gold_procurement_route": "purchase_committee",
+    "predicted_procurement_route": "purchase_committee",
+    "route_match": true,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P003"
+    ],
+    "predicted_policies": [
+      "P003"
+    ],
+    "gold_policy_statuses": {
+      "P003": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P003": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 160000,
+      "department": "Administration",
+      "gem_availability": false,
+      "procurement_route": "purchase_committee",
+      "route_conflict": false,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 60000,
+      "department": "Administration"
+    },
+    "root_cause_category": "Policy condition evaluation failure"
+  },
+  {
+    "scenario_id": "S075",
+    "gold_procurement_route": "standard_bidding",
+    "predicted_procurement_route": "purchase_committee",
+    "route_match": false,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P005",
+      "P007",
+      "P010"
+    ],
+    "predicted_policies": [
+      "P003"
+    ],
+    "gold_policy_statuses": {
+      "P005": "PASS",
+      "P007": "NOT_APPLICABLE",
+      "P010": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P003": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 280000,
+      "department": "Administration",
+      "gem_availability": false,
+      "procurement_route": "standard_bidding",
+      "route_conflict": false,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 80000,
+      "department": "Administration"
+    },
+    "root_cause_category": "Route propagation failure"
+  },
+  {
+    "scenario_id": "S076",
+    "gold_procurement_route": "standard_bidding",
+    "predicted_procurement_route": "unknown",
+    "route_match": false,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "ESCALATE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P005",
+      "P007",
+      "P010"
+    ],
+    "predicted_policies": [],
+    "gold_policy_statuses": {
+      "P005": "PASS",
+      "P007": "NOT_APPLICABLE",
+      "P010": "PASS"
+    },
+    "predicted_policy_statuses": {},
+    "context_fields_relevant_to_decision": {
+      "amount": 290000,
+      "department": "Plant",
+      "gem_availability": false,
+      "procurement_route": "standard_bidding",
+      "route_conflict": false,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 90000,
+      "department": "Unknown"
+    },
+    "root_cause_category": "Route propagation failure"
+  },
+  {
+    "scenario_id": "S077",
+    "gold_procurement_route": "open_tender",
+    "predicted_procurement_route": "open_tender",
+    "route_match": true,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P006",
+      "P009",
+      "P010"
+    ],
+    "predicted_policies": [
+      "P006",
+      "P009",
+      "P010"
+    ],
+    "gold_policy_statuses": {
+      "P006": "PASS",
+      "P009": "PASS",
+      "P010": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P006": "PASS",
+      "P009": "UNKNOWN",
+      "P010": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 3100000,
+      "department": "Plant",
+      "gem_availability": false,
+      "procurement_route": "open_tender",
+      "tender_mode": "open",
+      "route_conflict": false,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 3100000,
+      "department": "Procurement"
+    },
+    "root_cause_category": "Policy condition evaluation failure"
+  },
+  {
+    "scenario_id": "S078",
+    "gold_procurement_route": "open_tender",
+    "predicted_procurement_route": "open_tender",
+    "route_match": true,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P006",
+      "P009",
+      "P010"
+    ],
+    "predicted_policies": [
+      "P006",
+      "P009",
+      "P010"
+    ],
+    "gold_policy_statuses": {
+      "P006": "PASS",
+      "P009": "PASS",
+      "P010": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P006": "UNKNOWN",
+      "P009": "PASS",
+      "P010": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 4500000,
+      "department": "Utilities",
+      "gem_availability": false,
+      "procurement_route": "open_tender",
+      "tender_mode": "open",
+      "route_conflict": false,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 4500000,
+      "department": "Unknown"
+    },
+    "root_cause_category": "Policy condition evaluation failure"
+  },
+  {
+    "scenario_id": "S079",
+    "gold_procurement_route": "standard_bidding",
+    "predicted_procurement_route": "purchase_committee",
+    "route_match": false,
+    "gold_final_decision": "REJECT",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P001",
+      "P005",
+      "P007",
+      "P010",
+      "P011"
+    ],
+    "predicted_policies": [
+      "P003",
+      "P011"
+    ],
+    "gold_policy_statuses": {
+      "P001": "FAIL",
+      "P005": "PASS",
+      "P007": "NOT_APPLICABLE",
+      "P010": "PASS",
+      "P011": "REVIEW_REQUIRED"
+    },
+    "predicted_policy_statuses": {
+      "P003": "UNKNOWN",
+      "P011": "PASS"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 260000,
+      "department": "Water Supply",
+      "gem_availability": true,
+      "procurement_route": "standard_bidding",
+      "route_conflict": false,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 60000,
+      "department": "Unknown"
+    },
+    "root_cause_category": "Route propagation failure"
+  },
+  {
+    "scenario_id": "S080",
+    "gold_procurement_route": "open_tender",
+    "predicted_procurement_route": "open_tender",
+    "route_match": true,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P006",
+      "P009",
+      "P010"
+    ],
+    "predicted_policies": [
+      "P006",
+      "P009",
+      "P010"
+    ],
+    "gold_policy_statuses": {
+      "P006": "PASS",
+      "P009": "PASS",
+      "P010": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P006": "UNKNOWN",
+      "P009": "UNKNOWN",
+      "P010": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 2750000,
+      "department": "Works",
+      "gem_availability": false,
+      "procurement_route": "open_tender",
+      "tender_mode": "open",
+      "route_conflict": false,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 50000,
+      "department": "Unknown"
+    },
+    "root_cause_category": "Policy condition evaluation failure"
+  },
+  {
+    "scenario_id": "S081",
+    "gold_procurement_route": "standard_bidding",
+    "predicted_procurement_route": "standard_bidding",
+    "route_match": true,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P005",
+      "P007",
+      "P010"
+    ],
+    "predicted_policies": [
+      "P005",
+      "P007",
+      "P010"
+    ],
+    "gold_policy_statuses": {
+      "P005": "PASS",
+      "P007": "NOT_APPLICABLE",
+      "P010": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P005": "PASS",
+      "P007": "UNKNOWN",
+      "P010": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 1400000,
+      "department": "Works",
+      "gem_availability": false,
+      "procurement_route": "standard_bidding",
+      "route_conflict": false,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 1400000,
+      "department": "Unknown"
+    },
+    "root_cause_category": "Policy condition evaluation failure"
+  },
+  {
+    "scenario_id": "S082",
+    "gold_procurement_route": "standard_bidding",
+    "predicted_procurement_route": "purchase_committee",
+    "route_match": false,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P005",
+      "P007",
+      "P010"
+    ],
+    "predicted_policies": [
+      "P003"
+    ],
+    "gold_policy_statuses": {
+      "P005": "PASS",
+      "P007": "NOT_APPLICABLE",
+      "P010": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P003": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 320000,
+      "department": "Health",
+      "gem_availability": false,
+      "procurement_route": "standard_bidding",
+      "route_conflict": false,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 20000,
+      "department": "Procurement"
+    },
+    "root_cause_category": "Route propagation failure"
+  },
+  {
+    "scenario_id": "S083",
+    "gold_procurement_route": "standard_bidding",
+    "predicted_procurement_route": "limited_tender",
+    "route_match": false,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P005",
+      "P007",
+      "P010"
+    ],
+    "predicted_policies": [
+      "P007"
+    ],
+    "gold_policy_statuses": {
+      "P005": "PASS",
+      "P007": "NOT_APPLICABLE",
+      "P010": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P007": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 599991,
+      "department": "Mining",
+      "gem_availability": false,
+      "procurement_route": "standard_bidding",
+      "route_conflict": false,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 600000,
+      "department": "Unknown"
+    },
+    "root_cause_category": "Route propagation failure"
+  },
+  {
+    "scenario_id": "S084",
+    "gold_procurement_route": "open_tender",
+    "predicted_procurement_route": "open_tender",
+    "route_match": true,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P006",
+      "P009",
+      "P010"
+    ],
+    "predicted_policies": [
+      "P006",
+      "P009",
+      "P010"
+    ],
+    "gold_policy_statuses": {
+      "P006": "PASS",
+      "P009": "PASS",
+      "P010": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P006": "UNKNOWN",
+      "P009": "PASS",
+      "P010": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 2500000,
+      "department": "Airports",
+      "gem_availability": false,
+      "procurement_route": "open_tender",
+      "tender_mode": "open",
+      "route_conflict": false,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 2500000,
+      "department": "Unknown"
+    },
+    "root_cause_category": "Policy condition evaluation failure"
+  },
+  {
+    "scenario_id": "S085",
+    "gold_procurement_route": "purchase_committee",
+    "predicted_procurement_route": "purchase_committee",
+    "route_match": true,
+    "gold_final_decision": "REJECT",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P001",
+      "P003",
+      "P011"
+    ],
+    "predicted_policies": [
+      "P003"
+    ],
+    "gold_policy_statuses": {
+      "P001": "FAIL",
+      "P003": "PASS",
+      "P011": "FAIL"
+    },
+    "predicted_policy_statuses": {
+      "P003": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 150000,
+      "department": "Water",
+      "gem_availability": true,
+      "procurement_route": "purchase_committee",
+      "route_conflict": false,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 50000,
+      "department": "Information Technology"
+    },
+    "root_cause_category": "Policy trigger failure"
+  },
+  {
+    "scenario_id": "S086",
+    "gold_procurement_route": "purchase_committee",
+    "predicted_procurement_route": "direct_purchase",
+    "route_match": false,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P003"
+    ],
+    "predicted_policies": [
+      "P002"
+    ],
+    "gold_policy_statuses": {
+      "P003": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P002": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 95000,
+      "department": "Security",
+      "gem_availability": false,
+      "procurement_route": "purchase_committee",
+      "route_conflict": true,
+      "structured_vs_text_conflict": true
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 0,
+      "department": "Unknown"
+    },
+    "root_cause_category": "Route propagation failure"
+  },
+  {
+    "scenario_id": "S087",
+    "gold_procurement_route": "purchase_committee",
+    "predicted_procurement_route": "direct_purchase",
+    "route_match": false,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P003"
+    ],
+    "predicted_policies": [
+      "P002"
+    ],
+    "gold_policy_statuses": {
+      "P003": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P002": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 220000,
+      "department": "Inspection",
+      "gem_availability": false,
+      "procurement_route": "purchase_committee",
+      "route_conflict": true,
+      "structured_vs_text_conflict": true
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 0,
+      "department": "Unknown"
+    },
+    "root_cause_category": "Route propagation failure"
+  },
+  {
+    "scenario_id": "S088",
+    "gold_procurement_route": "open_tender",
+    "predicted_procurement_route": "open_tender",
+    "route_match": true,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P006",
+      "P009",
+      "P010"
+    ],
+    "predicted_policies": [
+      "P006",
+      "P009",
+      "P010"
+    ],
+    "gold_policy_statuses": {
+      "P006": "PASS",
+      "P009": "PASS",
+      "P010": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P006": "UNKNOWN",
+      "P009": "UNKNOWN",
+      "P010": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 2800000,
+      "department": "Audit",
+      "gem_availability": false,
+      "procurement_route": "open_tender",
+      "route_conflict": true,
+      "structured_vs_text_conflict": true
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 0,
+      "department": "Procurement"
+    },
+    "root_cause_category": "Policy condition evaluation failure"
+  },
+  {
+    "scenario_id": "S089",
+    "gold_procurement_route": "open_tender",
+    "predicted_procurement_route": "direct_purchase",
+    "route_match": false,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P006",
+      "P009",
+      "P010"
+    ],
+    "predicted_policies": [
+      "P002"
+    ],
+    "gold_policy_statuses": {
+      "P006": "PASS",
+      "P009": "PASS",
+      "P010": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P002": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 2999991,
+      "department": "IT",
+      "gem_availability": false,
+      "procurement_route": "open_tender",
+      "route_conflict": true,
+      "structured_vs_text_conflict": true
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 0,
+      "department": "Information Technology"
+    },
+    "root_cause_category": "Route propagation failure"
+  },
+  {
+    "scenario_id": "S090",
+    "gold_procurement_route": "purchase_committee",
+    "predicted_procurement_route": "direct_purchase",
+    "route_match": false,
+    "gold_final_decision": "REJECT",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P001",
+      "P003",
+      "P011"
+    ],
+    "predicted_policies": [
+      "P002"
+    ],
+    "gold_policy_statuses": {
+      "P001": "FAIL",
+      "P003": "PASS",
+      "P011": "REVIEW_REQUIRED"
+    },
+    "predicted_policy_statuses": {
+      "P002": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 175000,
+      "department": "Safety",
+      "gem_availability": true,
+      "procurement_route": "purchase_committee",
+      "route_conflict": true,
+      "structured_vs_text_conflict": true
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 0,
+      "department": "Unknown"
+    },
+    "root_cause_category": "Route propagation failure"
+  },
+  {
+    "scenario_id": "S091",
+    "gold_procurement_route": "standard_bidding",
+    "predicted_procurement_route": "unknown",
+    "route_match": false,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "ESCALATE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P005",
+      "P007",
+      "P010"
+    ],
+    "predicted_policies": [],
+    "gold_policy_statuses": {
+      "P005": "PASS",
+      "P007": "NOT_APPLICABLE",
+      "P010": "PASS"
+    },
+    "predicted_policy_statuses": {},
+    "context_fields_relevant_to_decision": {
+      "amount": 259991,
+      "department": "Transport",
+      "gem_availability": false,
+      "procurement_route": "standard_bidding",
+      "route_conflict": true,
+      "structured_vs_text_conflict": true
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 60000,
+      "department": "Unknown"
+    },
+    "root_cause_category": "Route propagation failure"
+  },
+  {
+    "scenario_id": "S092",
+    "gold_procurement_route": "standard_bidding",
+    "predicted_procurement_route": "direct_purchase",
+    "route_match": false,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P005",
+      "P007",
+      "P010"
+    ],
+    "predicted_policies": [
+      "P002"
+    ],
+    "gold_policy_statuses": {
+      "P005": "PASS",
+      "P007": "NOT_APPLICABLE",
+      "P010": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P002": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 550000,
+      "department": "Finance",
+      "gem_availability": false,
+      "procurement_route": "standard_bidding",
+      "route_conflict": true,
+      "structured_vs_text_conflict": true
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 0,
+      "department": "Finance"
+    },
+    "root_cause_category": "Route propagation failure"
+  },
+  {
+    "scenario_id": "S093",
+    "gold_procurement_route": "standard_bidding",
+    "predicted_procurement_route": "direct_purchase",
+    "route_match": false,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P005",
+      "P007",
+      "P010"
+    ],
+    "predicted_policies": [
+      "P002"
+    ],
+    "gold_policy_statuses": {
+      "P005": "PASS",
+      "P007": "NOT_APPLICABLE",
+      "P010": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P002": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 315000,
+      "department": "Regulatory",
+      "gem_availability": false,
+      "procurement_route": "standard_bidding",
+      "route_conflict": true,
+      "structured_vs_text_conflict": true
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 0,
+      "department": "Unknown"
+    },
+    "root_cause_category": "Route propagation failure"
+  },
+  {
+    "scenario_id": "S094",
+    "gold_procurement_route": "purchase_committee",
+    "predicted_procurement_route": "direct_purchase",
+    "route_match": false,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P003"
+    ],
+    "predicted_policies": [
+      "P002"
+    ],
+    "gold_policy_statuses": {
+      "P003": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P002": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 230000,
+      "department": "Maintenance",
+      "gem_availability": false,
+      "procurement_route": "purchase_committee",
+      "route_conflict": true,
+      "structured_vs_text_conflict": true
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 0,
+      "department": "Unknown"
+    },
+    "root_cause_category": "Route propagation failure"
+  },
+  {
+    "scenario_id": "S095",
+    "gold_procurement_route": "open_tender",
+    "predicted_procurement_route": "open_tender",
+    "route_match": true,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P006",
+      "P009",
+      "P010"
+    ],
+    "predicted_policies": [
+      "P006",
+      "P009",
+      "P010"
+    ],
+    "gold_policy_statuses": {
+      "P006": "PASS",
+      "P009": "PASS",
+      "P010": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P006": "UNKNOWN",
+      "P009": "UNKNOWN",
+      "P010": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 4000000,
+      "department": "Procurement",
+      "gem_availability": false,
+      "procurement_route": "open_tender",
+      "route_conflict": true,
+      "structured_vs_text_conflict": true
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 0,
+      "department": "Procurement"
+    },
+    "root_cause_category": "Policy condition evaluation failure"
+  },
+  {
+    "scenario_id": "S096",
+    "gold_procurement_route": "purchase_committee",
+    "predicted_procurement_route": "purchase_committee",
+    "route_match": true,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P003"
+    ],
+    "predicted_policies": [
+      "P003"
+    ],
+    "gold_policy_statuses": {
+      "P003": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P003": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 245000,
+      "department": "Stores",
+      "gem_availability": false,
+      "procurement_route": "purchase_committee",
+      "route_conflict": false,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 245000,
+      "department": "Unknown"
+    },
+    "root_cause_category": "Policy condition evaluation failure"
+  },
+  {
+    "scenario_id": "S097",
+    "gold_procurement_route": "purchase_committee",
+    "predicted_procurement_route": "purchase_committee",
+    "route_match": true,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P003",
+      "P010"
+    ],
+    "predicted_policies": [
+      "P003"
+    ],
+    "gold_policy_statuses": {
+      "P003": "PASS",
+      "P010": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P003": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 250001,
+      "department": "Medical",
+      "gem_availability": false,
+      "procurement_route": "purchase_committee",
+      "route_conflict": false,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 250000,
+      "department": "Procurement"
+    },
+    "root_cause_category": "Policy trigger failure"
+  },
+  {
+    "scenario_id": "S098",
+    "gold_procurement_route": "open_tender",
+    "predicted_procurement_route": "open_tender",
+    "route_match": true,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P006",
+      "P009",
+      "P010"
+    ],
+    "predicted_policies": [
+      "P006",
+      "P009",
+      "P010"
+    ],
+    "gold_policy_statuses": {
+      "P006": "PASS",
+      "P009": "PASS",
+      "P010": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P006": "PASS",
+      "P009": "UNKNOWN",
+      "P010": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 2499991,
+      "department": "Utilities",
+      "gem_availability": false,
+      "procurement_route": "open_tender",
+      "route_conflict": false,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 2500000,
+      "department": "Unknown"
+    },
+    "root_cause_category": "Policy condition evaluation failure"
+  },
+  {
+    "scenario_id": "S099",
+    "gold_procurement_route": "open_tender",
+    "predicted_procurement_route": "open_tender",
+    "route_match": true,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P006",
+      "P009",
+      "P010"
+    ],
+    "predicted_policies": [
+      "P006",
+      "P009",
+      "P010"
+    ],
+    "gold_policy_statuses": {
+      "P006": "PASS",
+      "P009": "PASS",
+      "P010": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P006": "UNKNOWN",
+      "P009": "UNKNOWN",
+      "P010": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 2750000,
+      "department": "Catering",
+      "gem_availability": false,
+      "procurement_route": "open_tender",
+      "route_conflict": false,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 2750000,
+      "department": "Unknown"
+    },
+    "root_cause_category": "Policy condition evaluation failure"
+  },
+  {
+    "scenario_id": "S100",
+    "gold_procurement_route": "purchase_committee",
+    "predicted_procurement_route": "purchase_committee",
+    "route_match": true,
+    "gold_final_decision": "PROCEED",
+    "predicted_final_decision": "INSUFFICIENT_EVIDENCE",
+    "decision_match": false,
+    "gold_applicable_policies": [
+      "P003"
+    ],
+    "predicted_policies": [
+      "P003"
+    ],
+    "gold_policy_statuses": {
+      "P003": "PASS"
+    },
+    "predicted_policy_statuses": {
+      "P003": "UNKNOWN"
+    },
+    "context_fields_relevant_to_decision": {
+      "amount": 240000,
+      "department": "Procurement",
+      "gem_availability": false,
+      "procurement_route": "purchase_committee",
+      "route_conflict": false,
+      "structured_vs_text_conflict": false
+    },
+    "extracted_neural_facts_relevant_to_decision": {
+      "amount": 40000,
+      "department": "Procurement"
+    },
+    "root_cause_category": "Policy condition evaluation failure"
+  }
+]

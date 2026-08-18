@@ -1,0 +1,118 @@
+{
+  "correct_count": 26,
+  "correct_scenarios": [
+    "S024",
+    "S029",
+    "S030",
+    "S034",
+    "S039",
+    "S040",
+    "S044",
+    "S049",
+    "S050",
+    "S054",
+    "S059",
+    "S060",
+    "S069",
+    "S070",
+    "S079",
+    "S080",
+    "S089",
+    "S090",
+    "S099",
+    "S100",
+    "S104",
+    "S109",
+    "S110",
+    "S114",
+    "S119",
+    "S120"
+  ],
+  "error_summary": {
+    "route_mismatch": 4
+  },
+  "total_errors": 4,
+  "decision_accuracy": 0.8666666666666667,
+  "error_details": {
+    "route_mismatch": [
+      {
+        "scenario_id": "S064",
+        "request": "Direct purchase without quotation of lab equipment worth \u20b92,500,000 not on GeM and above the direct-purchase ceiling.",
+        "pred_decision": "REJECT",
+        "gold_decision": "ESCALATE",
+        "pred_route": "open_tender",
+        "gold_route": "purchase_committee",
+        "pred_policies": {
+          "P005": "PASS",
+          "P006": "UNKNOWN",
+          "P009": "FAIL",
+          "P010": "FAIL"
+        },
+        "gold_policies": [
+          "P002",
+          "P003"
+        ]
+      },
+      {
+        "scenario_id": "S074",
+        "request": "Direct purchase without quotation of lab equipment worth \u20b9800,000 not on GeM and above the direct-purchase ceiling.",
+        "pred_decision": "REJECT",
+        "gold_decision": "ESCALATE",
+        "pred_route": "standard_bidding",
+        "gold_route": "purchase_committee",
+        "pred_policies": {
+          "P005": "PASS",
+          "P006": "UNKNOWN",
+          "P007": "UNKNOWN",
+          "P008": "UNKNOWN",
+          "P009": "FAIL",
+          "P010": "FAIL"
+        },
+        "gold_policies": [
+          "P002",
+          "P003"
+        ]
+      },
+      {
+        "scenario_id": "S084",
+        "request": "Direct purchase without quotation of lab equipment worth \u20b9500,000 not on GeM and above the direct-purchase ceiling.",
+        "pred_decision": "REJECT",
+        "gold_decision": "ESCALATE",
+        "pred_route": "standard_bidding",
+        "gold_route": "purchase_committee",
+        "pred_policies": {
+          "P005": "PASS",
+          "P006": "UNKNOWN",
+          "P007": "UNKNOWN",
+          "P008": "UNKNOWN",
+          "P009": "FAIL",
+          "P010": "FAIL"
+        },
+        "gold_policies": [
+          "P002",
+          "P003"
+        ]
+      },
+      {
+        "scenario_id": "S094",
+        "request": "Direct purchase without quotation of lab equipment worth \u20b9350,000 not on GeM and above the direct-purchase ceiling.",
+        "pred_decision": "REJECT",
+        "gold_decision": "ESCALATE",
+        "pred_route": "standard_bidding",
+        "gold_route": "purchase_committee",
+        "pred_policies": {
+          "P005": "PASS",
+          "P006": "UNKNOWN",
+          "P007": "UNKNOWN",
+          "P008": "UNKNOWN",
+          "P009": "FAIL",
+          "P010": "FAIL"
+        },
+        "gold_policies": [
+          "P002",
+          "P003"
+        ]
+      }
+    ]
+  }
+}

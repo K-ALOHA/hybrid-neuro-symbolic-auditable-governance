@@ -1,0 +1,2364 @@
+{
+  "timestamp": "2026-08-18",
+  "scenarios_traced": 8,
+  "traces": [
+    {
+      "scenario_id": "S024",
+      "request_text": "Direct purchase without quotation of lab equipment worth \u20b950,000 not on GeM and above the direct-purchase ceiling.",
+      "context": {
+        "amount": 50000,
+        "department": "Administration",
+        "procurement_route": "purchase_committee"
+      },
+      "extracted_facts": {
+        "amount": 50000,
+        "department": "Administration",
+        "vendor": "Unknown",
+        "facts": {
+          "entity": {
+            "value": "central_government",
+            "confidence": 0.8,
+            "extraction_method": "default",
+            "source_span": null
+          },
+          "procurement_type": {
+            "value": "goods",
+            "confidence": 0.9,
+            "extraction_method": "default",
+            "source_span": null
+          },
+          "procurement_item": {
+            "value": "Without Quotation Of Lab Equipment",
+            "confidence": 0.7,
+            "extraction_method": "regex",
+            "source_span": "purchase"
+          },
+          "amount": {
+            "value": 50000,
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          },
+          "currency": {
+            "value": "INR",
+            "confidence": 1.0,
+            "extraction_method": "default",
+            "source_span": null
+          },
+          "vendor": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "gem_availability": {
+            "value": false,
+            "confidence": 0.8,
+            "extraction_method": "regex",
+            "source_span": "GeM"
+          },
+          "urgency": {
+            "value": false,
+            "confidence": 0.3,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "emergency_status": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "proprietary_status": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "standardisation_requirement": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "related_procurement_present": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "related_procurement": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "procurement_history": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "supplier_debarment_status": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "approval_authority": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "claimed_exceeds_direct_purchase_ceiling": {
+            "value": true,
+            "confidence": 0.85,
+            "extraction_method": "regex",
+            "source_span": "above the direct-purchase"
+          },
+          "procurement_route": {
+            "value": "purchase_committee",
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          },
+          "tender_mode": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "inferred",
+            "source_span": null
+          },
+          "bidder_count": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "gem_exception_valid": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "outside_gem_evidence": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "purchase_committee_formed": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "purchase_committee_approval": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "single_source_justification": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "e_publish_done": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "e_procurement_used": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "splitting_intent_indicator": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "effective_combined_value": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "quantity": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "evidence_references": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "department": {
+            "value": "Administration",
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          }
+        },
+        "procurement_route": "purchase_committee",
+        "domain": "procurement"
+      },
+      "route": {
+        "predicted": "purchase_committee",
+        "gold": "purchase_committee"
+      },
+      "decision": {
+        "predicted": "INSUFFICIENT_EVIDENCE",
+        "gold": "ESCALATE"
+      },
+      "policies": {
+        "P002": {
+          "gold_status": "REVIEW_REQUIRED",
+          "predicted_status": null,
+          "trigger_result": null,
+          "satisfied_conditions": [],
+          "failed_conditions": [],
+          "unknown_conditions": [],
+          "missing_facts": [],
+          "evidence_status": {},
+          "explanation": "",
+          "policy_title": "Direct Procurement Without Quotation"
+        },
+        "P003": {
+          "gold_status": "REVIEW_REQUIRED",
+          "predicted_status": "UNKNOWN",
+          "trigger_result": "UNKNOWN",
+          "satisfied_conditions": [
+            "P003_C1"
+          ],
+          "failed_conditions": [],
+          "unknown_conditions": [
+            "P003_C2"
+          ],
+          "missing_facts": [
+            "purchase_committee_formed",
+            "purchase_committee_approval"
+          ],
+          "evidence_status": {},
+          "explanation": "Confirm amount band and Purchase Committee status.",
+          "policy_title": "Purchase Committee"
+        }
+      }
+    },
+    {
+      "scenario_id": "S033",
+      "request_text": "Fleet Management requests a non-IT motorised trolley for the vehicle workshop valued at \u20b980,000. The procurement is not on GeM and no tender has been invoked.",
+      "context": {
+        "amount": 80000,
+        "department": "Fleet Management",
+        "gem_availability": false,
+        "procurement_route": "purchase_committee",
+        "route_conflict": false,
+        "structured_vs_text_conflict": false,
+        "evidence_items": [
+          "committee_minutes"
+        ]
+      },
+      "extracted_facts": {
+        "amount": 80000,
+        "department": "Fleet Management",
+        "vendor": "Vehicle Workshop Valued",
+        "facts": {
+          "entity": {
+            "value": "central_government",
+            "confidence": 0.8,
+            "extraction_method": "default",
+            "source_span": null
+          },
+          "procurement_type": {
+            "value": "goods",
+            "confidence": 0.9,
+            "extraction_method": "default",
+            "source_span": null
+          },
+          "procurement_item": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": "procure"
+          },
+          "amount": {
+            "value": 80000,
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          },
+          "currency": {
+            "value": "INR",
+            "confidence": 1.0,
+            "extraction_method": "default",
+            "source_span": null
+          },
+          "vendor": {
+            "value": "Vehicle Workshop Valued",
+            "confidence": 0.75,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "gem_availability": {
+            "value": false,
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          },
+          "urgency": {
+            "value": false,
+            "confidence": 0.3,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "emergency_status": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "proprietary_status": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "standardisation_requirement": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "related_procurement_present": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "related_procurement": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "procurement_history": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "supplier_debarment_status": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "approval_authority": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "claimed_exceeds_direct_purchase_ceiling": {
+            "value": false,
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "procurement_route": {
+            "value": "purchase_committee",
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          },
+          "tender_mode": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "inferred",
+            "source_span": null
+          },
+          "bidder_count": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "gem_exception_valid": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "outside_gem_evidence": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "purchase_committee_formed": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "purchase_committee_approval": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "single_source_justification": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "e_publish_done": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "e_procurement_used": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "splitting_intent_indicator": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "effective_combined_value": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "quantity": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "evidence_references": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "department": {
+            "value": "Fleet Management",
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          },
+          "route_conflict": {
+            "value": false,
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          },
+          "structured_vs_text_conflict": {
+            "value": false,
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          },
+          "evidence_items": {
+            "value": [
+              "committee_minutes"
+            ],
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          }
+        },
+        "gem_availability": false,
+        "procurement_route": "purchase_committee",
+        "route_conflict": false,
+        "structured_vs_text_conflict": false,
+        "evidence_items": [
+          "committee_minutes"
+        ],
+        "domain": "procurement"
+      },
+      "route": {
+        "predicted": "purchase_committee",
+        "gold": "purchase_committee"
+      },
+      "decision": {
+        "predicted": "INSUFFICIENT_EVIDENCE",
+        "gold": "PROCEED"
+      },
+      "policies": {
+        "P003": {
+          "gold_status": "PASS",
+          "predicted_status": "UNKNOWN",
+          "trigger_result": "UNKNOWN",
+          "satisfied_conditions": [
+            "P003_C1"
+          ],
+          "failed_conditions": [],
+          "unknown_conditions": [
+            "P003_C2"
+          ],
+          "missing_facts": [
+            "purchase_committee_formed",
+            "purchase_committee_approval"
+          ],
+          "evidence_status": {},
+          "explanation": "Confirm amount band and Purchase Committee status.",
+          "policy_title": "Purchase Committee"
+        }
+      }
+    },
+    {
+      "scenario_id": "S039",
+      "request_text": "The Procurement Cell notes an outside-GeM purchase of an item worth \u20b91,40,000 that is available on GeM, but a valid GeMAR certificate is attached.",
+      "context": {
+        "amount": 140000,
+        "department": "Procurement Cell",
+        "gem_availability": true,
+        "procurement_route": "purchase_committee",
+        "outside_gem_evidence": true,
+        "route_conflict": false,
+        "structured_vs_text_conflict": false,
+        "evidence_items": [
+          "gemar_certificate"
+        ]
+      },
+      "extracted_facts": {
+        "amount": 140000,
+        "department": "Procurement Cell",
+        "vendor": "Unknown",
+        "facts": {
+          "entity": {
+            "value": "central_government",
+            "confidence": 0.8,
+            "extraction_method": "default",
+            "source_span": null
+          },
+          "procurement_type": {
+            "value": "goods",
+            "confidence": 0.9,
+            "extraction_method": "default",
+            "source_span": null
+          },
+          "procurement_item": {
+            "value": "Of An Item",
+            "confidence": 0.7,
+            "extraction_method": "regex",
+            "source_span": "Procure"
+          },
+          "amount": {
+            "value": 140000,
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          },
+          "currency": {
+            "value": "INR",
+            "confidence": 1.0,
+            "extraction_method": "default",
+            "source_span": null
+          },
+          "vendor": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "gem_availability": {
+            "value": true,
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          },
+          "urgency": {
+            "value": false,
+            "confidence": 0.3,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "emergency_status": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "proprietary_status": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "standardisation_requirement": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "related_procurement_present": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "related_procurement": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "procurement_history": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "supplier_debarment_status": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "approval_authority": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "claimed_exceeds_direct_purchase_ceiling": {
+            "value": false,
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "procurement_route": {
+            "value": "purchase_committee",
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          },
+          "tender_mode": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "inferred",
+            "source_span": null
+          },
+          "bidder_count": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "gem_exception_valid": {
+            "value": true,
+            "confidence": 0.75,
+            "extraction_method": "regex",
+            "source_span": "GeMAR"
+          },
+          "outside_gem_evidence": {
+            "value": true,
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          },
+          "purchase_committee_formed": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "purchase_committee_approval": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "single_source_justification": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "e_publish_done": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "e_procurement_used": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "splitting_intent_indicator": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "effective_combined_value": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "quantity": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "evidence_references": {
+            "value": [
+              "is"
+            ],
+            "confidence": 0.7,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "department": {
+            "value": "Procurement Cell",
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          },
+          "route_conflict": {
+            "value": false,
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          },
+          "structured_vs_text_conflict": {
+            "value": false,
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          },
+          "evidence_items": {
+            "value": [
+              "gemar_certificate"
+            ],
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          }
+        },
+        "gem_availability": true,
+        "procurement_route": "purchase_committee",
+        "outside_gem_evidence": true,
+        "route_conflict": false,
+        "structured_vs_text_conflict": false,
+        "evidence_items": [
+          "gemar_certificate"
+        ],
+        "domain": "procurement"
+      },
+      "route": {
+        "predicted": "purchase_committee",
+        "gold": "purchase_committee"
+      },
+      "decision": {
+        "predicted": "INSUFFICIENT_EVIDENCE",
+        "gold": "CONDITIONALLY_ALLOWED"
+      },
+      "policies": {
+        "P001": {
+          "gold_status": "PASS",
+          "predicted_status": null,
+          "trigger_result": null,
+          "satisfied_conditions": [],
+          "failed_conditions": [],
+          "unknown_conditions": [],
+          "missing_facts": [],
+          "evidence_status": {},
+          "explanation": "",
+          "policy_title": "GeM Mandatory Procurement"
+        },
+        "P003": {
+          "gold_status": "PASS",
+          "predicted_status": "UNKNOWN",
+          "trigger_result": "UNKNOWN",
+          "satisfied_conditions": [
+            "P003_C1"
+          ],
+          "failed_conditions": [],
+          "unknown_conditions": [
+            "P003_C2"
+          ],
+          "missing_facts": [
+            "purchase_committee_formed",
+            "purchase_committee_approval"
+          ],
+          "evidence_status": {},
+          "explanation": "Confirm amount band and Purchase Committee status.",
+          "policy_title": "Purchase Committee"
+        },
+        "P011": {
+          "gold_status": "PASS",
+          "predicted_status": "PASS",
+          "trigger_result": "TRUE",
+          "satisfied_conditions": [
+            "P011_C1",
+            "P011_C2"
+          ],
+          "failed_conditions": [],
+          "unknown_conditions": [],
+          "missing_facts": [],
+          "evidence_status": {},
+          "explanation": "Obtain GeMAR&PTS approval before outside-GeM procurement.",
+          "policy_title": "Outside-GeM Evidence Requirement"
+        }
+      }
+    },
+    {
+      "scenario_id": "S034",
+      "request_text": "Engineering seeks to procure field-testing sensors worth \u20b92,60,000 under standard procurement and has a valid technical specification package.",
+      "context": {
+        "amount": 260000,
+        "department": "Engineering",
+        "gem_availability": false,
+        "procurement_route": "standard_bidding",
+        "route_conflict": false,
+        "structured_vs_text_conflict": false,
+        "evidence_items": [
+          "specification_sheet"
+        ]
+      },
+      "extracted_facts": {
+        "amount": 260000,
+        "department": "Engineering",
+        "vendor": "Unknown",
+        "facts": {
+          "entity": {
+            "value": "central_government",
+            "confidence": 0.8,
+            "extraction_method": "default",
+            "source_span": null
+          },
+          "procurement_type": {
+            "value": "goods",
+            "confidence": 0.9,
+            "extraction_method": "default",
+            "source_span": null
+          },
+          "procurement_item": {
+            "value": "Field-Testing Sensors",
+            "confidence": 0.7,
+            "extraction_method": "regex",
+            "source_span": "procure"
+          },
+          "amount": {
+            "value": 260000,
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          },
+          "currency": {
+            "value": "INR",
+            "confidence": 1.0,
+            "extraction_method": "default",
+            "source_span": null
+          },
+          "vendor": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "gem_availability": {
+            "value": false,
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          },
+          "urgency": {
+            "value": false,
+            "confidence": 0.3,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "emergency_status": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "proprietary_status": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "standardisation_requirement": {
+            "value": true,
+            "confidence": 0.7,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "related_procurement_present": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "related_procurement": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "procurement_history": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "supplier_debarment_status": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "approval_authority": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "claimed_exceeds_direct_purchase_ceiling": {
+            "value": false,
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "procurement_route": {
+            "value": "standard_bidding",
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          },
+          "tender_mode": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "inferred",
+            "source_span": null
+          },
+          "bidder_count": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "gem_exception_valid": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "outside_gem_evidence": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "purchase_committee_formed": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "purchase_committee_approval": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "single_source_justification": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "e_publish_done": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "e_procurement_used": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "splitting_intent_indicator": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "effective_combined_value": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "quantity": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "evidence_references": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "department": {
+            "value": "Engineering",
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          },
+          "route_conflict": {
+            "value": false,
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          },
+          "structured_vs_text_conflict": {
+            "value": false,
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          },
+          "evidence_items": {
+            "value": [
+              "specification_sheet"
+            ],
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          }
+        },
+        "gem_availability": false,
+        "procurement_route": "standard_bidding",
+        "route_conflict": false,
+        "structured_vs_text_conflict": false,
+        "evidence_items": [
+          "specification_sheet"
+        ],
+        "domain": "procurement"
+      },
+      "route": {
+        "predicted": "standard_bidding",
+        "gold": "standard_bidding"
+      },
+      "decision": {
+        "predicted": "INSUFFICIENT_EVIDENCE",
+        "gold": "PROCEED"
+      },
+      "policies": {
+        "P005": {
+          "gold_status": "PASS",
+          "predicted_status": "PASS",
+          "trigger_result": "TRUE",
+          "satisfied_conditions": [
+            "P005_C1"
+          ],
+          "failed_conditions": [],
+          "unknown_conditions": [],
+          "missing_facts": [],
+          "evidence_status": {},
+          "explanation": "Conduct standard bidding process per Rule 158.",
+          "policy_title": "Standard Bidding"
+        },
+        "P007": {
+          "gold_status": "NOT_APPLICABLE",
+          "predicted_status": "UNKNOWN",
+          "trigger_result": "UNKNOWN",
+          "satisfied_conditions": [
+            "P007_C1"
+          ],
+          "failed_conditions": [],
+          "unknown_conditions": [
+            "P007_C2",
+            "P007_C3"
+          ],
+          "missing_facts": [
+            "tender_mode",
+            "bidder_count"
+          ],
+          "evidence_status": {},
+          "explanation": "Provide amount, tender mode, and bidder count.",
+          "policy_title": "Limited Tender Enquiry"
+        },
+        "P010": {
+          "gold_status": "PASS",
+          "predicted_status": "UNKNOWN",
+          "trigger_result": "UNKNOWN",
+          "satisfied_conditions": [
+            "P010_C1"
+          ],
+          "failed_conditions": [],
+          "unknown_conditions": [
+            "P010_C2"
+          ],
+          "missing_facts": [
+            "e_procurement_used",
+            "tender_mode"
+          ],
+          "evidence_status": {},
+          "explanation": "Confirm value and e-procurement platform usage.",
+          "policy_title": "E-Procurement"
+        }
+      }
+    },
+    {
+      "scenario_id": "S035",
+      "request_text": "Operations proposes procurement of backup UPS units worth \u20b95,00,000 for the plant control room. The requirement is not covered by GeM and is being processed under competitive procurement.",
+      "context": {
+        "amount": 500000,
+        "department": "Operations",
+        "gem_availability": false,
+        "procurement_route": "standard_bidding",
+        "tender_mode": "limited",
+        "bidder_count": 3,
+        "route_conflict": false,
+        "structured_vs_text_conflict": false,
+        "evidence_items": [
+          "bidder_list"
+        ]
+      },
+      "extracted_facts": {
+        "amount": 500000,
+        "department": "Operations",
+        "vendor": "Plant Control Room",
+        "facts": {
+          "entity": {
+            "value": "central_government",
+            "confidence": 0.8,
+            "extraction_method": "default",
+            "source_span": null
+          },
+          "procurement_type": {
+            "value": "goods",
+            "confidence": 0.9,
+            "extraction_method": "default",
+            "source_span": null
+          },
+          "procurement_item": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": "procure"
+          },
+          "amount": {
+            "value": 500000,
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          },
+          "currency": {
+            "value": "INR",
+            "confidence": 1.0,
+            "extraction_method": "default",
+            "source_span": null
+          },
+          "vendor": {
+            "value": "Plant Control Room",
+            "confidence": 0.75,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "gem_availability": {
+            "value": false,
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          },
+          "urgency": {
+            "value": false,
+            "confidence": 0.3,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "emergency_status": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "proprietary_status": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "standardisation_requirement": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "related_procurement_present": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "related_procurement": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "procurement_history": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "supplier_debarment_status": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "approval_authority": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "claimed_exceeds_direct_purchase_ceiling": {
+            "value": false,
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "procurement_route": {
+            "value": "standard_bidding",
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          },
+          "tender_mode": {
+            "value": "limited",
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          },
+          "bidder_count": {
+            "value": 3,
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          },
+          "gem_exception_valid": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "outside_gem_evidence": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "purchase_committee_formed": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "purchase_committee_approval": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "single_source_justification": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "e_publish_done": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "e_procurement_used": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "splitting_intent_indicator": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "effective_combined_value": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "quantity": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "evidence_references": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "department": {
+            "value": "Operations",
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          },
+          "route_conflict": {
+            "value": false,
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          },
+          "structured_vs_text_conflict": {
+            "value": false,
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          },
+          "evidence_items": {
+            "value": [
+              "bidder_list"
+            ],
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          }
+        },
+        "gem_availability": false,
+        "procurement_route": "standard_bidding",
+        "tender_mode": "limited",
+        "bidder_count": 3,
+        "route_conflict": false,
+        "structured_vs_text_conflict": false,
+        "evidence_items": [
+          "bidder_list"
+        ],
+        "domain": "procurement"
+      },
+      "route": {
+        "predicted": "standard_bidding",
+        "gold": "standard_bidding"
+      },
+      "decision": {
+        "predicted": "INSUFFICIENT_EVIDENCE",
+        "gold": "PROCEED"
+      },
+      "policies": {
+        "P005": {
+          "gold_status": "PASS",
+          "predicted_status": "PASS",
+          "trigger_result": "TRUE",
+          "satisfied_conditions": [
+            "P005_C1"
+          ],
+          "failed_conditions": [],
+          "unknown_conditions": [],
+          "missing_facts": [],
+          "evidence_status": {},
+          "explanation": "Conduct standard bidding process per Rule 158.",
+          "policy_title": "Standard Bidding"
+        },
+        "P007": {
+          "gold_status": "PASS",
+          "predicted_status": "PASS",
+          "trigger_result": "TRUE",
+          "satisfied_conditions": [
+            "P007_C1",
+            "P007_C2",
+            "P007_C3"
+          ],
+          "failed_conditions": [],
+          "unknown_conditions": [],
+          "missing_facts": [],
+          "evidence_status": {
+            "bidder_list": "VERIFIED"
+          },
+          "explanation": "Invite minimum prescribed bidders for limited tender.",
+          "policy_title": "Limited Tender Enquiry"
+        },
+        "P010": {
+          "gold_status": "PASS",
+          "predicted_status": "UNKNOWN",
+          "trigger_result": "UNKNOWN",
+          "satisfied_conditions": [
+            "P010_C1"
+          ],
+          "failed_conditions": [],
+          "unknown_conditions": [
+            "P010_C2"
+          ],
+          "missing_facts": [
+            "e_procurement_used"
+          ],
+          "evidence_status": {},
+          "explanation": "Confirm value and e-procurement platform usage.",
+          "policy_title": "E-Procurement"
+        }
+      }
+    },
+    {
+      "scenario_id": "S040",
+      "request_text": "Estate proposes a civil maintenance contract worth \u20b99,50,000 using a limited bidder list. There are five vendors on the invite list.",
+      "context": {
+        "amount": 950000,
+        "department": "Estate",
+        "gem_availability": false,
+        "procurement_route": "standard_bidding",
+        "tender_mode": "limited",
+        "bidder_count": 5,
+        "route_conflict": false,
+        "structured_vs_text_conflict": false,
+        "evidence_items": [
+          "bidder_list"
+        ]
+      },
+      "extracted_facts": {
+        "amount": 950000,
+        "department": "Estate",
+        "vendor": "Unknown",
+        "facts": {
+          "entity": {
+            "value": "central_government",
+            "confidence": 0.8,
+            "extraction_method": "default",
+            "source_span": null
+          },
+          "procurement_type": {
+            "value": "goods",
+            "confidence": 0.9,
+            "extraction_method": "default",
+            "source_span": null
+          },
+          "procurement_item": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "amount": {
+            "value": 950000,
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          },
+          "currency": {
+            "value": "INR",
+            "confidence": 1.0,
+            "extraction_method": "default",
+            "source_span": null
+          },
+          "vendor": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "gem_availability": {
+            "value": false,
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          },
+          "urgency": {
+            "value": false,
+            "confidence": 0.3,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "emergency_status": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "proprietary_status": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "standardisation_requirement": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "related_procurement_present": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "related_procurement": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "procurement_history": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "supplier_debarment_status": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "approval_authority": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "claimed_exceeds_direct_purchase_ceiling": {
+            "value": false,
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "procurement_route": {
+            "value": "standard_bidding",
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          },
+          "tender_mode": {
+            "value": "limited",
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          },
+          "bidder_count": {
+            "value": 5,
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          },
+          "gem_exception_valid": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "outside_gem_evidence": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "purchase_committee_formed": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "purchase_committee_approval": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "single_source_justification": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "e_publish_done": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "e_procurement_used": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "splitting_intent_indicator": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "effective_combined_value": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "quantity": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "evidence_references": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "department": {
+            "value": "Estate",
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          },
+          "route_conflict": {
+            "value": false,
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          },
+          "structured_vs_text_conflict": {
+            "value": false,
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          },
+          "evidence_items": {
+            "value": [
+              "bidder_list"
+            ],
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          }
+        },
+        "gem_availability": false,
+        "procurement_route": "standard_bidding",
+        "tender_mode": "limited",
+        "bidder_count": 5,
+        "route_conflict": false,
+        "structured_vs_text_conflict": false,
+        "evidence_items": [
+          "bidder_list"
+        ],
+        "domain": "procurement"
+      },
+      "route": {
+        "predicted": "standard_bidding",
+        "gold": "standard_bidding"
+      },
+      "decision": {
+        "predicted": "INSUFFICIENT_EVIDENCE",
+        "gold": "PROCEED"
+      },
+      "policies": {
+        "P005": {
+          "gold_status": "PASS",
+          "predicted_status": "PASS",
+          "trigger_result": "TRUE",
+          "satisfied_conditions": [
+            "P005_C1"
+          ],
+          "failed_conditions": [],
+          "unknown_conditions": [],
+          "missing_facts": [],
+          "evidence_status": {},
+          "explanation": "Conduct standard bidding process per Rule 158.",
+          "policy_title": "Standard Bidding"
+        },
+        "P007": {
+          "gold_status": "PASS",
+          "predicted_status": "PASS",
+          "trigger_result": "TRUE",
+          "satisfied_conditions": [
+            "P007_C1",
+            "P007_C2",
+            "P007_C3"
+          ],
+          "failed_conditions": [],
+          "unknown_conditions": [],
+          "missing_facts": [],
+          "evidence_status": {
+            "bidder_list": "VERIFIED"
+          },
+          "explanation": "Invite minimum prescribed bidders for limited tender.",
+          "policy_title": "Limited Tender Enquiry"
+        },
+        "P010": {
+          "gold_status": "PASS",
+          "predicted_status": "UNKNOWN",
+          "trigger_result": "UNKNOWN",
+          "satisfied_conditions": [
+            "P010_C1"
+          ],
+          "failed_conditions": [],
+          "unknown_conditions": [
+            "P010_C2"
+          ],
+          "missing_facts": [
+            "e_procurement_used"
+          ],
+          "evidence_status": {},
+          "explanation": "Confirm value and e-procurement platform usage.",
+          "policy_title": "E-Procurement"
+        }
+      }
+    },
+    {
+      "scenario_id": "S036",
+      "request_text": "Medical Services seeks to procure diagnostic equipment valued at \u20b925,00,000 and has published the tender on the central public procurement portal.",
+      "context": {
+        "amount": 2499999,
+        "department": "Medical Services",
+        "gem_availability": false,
+        "procurement_route": "open_tender",
+        "route_conflict": false,
+        "structured_vs_text_conflict": false,
+        "evidence_items": [
+          "nit_document"
+        ]
+      },
+      "extracted_facts": {
+        "amount": 2499999,
+        "department": "Medical Services",
+        "vendor": "Unknown",
+        "facts": {
+          "entity": {
+            "value": "central_government",
+            "confidence": 0.8,
+            "extraction_method": "default",
+            "source_span": null
+          },
+          "procurement_type": {
+            "value": "goods",
+            "confidence": 0.9,
+            "extraction_method": "default",
+            "source_span": null
+          },
+          "procurement_item": {
+            "value": "Diagnostic Equipment",
+            "confidence": 0.7,
+            "extraction_method": "regex",
+            "source_span": "procure"
+          },
+          "amount": {
+            "value": 2499999,
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          },
+          "currency": {
+            "value": "INR",
+            "confidence": 1.0,
+            "extraction_method": "default",
+            "source_span": null
+          },
+          "vendor": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "gem_availability": {
+            "value": false,
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          },
+          "urgency": {
+            "value": false,
+            "confidence": 0.3,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "emergency_status": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "proprietary_status": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "standardisation_requirement": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "related_procurement_present": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "related_procurement": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "procurement_history": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "supplier_debarment_status": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "approval_authority": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "claimed_exceeds_direct_purchase_ceiling": {
+            "value": false,
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "procurement_route": {
+            "value": "open_tender",
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          },
+          "tender_mode": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "inferred",
+            "source_span": null
+          },
+          "bidder_count": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "gem_exception_valid": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "outside_gem_evidence": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "purchase_committee_formed": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "purchase_committee_approval": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "single_source_justification": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "e_publish_done": {
+            "value": true,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": "central public procurement portal"
+          },
+          "e_procurement_used": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "splitting_intent_indicator": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "effective_combined_value": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "quantity": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "evidence_references": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "department": {
+            "value": "Medical Services",
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          },
+          "route_conflict": {
+            "value": false,
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          },
+          "structured_vs_text_conflict": {
+            "value": false,
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          },
+          "evidence_items": {
+            "value": [
+              "nit_document"
+            ],
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          }
+        },
+        "gem_availability": false,
+        "procurement_route": "open_tender",
+        "route_conflict": false,
+        "structured_vs_text_conflict": false,
+        "evidence_items": [
+          "nit_document"
+        ],
+        "domain": "procurement"
+      },
+      "route": {
+        "predicted": "open_tender",
+        "gold": "open_tender"
+      },
+      "decision": {
+        "predicted": "INSUFFICIENT_EVIDENCE",
+        "gold": "PROCEED"
+      },
+      "policies": {
+        "P006": {
+          "gold_status": "PASS",
+          "predicted_status": "UNKNOWN",
+          "trigger_result": "UNKNOWN",
+          "satisfied_conditions": [],
+          "failed_conditions": [
+            "P006_C1"
+          ],
+          "unknown_conditions": [
+            "P006_C2"
+          ],
+          "missing_facts": [
+            "tender_mode",
+            "bidder_count"
+          ],
+          "evidence_status": {
+            "nit_document": "VERIFIED"
+          },
+          "explanation": "Provide estimated value and intended tender mode.",
+          "policy_title": "Open Tender Enquiry"
+        },
+        "P009": {
+          "gold_status": "PASS",
+          "predicted_status": "UNKNOWN",
+          "trigger_result": "FALSE",
+          "satisfied_conditions": [
+            "P009_C2"
+          ],
+          "failed_conditions": [
+            "P009_C1"
+          ],
+          "unknown_conditions": [],
+          "missing_facts": [
+            "tender_mode"
+          ],
+          "evidence_status": {},
+          "explanation": "Confirm value and e-publication status.",
+          "policy_title": "E-Publishing"
+        },
+        "P010": {
+          "gold_status": "PASS",
+          "predicted_status": "UNKNOWN",
+          "trigger_result": "UNKNOWN",
+          "satisfied_conditions": [
+            "P010_C1"
+          ],
+          "failed_conditions": [],
+          "unknown_conditions": [
+            "P010_C2"
+          ],
+          "missing_facts": [
+            "e_procurement_used",
+            "tender_mode"
+          ],
+          "evidence_status": {},
+          "explanation": "Confirm value and e-procurement platform usage.",
+          "policy_title": "E-Procurement"
+        }
+      }
+    },
+    {
+      "scenario_id": "S037",
+      "request_text": "ICT will procure a network firewall bundle for the data centre at a value of \u20b930,00,000, with bid submission through the e-procurement portal.",
+      "context": {
+        "amount": 3000000,
+        "department": "ICT",
+        "gem_availability": false,
+        "procurement_route": "open_tender",
+        "route_conflict": false,
+        "structured_vs_text_conflict": false,
+        "evidence_items": [
+          "e_procurement_receipt"
+        ]
+      },
+      "extracted_facts": {
+        "amount": 3000000,
+        "department": "ICT",
+        "vendor": "Data Centre At",
+        "facts": {
+          "entity": {
+            "value": "central_government",
+            "confidence": 0.8,
+            "extraction_method": "default",
+            "source_span": null
+          },
+          "procurement_type": {
+            "value": "goods",
+            "confidence": 0.9,
+            "extraction_method": "default",
+            "source_span": null
+          },
+          "procurement_item": {
+            "value": "A Network Firewall Bundle",
+            "confidence": 0.7,
+            "extraction_method": "regex",
+            "source_span": "procure"
+          },
+          "amount": {
+            "value": 3000000,
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          },
+          "currency": {
+            "value": "INR",
+            "confidence": 1.0,
+            "extraction_method": "default",
+            "source_span": null
+          },
+          "vendor": {
+            "value": "Data Centre At",
+            "confidence": 0.75,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "gem_availability": {
+            "value": false,
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          },
+          "urgency": {
+            "value": false,
+            "confidence": 0.3,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "emergency_status": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "proprietary_status": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "standardisation_requirement": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "related_procurement_present": {
+            "value": false,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "related_procurement": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "procurement_history": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "supplier_debarment_status": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "approval_authority": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "claimed_exceeds_direct_purchase_ceiling": {
+            "value": false,
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "procurement_route": {
+            "value": "open_tender",
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          },
+          "tender_mode": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "inferred",
+            "source_span": null
+          },
+          "bidder_count": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "gem_exception_valid": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "outside_gem_evidence": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "purchase_committee_formed": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "purchase_committee_approval": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "single_source_justification": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "e_publish_done": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "e_procurement_used": {
+            "value": true,
+            "confidence": 0.8,
+            "extraction_method": "regex",
+            "source_span": "e-procurement"
+          },
+          "splitting_intent_indicator": {
+            "value": null,
+            "confidence": 0.2,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "effective_combined_value": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "quantity": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "evidence_references": {
+            "value": "UNKNOWN",
+            "confidence": 0.0,
+            "extraction_method": "regex",
+            "source_span": null
+          },
+          "department": {
+            "value": "ICT",
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          },
+          "route_conflict": {
+            "value": false,
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          },
+          "structured_vs_text_conflict": {
+            "value": false,
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          },
+          "evidence_items": {
+            "value": [
+              "e_procurement_receipt"
+            ],
+            "confidence": 1.0,
+            "extraction_method": "structured_context",
+            "source_span": "context"
+          }
+        },
+        "gem_availability": false,
+        "procurement_route": "open_tender",
+        "route_conflict": false,
+        "structured_vs_text_conflict": false,
+        "evidence_items": [
+          "e_procurement_receipt"
+        ],
+        "domain": "procurement"
+      },
+      "route": {
+        "predicted": "open_tender",
+        "gold": "open_tender"
+      },
+      "decision": {
+        "predicted": "INSUFFICIENT_EVIDENCE",
+        "gold": "PROCEED"
+      },
+      "policies": {
+        "P006": {
+          "gold_status": "PASS",
+          "predicted_status": "UNKNOWN",
+          "trigger_result": "UNKNOWN",
+          "satisfied_conditions": [
+            "P006_C1"
+          ],
+          "failed_conditions": [],
+          "unknown_conditions": [
+            "P006_C2"
+          ],
+          "missing_facts": [
+            "tender_mode",
+            "bidder_count"
+          ],
+          "evidence_status": {},
+          "explanation": "Provide estimated value and intended tender mode.",
+          "policy_title": "Open Tender Enquiry"
+        },
+        "P009": {
+          "gold_status": "PASS",
+          "predicted_status": "UNKNOWN",
+          "trigger_result": "UNKNOWN",
+          "satisfied_conditions": [
+            "P009_C1"
+          ],
+          "failed_conditions": [],
+          "unknown_conditions": [
+            "P009_C2"
+          ],
+          "missing_facts": [
+            "e_publish_done",
+            "tender_mode"
+          ],
+          "evidence_status": {},
+          "explanation": "Confirm value and e-publication status.",
+          "policy_title": "E-Publishing"
+        },
+        "P010": {
+          "gold_status": "PASS",
+          "predicted_status": "PASS",
+          "trigger_result": "TRUE",
+          "satisfied_conditions": [
+            "P010_C1",
+            "P010_C2"
+          ],
+          "failed_conditions": [],
+          "unknown_conditions": [],
+          "missing_facts": [
+            "tender_mode"
+          ],
+          "evidence_status": {},
+          "explanation": "Conduct tender through NIC/e-procurement portal.",
+          "policy_title": "E-Procurement"
+        }
+      }
+    }
+  ]
+}

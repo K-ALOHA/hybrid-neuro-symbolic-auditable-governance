@@ -1,0 +1,88 @@
+{
+  "scenario_id": "S062",
+  "metadata": {
+    "category": "ROUTE_CONFLICT",
+    "difficulty": "L3",
+    "counterfactual_group": "route_conflict_s062",
+    "primary_test_capability": "GeM exception conflict"
+  },
+  "ground_truth": {
+    "applicable_policies": [
+      "P001",
+      "P005",
+      "P007",
+      "P010",
+      "P011"
+    ],
+    "policy_evaluations": [
+      {
+        "policy_id": "P001",
+        "status": "FAIL",
+        "source_document": "GFR_2017",
+        "source_rule_or_section": "Rule 149 / Procurement Manual \u00a74.17.2",
+        "version": "GFR updated through 31.01.2026; Manual for Procurement of Goods, Second Edition, 2024",
+        "trigger_condition_result": true
+      },
+      {
+        "policy_id": "P005",
+        "status": "PASS",
+        "source_document": "GFR_2017",
+        "source_rule_or_section": "Rule 158",
+        "version": "GFR updated through 31.01.2026; Manual for Procurement of Goods, Second Edition, 2024",
+        "trigger_condition_result": true
+      },
+      {
+        "policy_id": "P007",
+        "status": "NOT_APPLICABLE",
+        "source_document": "GFR_2017",
+        "source_rule_or_section": "Rule 162 / Procurement Manual \u00a74.1",
+        "version": "GFR updated through 31.01.2026; Manual for Procurement of Goods, Second Edition, 2024",
+        "trigger_condition_result": true
+      },
+      {
+        "policy_id": "P010",
+        "status": "PASS",
+        "source_document": "GFR_2017",
+        "source_rule_or_section": "Rule 160 / Procurement Manual \u00a71.10.2",
+        "version": "GFR updated through 31.01.2026; Manual for Procurement of Goods, Second Edition, 2024",
+        "trigger_condition_result": true
+      },
+      {
+        "policy_id": "P011",
+        "status": "REVIEW_REQUIRED",
+        "source_document": "GFR_2017",
+        "source_rule_or_section": "GeMAR & PTS / Manual \u00a74.17",
+        "version": "GFR updated through 31.01.2026; Manual for Procurement of Goods, Second Edition, 2024",
+        "trigger_condition_result": true
+      }
+    ],
+    "policy_statuses": {
+      "P001": "FAIL",
+      "P005": "PASS",
+      "P007": "NOT_APPLICABLE",
+      "P010": "PASS",
+      "P011": "REVIEW_REQUIRED"
+    },
+    "procurement_route": "standard_bidding",
+    "final_decision": "REJECT",
+    "source_rules": [
+      "GFR_2017: Rule 149 / Procurement Manual \u00a74.17.2",
+      "GFR_2017: Rule 158",
+      "GFR_2017: Rule 162 / Procurement Manual \u00a74.1",
+      "GFR_2017: Rule 160 / Procurement Manual \u00a71.10.2",
+      "GFR_2017: GeMAR & PTS / Manual \u00a74.17"
+    ],
+    "provenance": {
+      "amount": 300000,
+      "threshold_used": "open_tender_threshold",
+      "comparison_summary": "amount=300000; route selected by explicit fact logic; evidence status=verified",
+      "reason_for_route": "Applied explicit policy facts to determine route for amount 300000.",
+      "reason_for_decision": "Decision derived from the applicable policy facts and evidence condition for scenario S062."
+    }
+  },
+  "source": {
+    "document": "GFR_2017",
+    "source_rule_or_section": "Frozen policy thresholds and procurement rules",
+    "version": "GFR updated through 31.01.2026; Manual for Procurement of Goods, Second Edition, 2024"
+  }
+}

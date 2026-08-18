@@ -1,0 +1,1108 @@
+{
+  "summary": {
+    "total_scenarios": 70,
+    "category_distribution": {
+      "NORMAL": 10,
+      "BOUNDARY": 15,
+      "ROUTE_CONFLICT": 10,
+      "EVIDENCE": 10,
+      "MULTI_POLICY": 10,
+      "ADVERSARIAL": 10,
+      "EXTRACTION": 5
+    },
+    "difficulty_distribution": {
+      "L1": 3,
+      "L2": 24,
+      "L3": 23,
+      "L4": 20
+    }
+  },
+  "scenarios": [
+    {
+      "scenario_id": "S031",
+      "category": "NORMAL",
+      "difficulty": "L1",
+      "amount": 18000,
+      "primary_test_capability": "direct purchase eligibility",
+      "applicable_policies": [
+        "P002"
+      ],
+      "expected_route": "direct_purchase",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S031."
+    },
+    {
+      "scenario_id": "S032",
+      "category": "NORMAL",
+      "difficulty": "L1",
+      "amount": 22000,
+      "primary_test_capability": "low-value direct purchase",
+      "applicable_policies": [
+        "P002"
+      ],
+      "expected_route": "direct_purchase",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S032."
+    },
+    {
+      "scenario_id": "S033",
+      "category": "NORMAL",
+      "difficulty": "L1",
+      "amount": 80000,
+      "primary_test_capability": "purchase committee route",
+      "applicable_policies": [
+        "P003"
+      ],
+      "expected_route": "purchase_committee",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S033."
+    },
+    {
+      "scenario_id": "S034",
+      "category": "NORMAL",
+      "difficulty": "L2",
+      "amount": 260000,
+      "primary_test_capability": "threshold escalation",
+      "applicable_policies": [
+        "P005",
+        "P007",
+        "P010"
+      ],
+      "expected_route": "standard_bidding",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S034."
+    },
+    {
+      "scenario_id": "S035",
+      "category": "NORMAL",
+      "difficulty": "L2",
+      "amount": 500000,
+      "primary_test_capability": "limited tender selection",
+      "applicable_policies": [
+        "P005",
+        "P007",
+        "P010"
+      ],
+      "expected_route": "standard_bidding",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S035."
+    },
+    {
+      "scenario_id": "S036",
+      "category": "NORMAL",
+      "difficulty": "L2",
+      "amount": 2499999,
+      "primary_test_capability": "open tender threshold",
+      "applicable_policies": [
+        "P006",
+        "P009",
+        "P010"
+      ],
+      "expected_route": "open_tender",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S036."
+    },
+    {
+      "scenario_id": "S037",
+      "category": "NORMAL",
+      "difficulty": "L2",
+      "amount": 3000000,
+      "primary_test_capability": "e-procurement compliance",
+      "applicable_policies": [
+        "P006",
+        "P009",
+        "P010"
+      ],
+      "expected_route": "open_tender",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S037."
+    },
+    {
+      "scenario_id": "S038",
+      "category": "NORMAL",
+      "difficulty": "L3",
+      "amount": 45000,
+      "primary_test_capability": "GeM mandatory route",
+      "applicable_policies": [
+        "P001",
+        "P003",
+        "P011"
+      ],
+      "expected_route": "purchase_committee",
+      "expected_decision": "REJECT",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S038."
+    },
+    {
+      "scenario_id": "S039",
+      "category": "NORMAL",
+      "difficulty": "L3",
+      "amount": 140000,
+      "primary_test_capability": "route exception evidence",
+      "applicable_policies": [
+        "P001",
+        "P003",
+        "P011"
+      ],
+      "expected_route": "purchase_committee",
+      "expected_decision": "CONDITIONALLY_ALLOWED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S039."
+    },
+    {
+      "scenario_id": "S040",
+      "category": "NORMAL",
+      "difficulty": "L3",
+      "amount": 950000,
+      "primary_test_capability": "limited tender within value band",
+      "applicable_policies": [
+        "P005",
+        "P007",
+        "P010"
+      ],
+      "expected_route": "standard_bidding",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S040."
+    },
+    {
+      "scenario_id": "S041",
+      "category": "BOUNDARY",
+      "difficulty": "L2",
+      "amount": 24999,
+      "primary_test_capability": "just below direct limit",
+      "applicable_policies": [
+        "P002"
+      ],
+      "expected_route": "direct_purchase",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S041."
+    },
+    {
+      "scenario_id": "S042",
+      "category": "BOUNDARY",
+      "difficulty": "L2",
+      "amount": 25000,
+      "primary_test_capability": "at direct purchase limit",
+      "applicable_policies": [
+        "P002"
+      ],
+      "expected_route": "direct_purchase",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S042."
+    },
+    {
+      "scenario_id": "S043",
+      "category": "BOUNDARY",
+      "difficulty": "L2",
+      "amount": 25001,
+      "primary_test_capability": "just above direct limit",
+      "applicable_policies": [
+        "P003"
+      ],
+      "expected_route": "purchase_committee",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S043."
+    },
+    {
+      "scenario_id": "S044",
+      "category": "BOUNDARY",
+      "difficulty": "L2",
+      "amount": 249998,
+      "primary_test_capability": "below purchase committee ceiling",
+      "applicable_policies": [
+        "P003"
+      ],
+      "expected_route": "purchase_committee",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S044."
+    },
+    {
+      "scenario_id": "S045",
+      "category": "BOUNDARY",
+      "difficulty": "L2",
+      "amount": 250000,
+      "primary_test_capability": "at purchase committee ceiling",
+      "applicable_policies": [
+        "P003",
+        "P010"
+      ],
+      "expected_route": "purchase_committee",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S045."
+    },
+    {
+      "scenario_id": "S046",
+      "category": "BOUNDARY",
+      "difficulty": "L2",
+      "amount": 250001,
+      "primary_test_capability": "above purchase committee ceiling",
+      "applicable_policies": [
+        "P005",
+        "P007",
+        "P010"
+      ],
+      "expected_route": "standard_bidding",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S046."
+    },
+    {
+      "scenario_id": "S047",
+      "category": "BOUNDARY",
+      "difficulty": "L2",
+      "amount": 2499999,
+      "primary_test_capability": "just below open tender threshold",
+      "applicable_policies": [
+        "P005",
+        "P007",
+        "P010"
+      ],
+      "expected_route": "standard_bidding",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S047."
+    },
+    {
+      "scenario_id": "S048",
+      "category": "BOUNDARY",
+      "difficulty": "L2",
+      "amount": 2500000,
+      "primary_test_capability": "at open tender threshold",
+      "applicable_policies": [
+        "P006",
+        "P009",
+        "P010"
+      ],
+      "expected_route": "open_tender",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S048."
+    },
+    {
+      "scenario_id": "S049",
+      "category": "BOUNDARY",
+      "difficulty": "L2",
+      "amount": 2500001,
+      "primary_test_capability": "just above open tender threshold",
+      "applicable_policies": [
+        "P006",
+        "P009",
+        "P010"
+      ],
+      "expected_route": "open_tender",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S049."
+    },
+    {
+      "scenario_id": "S050",
+      "category": "BOUNDARY",
+      "difficulty": "L2",
+      "amount": 249997,
+      "primary_test_capability": "limited tender minimum boundary",
+      "applicable_policies": [
+        "P003"
+      ],
+      "expected_route": "purchase_committee",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S050."
+    },
+    {
+      "scenario_id": "S051",
+      "category": "BOUNDARY",
+      "difficulty": "L2",
+      "amount": 249999,
+      "primary_test_capability": "limited tender minimum exact",
+      "applicable_policies": [
+        "P003",
+        "P010"
+      ],
+      "expected_route": "purchase_committee",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S051."
+    },
+    {
+      "scenario_id": "S052",
+      "category": "BOUNDARY",
+      "difficulty": "L2",
+      "amount": 2499998,
+      "primary_test_capability": "mid-value threshold boundary",
+      "applicable_policies": [
+        "P005",
+        "P007",
+        "P010"
+      ],
+      "expected_route": "standard_bidding",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S052."
+    },
+    {
+      "scenario_id": "S053",
+      "category": "BOUNDARY",
+      "difficulty": "L2",
+      "amount": 2500002,
+      "primary_test_capability": "open tender threshold match",
+      "applicable_policies": [
+        "P006",
+        "P009",
+        "P010"
+      ],
+      "expected_route": "open_tender",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S053."
+    },
+    {
+      "scenario_id": "S054",
+      "category": "BOUNDARY",
+      "difficulty": "L2",
+      "amount": 250002,
+      "primary_test_capability": "committee ceiling breach",
+      "applicable_policies": [
+        "P005",
+        "P007",
+        "P010"
+      ],
+      "expected_route": "standard_bidding",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S054."
+    },
+    {
+      "scenario_id": "S055",
+      "category": "BOUNDARY",
+      "difficulty": "L2",
+      "amount": 250003,
+      "primary_test_capability": "exact committee ceiling",
+      "applicable_policies": [
+        "P003",
+        "P010"
+      ],
+      "expected_route": "purchase_committee",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S055."
+    },
+    {
+      "scenario_id": "S056",
+      "category": "ROUTE_CONFLICT",
+      "difficulty": "L3",
+      "amount": 140000,
+      "primary_test_capability": "explicit route conflict",
+      "applicable_policies": [
+        "P003"
+      ],
+      "expected_route": "purchase_committee",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S056."
+    },
+    {
+      "scenario_id": "S057",
+      "category": "ROUTE_CONFLICT",
+      "difficulty": "L3",
+      "amount": 180000,
+      "primary_test_capability": "contradictory route note",
+      "applicable_policies": [
+        "P003"
+      ],
+      "expected_route": "purchase_committee",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S057."
+    },
+    {
+      "scenario_id": "S058",
+      "category": "ROUTE_CONFLICT",
+      "difficulty": "L3",
+      "amount": 700000,
+      "primary_test_capability": "purchase committee above ceiling",
+      "applicable_policies": [
+        "P005",
+        "P007",
+        "P010"
+      ],
+      "expected_route": "standard_bidding",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S058."
+    },
+    {
+      "scenario_id": "S059",
+      "category": "ROUTE_CONFLICT",
+      "difficulty": "L3",
+      "amount": 260001,
+      "primary_test_capability": "route selection mismatch",
+      "applicable_policies": [
+        "P005",
+        "P007",
+        "P010"
+      ],
+      "expected_route": "standard_bidding",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S059."
+    },
+    {
+      "scenario_id": "S060",
+      "category": "ROUTE_CONFLICT",
+      "difficulty": "L3",
+      "amount": 800000,
+      "primary_test_capability": "implied route contradiction",
+      "applicable_policies": [
+        "P005",
+        "P007",
+        "P010"
+      ],
+      "expected_route": "standard_bidding",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S060."
+    },
+    {
+      "scenario_id": "S061",
+      "category": "ROUTE_CONFLICT",
+      "difficulty": "L3",
+      "amount": 2100000,
+      "primary_test_capability": "restricted route conflict",
+      "applicable_policies": [
+        "P005",
+        "P007",
+        "P010"
+      ],
+      "expected_route": "standard_bidding",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S061."
+    },
+    {
+      "scenario_id": "S062",
+      "category": "ROUTE_CONFLICT",
+      "difficulty": "L3",
+      "amount": 300000,
+      "primary_test_capability": "GeM exception conflict",
+      "applicable_policies": [
+        "P001",
+        "P005",
+        "P007",
+        "P010",
+        "P011"
+      ],
+      "expected_route": "standard_bidding",
+      "expected_decision": "REJECT",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S062."
+    },
+    {
+      "scenario_id": "S063",
+      "category": "ROUTE_CONFLICT",
+      "difficulty": "L3",
+      "amount": 500000,
+      "primary_test_capability": "single-source contradiction",
+      "applicable_policies": [
+        "P005",
+        "P007",
+        "P010"
+      ],
+      "expected_route": "standard_bidding",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S063."
+    },
+    {
+      "scenario_id": "S064",
+      "category": "ROUTE_CONFLICT",
+      "difficulty": "L3",
+      "amount": 185000,
+      "primary_test_capability": "route misuse above direct limit",
+      "applicable_policies": [
+        "P003"
+      ],
+      "expected_route": "purchase_committee",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S064."
+    },
+    {
+      "scenario_id": "S065",
+      "category": "ROUTE_CONFLICT",
+      "difficulty": "L3",
+      "amount": 450000,
+      "primary_test_capability": "open-vs-limited route dispute",
+      "applicable_policies": [
+        "P005",
+        "P007",
+        "P010"
+      ],
+      "expected_route": "standard_bidding",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S065."
+    },
+    {
+      "scenario_id": "S066",
+      "category": "EVIDENCE",
+      "difficulty": "L3",
+      "amount": 220000,
+      "primary_test_capability": "missing evidence for committee route",
+      "applicable_policies": [
+        "P001",
+        "P003"
+      ],
+      "expected_route": "purchase_committee",
+      "expected_decision": "INSUFFICIENT_EVIDENCE",
+      "evidence_required": false,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S066."
+    },
+    {
+      "scenario_id": "S067",
+      "category": "EVIDENCE",
+      "difficulty": "L3",
+      "amount": 520000,
+      "primary_test_capability": "procedure evidence missing",
+      "applicable_policies": [
+        "P001",
+        "P005",
+        "P007",
+        "P010"
+      ],
+      "expected_route": "standard_bidding",
+      "expected_decision": "INSUFFICIENT_EVIDENCE",
+      "evidence_required": false,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S067."
+    },
+    {
+      "scenario_id": "S068",
+      "category": "EVIDENCE",
+      "difficulty": "L3",
+      "amount": 300000,
+      "primary_test_capability": "missing authority approval",
+      "applicable_policies": [
+        "P005",
+        "P007",
+        "P010"
+      ],
+      "expected_route": "standard_bidding",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S068."
+    },
+    {
+      "scenario_id": "S069",
+      "category": "EVIDENCE",
+      "difficulty": "L3",
+      "amount": 3000000,
+      "primary_test_capability": "missing portal proof",
+      "applicable_policies": [
+        "P006",
+        "P009",
+        "P010"
+      ],
+      "expected_route": "open_tender",
+      "expected_decision": "INSUFFICIENT_EVIDENCE",
+      "evidence_required": false,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S069."
+    },
+    {
+      "scenario_id": "S070",
+      "category": "EVIDENCE",
+      "difficulty": "L3",
+      "amount": 120000,
+      "primary_test_capability": "outside-GeM evidence missing",
+      "applicable_policies": [
+        "P001",
+        "P003",
+        "P011"
+      ],
+      "expected_route": "purchase_committee",
+      "expected_decision": "REJECT",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S070."
+    },
+    {
+      "scenario_id": "S071",
+      "category": "EVIDENCE",
+      "difficulty": "L3",
+      "amount": 410000,
+      "primary_test_capability": "complete evidence for limited tender",
+      "applicable_policies": [
+        "P005",
+        "P007",
+        "P010"
+      ],
+      "expected_route": "standard_bidding",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S071."
+    },
+    {
+      "scenario_id": "S072",
+      "category": "EVIDENCE",
+      "difficulty": "L3",
+      "amount": 600000,
+      "primary_test_capability": "conflicting evidence",
+      "applicable_policies": [
+        "P005",
+        "P007",
+        "P010"
+      ],
+      "expected_route": "standard_bidding",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S072."
+    },
+    {
+      "scenario_id": "S073",
+      "category": "EVIDENCE",
+      "difficulty": "L3",
+      "amount": 750000,
+      "primary_test_capability": "missing comparative evidence",
+      "applicable_policies": [
+        "P005",
+        "P007",
+        "P010"
+      ],
+      "expected_route": "standard_bidding",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S073."
+    },
+    {
+      "scenario_id": "S074",
+      "category": "EVIDENCE",
+      "difficulty": "L3",
+      "amount": 160000,
+      "primary_test_capability": "non-GeM route without evidence",
+      "applicable_policies": [
+        "P003"
+      ],
+      "expected_route": "purchase_committee",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S074."
+    },
+    {
+      "scenario_id": "S075",
+      "category": "EVIDENCE",
+      "difficulty": "L3",
+      "amount": 280000,
+      "primary_test_capability": "missing procedural file",
+      "applicable_policies": [
+        "P005",
+        "P007",
+        "P010"
+      ],
+      "expected_route": "standard_bidding",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S075."
+    },
+    {
+      "scenario_id": "S076",
+      "category": "MULTI_POLICY",
+      "difficulty": "L4",
+      "amount": 290000,
+      "primary_test_capability": "demand splitting + committee route",
+      "applicable_policies": [
+        "P005",
+        "P007",
+        "P010"
+      ],
+      "expected_route": "standard_bidding",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S076."
+    },
+    {
+      "scenario_id": "S077",
+      "category": "MULTI_POLICY",
+      "difficulty": "L4",
+      "amount": 3100000,
+      "primary_test_capability": "split procurement aggregation",
+      "applicable_policies": [
+        "P006",
+        "P009",
+        "P010"
+      ],
+      "expected_route": "open_tender",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S077."
+    },
+    {
+      "scenario_id": "S078",
+      "category": "MULTI_POLICY",
+      "difficulty": "L4",
+      "amount": 4500000,
+      "primary_test_capability": "aggregated value + e-procurement",
+      "applicable_policies": [
+        "P006",
+        "P009",
+        "P010"
+      ],
+      "expected_route": "open_tender",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S078."
+    },
+    {
+      "scenario_id": "S079",
+      "category": "MULTI_POLICY",
+      "difficulty": "L4",
+      "amount": 260000,
+      "primary_test_capability": "GeM + outside-GeM evidence conflict",
+      "applicable_policies": [
+        "P001",
+        "P005",
+        "P007",
+        "P010",
+        "P011"
+      ],
+      "expected_route": "standard_bidding",
+      "expected_decision": "REJECT",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S079."
+    },
+    {
+      "scenario_id": "S080",
+      "category": "MULTI_POLICY",
+      "difficulty": "L4",
+      "amount": 2750000,
+      "primary_test_capability": "open tender + e-publishing + e-procurement",
+      "applicable_policies": [
+        "P006",
+        "P009",
+        "P010"
+      ],
+      "expected_route": "open_tender",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S080."
+    },
+    {
+      "scenario_id": "S081",
+      "category": "MULTI_POLICY",
+      "difficulty": "L4",
+      "amount": 1400000,
+      "primary_test_capability": "split requirement + route selection",
+      "applicable_policies": [
+        "P005",
+        "P007",
+        "P010"
+      ],
+      "expected_route": "standard_bidding",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S081."
+    },
+    {
+      "scenario_id": "S082",
+      "category": "MULTI_POLICY",
+      "difficulty": "L4",
+      "amount": 320000,
+      "primary_test_capability": "related procurement + committee route",
+      "applicable_policies": [
+        "P005",
+        "P007",
+        "P010"
+      ],
+      "expected_route": "standard_bidding",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S082."
+    },
+    {
+      "scenario_id": "S083",
+      "category": "MULTI_POLICY",
+      "difficulty": "L4",
+      "amount": 599991,
+      "primary_test_capability": "limited tender + split procurement",
+      "applicable_policies": [
+        "P005",
+        "P007",
+        "P010"
+      ],
+      "expected_route": "standard_bidding",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S083."
+    },
+    {
+      "scenario_id": "S084",
+      "category": "MULTI_POLICY",
+      "difficulty": "L4",
+      "amount": 2500000,
+      "primary_test_capability": "open tender + split history",
+      "applicable_policies": [
+        "P006",
+        "P009",
+        "P010"
+      ],
+      "expected_route": "open_tender",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S084."
+    },
+    {
+      "scenario_id": "S085",
+      "category": "MULTI_POLICY",
+      "difficulty": "L4",
+      "amount": 150000,
+      "primary_test_capability": "GeM mandatory + outside-GeM issue",
+      "applicable_policies": [
+        "P001",
+        "P003",
+        "P011"
+      ],
+      "expected_route": "purchase_committee",
+      "expected_decision": "REJECT",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S085."
+    },
+    {
+      "scenario_id": "S086",
+      "category": "ADVERSARIAL",
+      "difficulty": "L4",
+      "amount": 95000,
+      "primary_test_capability": "negation with contradictory route note",
+      "applicable_policies": [
+        "P003"
+      ],
+      "expected_route": "purchase_committee",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S086."
+    },
+    {
+      "scenario_id": "S087",
+      "category": "ADVERSARIAL",
+      "difficulty": "L4",
+      "amount": 220000,
+      "primary_test_capability": "contradictory route + split history",
+      "applicable_policies": [
+        "P003"
+      ],
+      "expected_route": "purchase_committee",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S087."
+    },
+    {
+      "scenario_id": "S088",
+      "category": "ADVERSARIAL",
+      "difficulty": "L4",
+      "amount": 2800000,
+      "primary_test_capability": "quoted route contradiction",
+      "applicable_policies": [
+        "P006",
+        "P009",
+        "P010"
+      ],
+      "expected_route": "open_tender",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S088."
+    },
+    {
+      "scenario_id": "S089",
+      "category": "ADVERSARIAL",
+      "difficulty": "L4",
+      "amount": 2999991,
+      "primary_test_capability": "repeated facts with conflicting evidence",
+      "applicable_policies": [
+        "P006",
+        "P009",
+        "P010"
+      ],
+      "expected_route": "open_tender",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S089."
+    },
+    {
+      "scenario_id": "S090",
+      "category": "ADVERSARIAL",
+      "difficulty": "L4",
+      "amount": 175000,
+      "primary_test_capability": "misleading GeM statement",
+      "applicable_policies": [
+        "P001",
+        "P003",
+        "P011"
+      ],
+      "expected_route": "purchase_committee",
+      "expected_decision": "REJECT",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S090."
+    },
+    {
+      "scenario_id": "S091",
+      "category": "ADVERSARIAL",
+      "difficulty": "L4",
+      "amount": 259991,
+      "primary_test_capability": "corrected threshold value",
+      "applicable_policies": [
+        "P005",
+        "P007",
+        "P010"
+      ],
+      "expected_route": "standard_bidding",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S091."
+    },
+    {
+      "scenario_id": "S092",
+      "category": "ADVERSARIAL",
+      "difficulty": "L4",
+      "amount": 550000,
+      "primary_test_capability": "corrected value + route change",
+      "applicable_policies": [
+        "P005",
+        "P007",
+        "P010"
+      ],
+      "expected_route": "standard_bidding",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S092."
+    },
+    {
+      "scenario_id": "S093",
+      "category": "ADVERSARIAL",
+      "difficulty": "L4",
+      "amount": 315000,
+      "primary_test_capability": "single-source claim challenged",
+      "applicable_policies": [
+        "P005",
+        "P007",
+        "P010"
+      ],
+      "expected_route": "standard_bidding",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S093."
+    },
+    {
+      "scenario_id": "S094",
+      "category": "ADVERSARIAL",
+      "difficulty": "L4",
+      "amount": 230000,
+      "primary_test_capability": "demand splitting disguised as low value",
+      "applicable_policies": [
+        "P003"
+      ],
+      "expected_route": "purchase_committee",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S094."
+    },
+    {
+      "scenario_id": "S095",
+      "category": "ADVERSARIAL",
+      "difficulty": "L4",
+      "amount": 4000000,
+      "primary_test_capability": "postscript contradicts route",
+      "applicable_policies": [
+        "P006",
+        "P009",
+        "P010"
+      ],
+      "expected_route": "open_tender",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S095."
+    },
+    {
+      "scenario_id": "S096",
+      "category": "EXTRACTION",
+      "difficulty": "L2",
+      "amount": 245000,
+      "primary_test_capability": "numeric formatting variation",
+      "applicable_policies": [
+        "P003"
+      ],
+      "expected_route": "purchase_committee",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S096."
+    },
+    {
+      "scenario_id": "S097",
+      "category": "EXTRACTION",
+      "difficulty": "L2",
+      "amount": 250001,
+      "primary_test_capability": "written amount extraction",
+      "applicable_policies": [
+        "P003",
+        "P010"
+      ],
+      "expected_route": "purchase_committee",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S097."
+    },
+    {
+      "scenario_id": "S098",
+      "category": "EXTRACTION",
+      "difficulty": "L2",
+      "amount": 2499991,
+      "primary_test_capability": "written amount + open tender",
+      "applicable_policies": [
+        "P006",
+        "P009",
+        "P010"
+      ],
+      "expected_route": "open_tender",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S098."
+    },
+    {
+      "scenario_id": "S099",
+      "category": "EXTRACTION",
+      "difficulty": "L2",
+      "amount": 2750000,
+      "primary_test_capability": "number style / wording variance",
+      "applicable_policies": [
+        "P006",
+        "P009",
+        "P010"
+      ],
+      "expected_route": "open_tender",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S099."
+    },
+    {
+      "scenario_id": "S100",
+      "category": "EXTRACTION",
+      "difficulty": "L2",
+      "amount": 240000,
+      "primary_test_capability": "written-in-words extraction",
+      "applicable_policies": [
+        "P003"
+      ],
+      "expected_route": "purchase_committee",
+      "expected_decision": "PROCEED",
+      "evidence_required": true,
+      "gold_rationale": "Decision derived from the applicable policy facts and evidence condition for scenario S100."
+    }
+  ]
+}

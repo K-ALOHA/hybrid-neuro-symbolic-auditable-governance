@@ -1,0 +1,77 @@
+{
+  "fact_inventory": {
+    "purchase_committee_formed": {
+      "total_missing_occurrences": 21,
+      "explicit_in_context": 0,
+      "explicit_in_evidence": 0,
+      "derivable_from_evidence": 1,
+      "derivable_from_context": 0,
+      "not_present": 20,
+      "ambiguous": 0
+    },
+    "purchase_committee_approval": {
+      "total_missing_occurrences": 24,
+      "explicit_in_context": 0,
+      "explicit_in_evidence": 0,
+      "derivable_from_evidence": 2,
+      "derivable_from_context": 0,
+      "not_present": 22,
+      "ambiguous": 0
+    },
+    "e_procurement_used": {
+      "total_missing_occurrences": 41,
+      "explicit_in_context": 0,
+      "explicit_in_evidence": 0,
+      "derivable_from_evidence": 0,
+      "derivable_from_context": 0,
+      "not_present": 41,
+      "ambiguous": 0
+    },
+    "tender_mode": {
+      "total_missing_occurrences": 28,
+      "explicit_in_context": 0,
+      "explicit_in_evidence": 0,
+      "derivable_from_evidence": 0,
+      "derivable_from_context": 10,
+      "not_present": 18,
+      "ambiguous": 0
+    },
+    "bidder_count": {
+      "total_missing_occurrences": 5,
+      "explicit_in_context": 0,
+      "explicit_in_evidence": 0,
+      "derivable_from_evidence": 0,
+      "derivable_from_context": 0,
+      "not_present": 5,
+      "ambiguous": 0
+    },
+    "e_publish_done": {
+      "total_missing_occurrences": 10,
+      "explicit_in_context": 0,
+      "explicit_in_evidence": 0,
+      "derivable_from_evidence": 0,
+      "derivable_from_context": 0,
+      "not_present": 10,
+      "ambiguous": 0
+    },
+    "gem_exception_valid": {
+      "total_missing_occurrences": 2,
+      "explicit_in_context": 0,
+      "explicit_in_evidence": 0,
+      "derivable_from_evidence": 0,
+      "derivable_from_context": 0,
+      "not_present": 2,
+      "ambiguous": 0
+    },
+    "outside_gem_evidence": {
+      "total_missing_occurrences": 3,
+      "explicit_in_context": 0,
+      "explicit_in_evidence": 0,
+      "derivable_from_evidence": 0,
+      "derivable_from_context": 0,
+      "not_present": 3,
+      "ambiguous": 0
+    }
+  },
+  "total_input_insufficient_cases": 84
+}

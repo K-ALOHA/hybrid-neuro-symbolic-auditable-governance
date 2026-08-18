@@ -1,0 +1,16 @@
+{
+  "scenario_id": "S98",
+  "metadata": {
+    "category": "EXTRACTION",
+    "difficulty": "L2",
+    "split": "test"
+  },
+  "input": {
+    "request_text": "Amount notation: Rs. 350,000."
+  },
+  "context": {
+    "amount": 350000,
+    "department": "General"
+  },
+  "evidence": []
+}

@@ -1,0 +1,31 @@
+{
+  "scenario_id": "S120",
+  "ground_truth": {
+    "applicable_policies": [
+      "P008"
+    ],
+    "policy_evaluations": [
+      {
+        "policy_id": "P008",
+        "status": "PASS",
+        "source_document": "GFR_2017",
+        "source_rule_or_section": "Rule 166 / Procurement Manual \u00a74.1",
+        "version": "GFR updated through 31.01.2026; Manual for Procurement of Goods, Second Edition, 2024"
+      }
+    ],
+    "policy_statuses": {
+      "P008": "PASS"
+    },
+    "procurement_route": "single_tender",
+    "final_decision": "CONDITIONALLY_ALLOWED",
+    "source_rules": [
+      "GFR_2017: Rule 166 / Procurement Manual \u00a74.1"
+    ]
+  },
+  "source": {
+    "document": "GFR_2017",
+    "source_rule_or_section": "Rule 166 / Procurement Manual \u00a74.1",
+    "version": "GFR updated through 31.01.2026; Manual for Procurement of Goods, Second Edition, 2024",
+    "source_verification_needed": []
+  }
+}

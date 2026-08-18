@@ -1,0 +1,25 @@
+{
+  "scenario_id": "S53",
+  "ground_truth": {
+    "applicable_policies": [
+      "P004",
+      "P006",
+      "P009",
+      "P010"
+    ],
+    "policy_evaluations": [],
+    "policy_statuses": {
+      "P004": "PASS",
+      "P006": "PASS",
+      "P009": "PASS",
+      "P010": "PASS"
+    },
+    "procurement_route": "open_tender",
+    "final_decision": "PROCEED",
+    "source_rules": []
+  },
+  "source": {
+    "policy_version": "GFR_2017",
+    "benchmark_version": "v2_expanded_100"
+  }
+}

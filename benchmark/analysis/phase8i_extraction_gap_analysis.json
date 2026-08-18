@@ -1,0 +1,366 @@
+{
+  "phase": "PHASE_8I",
+  "title": "Neural Extraction Gap Analysis",
+  "status": "COMPLETE",
+  "timestamp": "2026-08-18",
+  "analysis_scope": {
+    "total_input_insufficient_cases": 84,
+    "facts_analyzed": 8,
+    "counterfactual_tests_run": 7
+  },
+  "fact_inventory": {
+    "e_procurement_used": {
+      "total_missing": 41,
+      "explicit_in_context": 0,
+      "explicit_in_evidence": 0,
+      "derivable_from_evidence": 0,
+      "derivable_from_context": 0,
+      "not_present": 41,
+      "ambiguous": 0,
+      "recoverable": 0,
+      "recovery_rate": 0.0,
+      "recovery_rate_pct": "0.0%"
+    },
+    "tender_mode": {
+      "total_missing": 28,
+      "explicit_in_context": 0,
+      "explicit_in_evidence": 0,
+      "derivable_from_evidence": 0,
+      "derivable_from_context": 10,
+      "not_present": 18,
+      "ambiguous": 0,
+      "recoverable": 10,
+      "recovery_rate": 0.35714285714285715,
+      "recovery_rate_pct": "35.7%"
+    },
+    "purchase_committee_approval": {
+      "total_missing": 24,
+      "explicit_in_context": 0,
+      "explicit_in_evidence": 0,
+      "derivable_from_evidence": 2,
+      "derivable_from_context": 0,
+      "not_present": 22,
+      "ambiguous": 0,
+      "recoverable": 2,
+      "recovery_rate": 0.08333333333333333,
+      "recovery_rate_pct": "8.3%"
+    },
+    "purchase_committee_formed": {
+      "total_missing": 21,
+      "explicit_in_context": 0,
+      "explicit_in_evidence": 0,
+      "derivable_from_evidence": 1,
+      "derivable_from_context": 0,
+      "not_present": 20,
+      "ambiguous": 0,
+      "recoverable": 1,
+      "recovery_rate": 0.047619047619047616,
+      "recovery_rate_pct": "4.8%"
+    },
+    "e_publish_done": {
+      "total_missing": 10,
+      "explicit_in_context": 0,
+      "explicit_in_evidence": 0,
+      "derivable_from_evidence": 0,
+      "derivable_from_context": 0,
+      "not_present": 10,
+      "ambiguous": 0,
+      "recoverable": 0,
+      "recovery_rate": 0.0,
+      "recovery_rate_pct": "0.0%"
+    },
+    "bidder_count": {
+      "total_missing": 5,
+      "explicit_in_context": 0,
+      "explicit_in_evidence": 0,
+      "derivable_from_evidence": 0,
+      "derivable_from_context": 0,
+      "not_present": 5,
+      "ambiguous": 0,
+      "recoverable": 0,
+      "recovery_rate": 0.0,
+      "recovery_rate_pct": "0.0%"
+    },
+    "outside_gem_evidence": {
+      "total_missing": 3,
+      "explicit_in_context": 0,
+      "explicit_in_evidence": 0,
+      "derivable_from_evidence": 0,
+      "derivable_from_context": 0,
+      "not_present": 3,
+      "ambiguous": 0,
+      "recoverable": 0,
+      "recovery_rate": 0.0,
+      "recovery_rate_pct": "0.0%"
+    },
+    "gem_exception_valid": {
+      "total_missing": 2,
+      "explicit_in_context": 0,
+      "explicit_in_evidence": 0,
+      "derivable_from_evidence": 0,
+      "derivable_from_context": 0,
+      "not_present": 2,
+      "ambiguous": 0,
+      "recoverable": 0,
+      "recovery_rate": 0.0,
+      "recovery_rate_pct": "0.0%"
+    }
+  },
+  "recovery_analysis": {
+    "high_priority": [
+      {
+        "fact": "tender_mode",
+        "priority": "HIGHEST",
+        "missing_count": 28,
+        "recoverable": 10,
+        "recovery_rate": "35.7%",
+        "action": "Derive from procurement_route when route is open/limited/single_tender",
+        "affected_policies": [
+          "P006",
+          "P007",
+          "P009",
+          "P010"
+        ],
+        "current_extraction": "neural_agent.py line 579 (tender_mode inference from route)",
+        "gap": "Missing in context for 18/28 cases; only partially extractable"
+      },
+      {
+        "fact": "purchase_committee_formed",
+        "priority": "MEDIUM",
+        "missing_count": 21,
+        "recoverable": 1,
+        "recovery_rate": "4.8%",
+        "action": "Derive from evidence type \"committee_minutes\"",
+        "affected_policies": [
+          "P003"
+        ],
+        "current_extraction": "neural_agent.py line 611 (regex for \"committee formed\")",
+        "gap": "Evidence present but not mapped to facts for most cases"
+      },
+      {
+        "fact": "purchase_committee_approval",
+        "priority": "MEDIUM",
+        "missing_count": 24,
+        "recoverable": 2,
+        "recovery_rate": "8.3%",
+        "action": "Derive from evidence type \"committee_minutes\"",
+        "affected_policies": [
+          "P003"
+        ],
+        "current_extraction": "neural_agent.py line 618 (regex for \"pc approved\")",
+        "gap": "Evidence present but not mapped to facts for most cases"
+      }
+    ],
+    "non_recoverable": [
+      {
+        "fact": "e_procurement_used",
+        "priority": "CRITICAL",
+        "missing_count": 41,
+        "recoverable": 0,
+        "recovery_rate": "0.0%",
+        "action": "NONE - NOT PRESENT IN SCENARIO DATA",
+        "affected_policies": [
+          "P010"
+        ],
+        "current_extraction": "neural_agent.py line 638 (regex for \"e-procurement\")",
+        "gap": "Fact genuinely absent from context, evidence, and request_text",
+        "recommendation": "BENCHMARK_REVIEW: Verify if P010 requires e_procurement_used fact or if policy should be relaxed"
+      },
+      {
+        "fact": "e_publish_done",
+        "priority": "CRITICAL",
+        "missing_count": 10,
+        "recoverable": 0,
+        "recovery_rate": "0.0%",
+        "action": "NONE - NOT PRESENT IN SCENARIO DATA",
+        "affected_policies": [
+          "P009"
+        ],
+        "current_extraction": "neural_agent.py line 630 (regex for \"e-publish\")",
+        "gap": "Fact genuinely absent from context, evidence, and request_text",
+        "recommendation": "BENCHMARK_REVIEW: Verify if P009 requires e_publish_done fact"
+      },
+      {
+        "fact": "bidder_count",
+        "priority": "MEDIUM",
+        "missing_count": 5,
+        "recoverable": 0,
+        "recovery_rate": "0.0%",
+        "action": "NONE - NOT PRESENT IN SCENARIO DATA",
+        "affected_policies": [
+          "P006",
+          "P007"
+        ],
+        "current_extraction": "neural_agent.py line 596 (regex for \"N bidders\")",
+        "gap": "Fact absent even though evidence_items may reference \"bidder_list\"",
+        "recommendation": "BENCHMARK_REVIEW: If bidder_list evidence present, should bidder_count be extracted from it?"
+      },
+      {
+        "fact": "outside_gem_evidence",
+        "priority": "LOW",
+        "missing_count": 3,
+        "recoverable": 0,
+        "recovery_rate": "0.0%",
+        "action": "NONE - NOT PRESENT IN SCENARIO DATA",
+        "affected_policies": [
+          "P011"
+        ],
+        "current_extraction": "neural_agent.py line 606 (regex for \"gemar|pts\")",
+        "gap": "Fact absent from all 3 cases"
+      },
+      {
+        "fact": "gem_exception_valid",
+        "priority": "LOW",
+        "missing_count": 2,
+        "recoverable": 0,
+        "recovery_rate": "0.0%",
+        "action": "NONE - NOT PRESENT IN SCENARIO DATA",
+        "affected_policies": [
+          "P011"
+        ],
+        "current_extraction": "neural_agent.py line 600 (regex for \"gemar|pts|exception\")",
+        "gap": "Fact absent from all 2 cases"
+      }
+    ]
+  },
+  "extraction_gaps": {
+    "gap_1_context_merge": {
+      "title": "Context\u2192Facts Mapping Gap",
+      "description": "Facts that exist in context but are not merged into facts dict",
+      "affected_facts": [
+        "purchase_committee_formed",
+        "purchase_committee_approval"
+      ],
+      "root_cause": "pipeline._merge_context_into_extraction() does not include these facts",
+      "location": "pipeline.py line 27-42",
+      "fix_difficulty": "EASY - 3-5 line addition",
+      "priority": "MEDIUM",
+      "solution": "Map evidence_items[\"committee_minutes\"] \u2192 purchase_committee_formed=True, purchase_committee_approval=True"
+    },
+    "gap_2_procurement_route_derivation": {
+      "title": "Procurement Route \u2192 Tender Mode Derivation",
+      "description": "tender_mode not derived from procurement_route in context",
+      "affected_facts": [
+        "tender_mode"
+      ],
+      "root_cause": "pipeline._merge_context_into_extraction() does not derive tender_mode from procurement_route",
+      "location": "pipeline.py line 27-42",
+      "fix_difficulty": "EASY - 5-10 line addition",
+      "priority": "HIGH",
+      "solution": "If procurement_route in [open_tender, limited_tender, single_tender], derive tender_mode"
+    },
+    "gap_3_benchmark_data_missing": {
+      "title": "Benchmark Data Missing for Critical Facts",
+      "description": "e_procurement_used, e_publish_done, bidder_count genuinely absent from scenario data",
+      "affected_facts": [
+        "e_procurement_used",
+        "e_publish_done",
+        "bidder_count",
+        "outside_gem_evidence",
+        "gem_exception_valid"
+      ],
+      "root_cause": "Benchmark scenarios do not include these procedural facts in context or evidence",
+      "location": "benchmark/inputs/S*.json - context and evidence fields",
+      "fix_difficulty": "HARD - Requires benchmark regeneration",
+      "priority": "CRITICAL",
+      "solution": "BENCHMARK_REVIEW: Decide if facts should be added to benchmark or if policies should be relaxed"
+    },
+    "gap_4_evidence_mapping": {
+      "title": "Evidence Type \u2192 Fact Inference",
+      "description": "Evidence types (e.g., committee_minutes) not being mapped to implied facts",
+      "affected_facts": [
+        "purchase_committee_formed",
+        "purchase_committee_approval",
+        "bidder_count"
+      ],
+      "root_cause": "neural_agent.extract_procurement_facts() only extracts from request_text, not from evidence_items",
+      "location": "neural_agent.py line 390-690",
+      "fix_difficulty": "MEDIUM - Requires evidence context passing",
+      "priority": "MEDIUM",
+      "solution": "Pass evidence_items to extract_procurement_facts and infer facts from evidence types"
+    }
+  },
+  "recommendations": {
+    "gate_for_phase_8j": "PROCEED WITH CAUTION",
+    "actionable_extractions": [
+      {
+        "fact": "tender_mode",
+        "reason": "Derivable from procurement_route in 10/28 cases; counterfactual shows improvement potential",
+        "action": "EXTRACT - Add derivation rule in pipeline._merge_context_into_extraction()",
+        "effort": "LOW",
+        "expected_benefit": "Improve 10 cases from UNKNOWN\u2192PASS (policy-status F1)",
+        "gate_pass": true
+      }
+    ],
+    "benchmark_review_required": [
+      {
+        "fact": "e_procurement_used",
+        "reason": "41 missing cases; 0% recoverable; genuinely not in benchmark data",
+        "question": "Should P010 require e_procurement_used, or should policy be relaxed?",
+        "impact": "Decision affects P010 applicability for 46 scenarios",
+        "gate_pass": false
+      },
+      {
+        "fact": "e_publish_done",
+        "reason": "10 missing cases; 0% recoverable; genuinely not in benchmark data",
+        "question": "Should P009 require e_publish_done, or should policy be relaxed?",
+        "impact": "Decision affects P009 applicability for 13 scenarios",
+        "gate_pass": false
+      },
+      {
+        "fact": "purchase_committee_formed/approval",
+        "reason": "21/24 missing despite evidence_items[\"committee_minutes\"] present",
+        "question": "Should committee_minutes evidence imply formed/approval, or require explicit facts?",
+        "impact": "Decision affects P003 for 24 scenarios",
+        "gate_pass": false
+      },
+      {
+        "fact": "bidder_count",
+        "reason": "5 missing cases; 0% recoverable from benchmark data",
+        "question": "Is bidder_count derivable from evidence_items[\"bidder_list\"]?",
+        "impact": "Decision affects P006/P007 for 5 scenarios",
+        "gate_pass": false
+      }
+    ],
+    "not_actionable": [
+      {
+        "fact": "outside_gem_evidence",
+        "reason": "3 cases missing; 0% recoverable; affects minor policy P011",
+        "action": "SKIP - Low impact, high effort to fix"
+      },
+      {
+        "fact": "gem_exception_valid",
+        "reason": "2 cases missing; 0% recoverable; affects minor policy P011",
+        "action": "SKIP - Low impact, high effort to fix"
+      }
+    ],
+    "summary": {
+      "extraction_fixes_available": 1,
+      "benchmark_review_required": 4,
+      "recovery_potential_if_all_fixed": "Unknown (requires benchmark decisions)",
+      "phase_8j_recommendation": "IMPLEMENT tender_mode extraction, then HALT pending benchmark_review on e_procurement_used and e_publish_done"
+    }
+  },
+  "counterfactual_impact": {
+    "tests_run": 7,
+    "cases_improved": 1,
+    "improvement_rate": "14.3%",
+    "findings": [
+      {
+        "fact": "tender_mode",
+        "impact": "1 case improved (S037/P006: UNKNOWN\u2192PASS)",
+        "implication": "Recovering tender_mode when derivable from procurement_route improves policy accuracy for P006"
+      },
+      {
+        "fact": "purchase_committee_formed/approval",
+        "impact": "No improvement in counterfactual test (already PASS)",
+        "implication": "Cases where committee_minutes evidence exists already evaluate correctly"
+      },
+      {
+        "fact": "e_procurement_used, e_publish_done, bidder_count",
+        "impact": "No impact - not present in any scenario",
+        "implication": "Cannot test impact if data is not in benchmark"
+      }
+    ]
+  }
+}

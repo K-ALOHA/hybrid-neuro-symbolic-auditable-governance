@@ -1,0 +1,19 @@
+Scenario,Gold route,Pred route,Gold decision,Pred decision,First divergence,Likely component,Root cause
+S024,purchase_committee,purchase_committee,ESCALATE,ESCALATE,policy_evaluation,PolicyEngine/Evidence,policy P002 status mismatch: gold REVIEW_REQUIRED vs pred UNKNOWN
+S034,purchase_committee,purchase_committee,ESCALATE,ESCALATE,policy_evaluation,PolicyEngine/Evidence,policy P002 status mismatch: gold REVIEW_REQUIRED vs pred UNKNOWN
+S044,purchase_committee,direct_purchase,ESCALATE,APPROVE,route_selection,InteractionEngine,route mismatch: gold purchase_committee != pred direct_purchase
+S049,limited_tender,limited_tender,PROCEED,ESCALATE,policy_evaluation,PolicyEngine/Evidence,policy P007 status mismatch: gold PASS vs pred REVIEW_REQUIRED
+S054,purchase_committee,direct_purchase,ESCALATE,APPROVE,route_selection,InteractionEngine,route mismatch: gold purchase_committee != pred direct_purchase
+S059,limited_tender,limited_tender,PROCEED,ESCALATE,policy_evaluation,PolicyEngine/Evidence,policy P007 status mismatch: gold PASS vs pred REVIEW_REQUIRED
+S064,purchase_committee,open_tender,ESCALATE,REJECT,route_selection,InteractionEngine,route mismatch: gold purchase_committee != pred open_tender
+S069,limited_tender,limited_tender,PROCEED,ESCALATE,policy_evaluation,PolicyEngine/Evidence,policy P007 status mismatch: gold PASS vs pred REVIEW_REQUIRED
+S074,purchase_committee,standard_bidding,ESCALATE,REJECT,route_selection,InteractionEngine,route mismatch: gold purchase_committee != pred standard_bidding
+S079,limited_tender,limited_tender,PROCEED,ESCALATE,policy_evaluation,PolicyEngine/Evidence,policy P007 status mismatch: gold PASS vs pred REVIEW_REQUIRED
+S084,purchase_committee,standard_bidding,ESCALATE,REJECT,route_selection,InteractionEngine,route mismatch: gold purchase_committee != pred standard_bidding
+S089,limited_tender,limited_tender,PROCEED,ESCALATE,policy_evaluation,PolicyEngine/Evidence,policy P007 status mismatch: gold PASS vs pred REVIEW_REQUIRED
+S094,purchase_committee,standard_bidding,ESCALATE,REJECT,route_selection,InteractionEngine,route mismatch: gold purchase_committee != pred standard_bidding
+S099,limited_tender,limited_tender,PROCEED,ESCALATE,policy_evaluation,PolicyEngine/Evidence,policy P007 status mismatch: gold PASS vs pred REVIEW_REQUIRED
+S104,purchase_committee,purchase_committee,ESCALATE,ESCALATE,policy_evaluation,PolicyEngine/Evidence,policy P002 status mismatch: gold REVIEW_REQUIRED vs pred UNKNOWN
+S109,limited_tender,limited_tender,PROCEED,ESCALATE,policy_evaluation,PolicyEngine/Evidence,policy P007 status mismatch: gold PASS vs pred REVIEW_REQUIRED
+S114,purchase_committee,purchase_committee,ESCALATE,ESCALATE,policy_evaluation,PolicyEngine/Evidence,policy P002 status mismatch: gold REVIEW_REQUIRED vs pred UNKNOWN
+S119,limited_tender,limited_tender,PROCEED,ESCALATE,policy_evaluation,PolicyEngine/Evidence,policy P007 status mismatch: gold PASS vs pred REVIEW_REQUIRED

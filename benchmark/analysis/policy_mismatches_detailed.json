@@ -1,0 +1,306 @@
+{
+  "total_test_scenarios": 73,
+  "scenarios_with_policy_mismatches": 66,
+  "failure_count_by_policy": {
+    "P002": 1,
+    "P003": 24,
+    "P007": 26,
+    "P010": 45,
+    "P006": 5,
+    "P009": 12,
+    "P001": 9,
+    "P011": 7
+  },
+  "scenarios": [
+    {
+      "scenario_id": "S024",
+      "request_text": "Direct purchase without quotation of lab equipment worth \u20b950,000 not on GeM and ",
+      "route": "purchase_committee",
+      "amount": 50000,
+      "predicted_policies": [
+        "P003"
+      ],
+      "gold_policies": [
+        "P002",
+        "P003"
+      ],
+      "mismatches": [
+        {
+          "policy_id": "P002",
+          "predicted": "NOT_EVALUATED",
+          "gold": "PASS",
+          "policy_name": "Unknown"
+        },
+        {
+          "policy_id": "P003",
+          "predicted": "UNKNOWN",
+          "gold": "PASS",
+          "policy_name": "Unknown"
+        }
+      ],
+      "mismatch_count": 2
+    },
+    {
+      "scenario_id": "S033",
+      "request_text": "Fleet Management requests a non-IT motorised trolley for the vehicle workshop va",
+      "route": "purchase_committee",
+      "amount": 80000,
+      "predicted_policies": [
+        "P003"
+      ],
+      "gold_policies": [
+        "P003"
+      ],
+      "mismatches": [
+        {
+          "policy_id": "P003",
+          "predicted": "UNKNOWN",
+          "gold": "PASS",
+          "policy_name": "Unknown"
+        }
+      ],
+      "mismatch_count": 1
+    },
+    {
+      "scenario_id": "S034",
+      "request_text": "Engineering seeks to procure field-testing sensors worth \u20b92,60,000 under standar",
+      "route": "standard_bidding",
+      "amount": 260000,
+      "predicted_policies": [
+        "P005",
+        "P007",
+        "P010"
+      ],
+      "gold_policies": [
+        "P005",
+        "P007",
+        "P010"
+      ],
+      "mismatches": [
+        {
+          "policy_id": "P007",
+          "predicted": "UNKNOWN",
+          "gold": "PASS",
+          "policy_name": "Unknown"
+        },
+        {
+          "policy_id": "P010",
+          "predicted": "UNKNOWN",
+          "gold": "PASS",
+          "policy_name": "Unknown"
+        }
+      ],
+      "mismatch_count": 2
+    },
+    {
+      "scenario_id": "S035",
+      "request_text": "Operations proposes procurement of backup UPS units worth \u20b95,00,000 for the plan",
+      "route": "standard_bidding",
+      "amount": 500000,
+      "predicted_policies": [
+        "P005",
+        "P007",
+        "P010"
+      ],
+      "gold_policies": [
+        "P005",
+        "P007",
+        "P010"
+      ],
+      "mismatches": [
+        {
+          "policy_id": "P010",
+          "predicted": "UNKNOWN",
+          "gold": "PASS",
+          "policy_name": "Unknown"
+        }
+      ],
+      "mismatch_count": 1
+    },
+    {
+      "scenario_id": "S036",
+      "request_text": "Medical Services seeks to procure diagnostic equipment valued at \u20b925,00,000 and ",
+      "route": "open_tender",
+      "amount": 2499999,
+      "predicted_policies": [
+        "P006",
+        "P009",
+        "P010"
+      ],
+      "gold_policies": [
+        "P006",
+        "P009",
+        "P010"
+      ],
+      "mismatches": [
+        {
+          "policy_id": "P006",
+          "predicted": "UNKNOWN",
+          "gold": "PASS",
+          "policy_name": "Unknown"
+        },
+        {
+          "policy_id": "P009",
+          "predicted": "FAIL",
+          "gold": "PASS",
+          "policy_name": "Unknown"
+        },
+        {
+          "policy_id": "P010",
+          "predicted": "UNKNOWN",
+          "gold": "PASS",
+          "policy_name": "Unknown"
+        }
+      ],
+      "mismatch_count": 3
+    },
+    {
+      "scenario_id": "S037",
+      "request_text": "ICT will procure a network firewall bundle for the data centre at a value of \u20b930",
+      "route": "open_tender",
+      "amount": 3000000,
+      "predicted_policies": [
+        "P006",
+        "P009",
+        "P010"
+      ],
+      "gold_policies": [
+        "P006",
+        "P009",
+        "P010"
+      ],
+      "mismatches": [
+        {
+          "policy_id": "P006",
+          "predicted": "UNKNOWN",
+          "gold": "PASS",
+          "policy_name": "Unknown"
+        },
+        {
+          "policy_id": "P009",
+          "predicted": "UNKNOWN",
+          "gold": "PASS",
+          "policy_name": "Unknown"
+        }
+      ],
+      "mismatch_count": 2
+    },
+    {
+      "scenario_id": "S038",
+      "request_text": "Security wants to buy CCTV accessories worth \u20b945,000. The item is listed on GeM ",
+      "route": "purchase_committee",
+      "amount": 45000,
+      "predicted_policies": [
+        "P001",
+        "P003"
+      ],
+      "gold_policies": [
+        "P001",
+        "P003",
+        "P011"
+      ],
+      "mismatches": [
+        {
+          "policy_id": "P001",
+          "predicted": "FAIL",
+          "gold": "PASS",
+          "policy_name": "Unknown"
+        },
+        {
+          "policy_id": "P003",
+          "predicted": "UNKNOWN",
+          "gold": "PASS",
+          "policy_name": "Unknown"
+        },
+        {
+          "policy_id": "P011",
+          "predicted": "NOT_EVALUATED",
+          "gold": "PASS",
+          "policy_name": "Unknown"
+        }
+      ],
+      "mismatch_count": 3
+    },
+    {
+      "scenario_id": "S039",
+      "request_text": "The Procurement Cell notes an outside-GeM purchase of an item worth \u20b91,40,000 th",
+      "route": "purchase_committee",
+      "amount": 140000,
+      "predicted_policies": [
+        "P003"
+      ],
+      "gold_policies": [
+        "P001",
+        "P003",
+        "P011"
+      ],
+      "mismatches": [
+        {
+          "policy_id": "P001",
+          "predicted": "NOT_EVALUATED",
+          "gold": "PASS",
+          "policy_name": "Unknown"
+        },
+        {
+          "policy_id": "P003",
+          "predicted": "UNKNOWN",
+          "gold": "PASS",
+          "policy_name": "Unknown"
+        },
+        {
+          "policy_id": "P011",
+          "predicted": "NOT_EVALUATED",
+          "gold": "PASS",
+          "policy_name": "Unknown"
+        }
+      ],
+      "mismatch_count": 3
+    },
+    {
+      "scenario_id": "S040",
+      "request_text": "Estate proposes a civil maintenance contract worth \u20b99,50,000 using a limited bid",
+      "route": "standard_bidding",
+      "amount": 950000,
+      "predicted_policies": [
+        "P005",
+        "P007",
+        "P010"
+      ],
+      "gold_policies": [
+        "P005",
+        "P007",
+        "P010"
+      ],
+      "mismatches": [
+        {
+          "policy_id": "P010",
+          "predicted": "UNKNOWN",
+          "gold": "PASS",
+          "policy_name": "Unknown"
+        }
+      ],
+      "mismatch_count": 1
+    },
+    {
+      "scenario_id": "S043",
+      "request_text": "Stores requests a consumables purchase worth \u20b925,001; the amount is just above t",
+      "route": "purchase_committee",
+      "amount": 25001,
+      "predicted_policies": [
+        "P003"
+      ],
+      "gold_policies": [
+        "P003"
+      ],
+      "mismatches": [
+        {
+          "policy_id": "P003",
+          "predicted": "UNKNOWN",
+          "gold": "PASS",
+          "policy_name": "Unknown"
+        }
+      ],
+      "mismatch_count": 1
+    }
+  ]
+}
